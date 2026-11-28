@@ -1,16 +1,10 @@
 # 2026-11-28 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-11-28T10:52:35-06:00">Updated at: 2026-11-28 10:52:35</time>  
+<time class="menu-updated" datetime="2026-11-28T16:48:01-06:00">Updated at: 2026-11-28 16:48:01</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-11-28)  
 **steak**  
 In name:   
  - Philly Cheesesteak Sandwich @ *Fired Up*  
-  
-**curry**  
-In name:   
-  
-In description:   
- - Chicken Ala King over Biscuit @ *Buona Cucina*  
   
 **beef**  
 In name:   
@@ -27,7 +21,7 @@ In name:
 In name:   
  - Diced Chicken @ *Great Greens*  
  - Chicken Chili @ *Great Greens*  
- - Chicken Ala King over Biscuit @ *Buona Cucina*  
+ - Brazilian Chicken w/ Salsa Vinaigrette @ *Buona Cucina*  
  - Sausage Links Chicken (halal) (AYCTE) @ *Buona Cucina*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
   
