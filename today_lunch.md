@@ -1,6 +1,6 @@
 # 2026-11-29 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-11-29T07:23:22-06:00">Updated at: 2026-11-29 07:23:22</time>  
+<time class="menu-updated" datetime="2026-11-29T15:45:51-06:00">Updated at: 2026-11-29 15:45:51</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-11-29)  
 **beef**  
 In name:   
@@ -45,7 +45,7 @@ In name:
 In name:   
  - Chicken Chili @ *Great Greens*  
  - Sausage Links Chicken (halal) (AYCTE) @ *1849*  
- - Grilled Chicken Sandwich @ *Fired Up*  
+ - Spicy Crispy Chicken Sandwich @ *Fired Up*  
  - Beef & Chicken Meatballs @ *Global Kitchen*  
  - Plant Based Chicken Strips @ *Global Kitchen*  
   
@@ -57,6 +57,7 @@ In name:
   
 **Tuna**  
 In name:   
+ - Tuna @ *Great Greens*  
  - Lemon Pepper Tuna Salad @ *Delicious*  
   
 **beef**  
@@ -67,6 +68,7 @@ In name:
 In description:   
  - Grilled Flank Steak @ *1849*  
  - King's Hawaiian Sand Blended Burger @ *King's Hawaiian*  
+ - King's Hawaiian Sand Brat @ *King's Hawaiian*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 **pork**  
@@ -77,10 +79,12 @@ In name:
  - Italian Pork Sausage @ *Buona Cucina*  
   
 In description:   
+ - King's Hawaiian Sand Brat @ *King's Hawaiian*  
  - Pizza Slice Sausage @ *Capital City Pizza*  
   
 **chicken**  
 In name:   
+ - Chicken Gravy @ *1849*  
  - Chicken Taco w/Pulled Meat @ *Gordon Que Rico*  
  - Sausage Links Chicken (halal) (AYCTE) @ *Eggcetera*  
  - Chicken Chili @ *Great Greens*  

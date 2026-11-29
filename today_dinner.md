@@ -1,6 +1,6 @@
 # 2026-11-29 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-11-29T07:23:23-06:00">Updated at: 2026-11-29 07:23:23</time>  
+<time class="menu-updated" datetime="2026-11-29T15:45:52-06:00">Updated at: 2026-11-29 15:45:52</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-11-29)  
 **curry**  
 In name:   
@@ -19,16 +19,15 @@ In description:
   
 **pork**  
 In name:   
- - Boneless Baked Pork Ham @ *1849*  
+ - Baked Rigatoni w/ Pork Italian Sausage @ *1849*  
  - Italian Pork Sausage @ *Buona Cucina*  
  - Pork Carnita @ *Que Rico*  
   
 **chicken**  
 In name:   
- - Chicken & Vegetables w/Dijon Vinaigrette @ *1849*  
+ - Blackened Chicken @ *1849*  
  - Chicken Chili @ *Great Greens*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
- - Crispy Buffalo Chicken Sandwich @ *Fired Up*  
  - Tikka Masala Chicken @ *Global Kitchen*  
  - Fajita Chicken @ *Que Rico*  
   
@@ -39,10 +38,6 @@ In description:
 **steak**  
 In name:   
  - Brazilian Flank Steak @ *1849*  
-  
-**Cod**  
-In name:   
- - Caribbean Cod @ *1849*  
   
 **lamb**  
 In name:   
@@ -56,7 +51,6 @@ In name:
 In name:   
   
 In description:   
- - Chana Saag w/ Tofu @ *1849*  
  - Lamb Vindaloo @ *1849*  
   
 **beef**  
@@ -82,6 +76,7 @@ In name:
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-11-29)  
 **Tuna**  
 In name:   
+ - Tuna @ *Great Greens*  
  - Lemon Pepper Tuna Salad @ *Delicious*  
   
 **beef**  
@@ -105,6 +100,7 @@ In description:
 **chicken**  
 In name:   
  - Breaded Chicken Tenders @ *1849*  
+ - Chicken Gravy @ *1849*  
  - Chicken Taco w/Pulled Meat @ *Gordon Que Rico*  
  - Chicken Chili @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
