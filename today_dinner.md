@@ -1,7 +1,11 @@
 # 2026-11-28 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-11-28T16:48:02-06:00">Updated at: 2026-11-28 16:48:02</time>  
+<time class="menu-updated" datetime="2026-11-28T21:44:41-06:00">Updated at: 2026-11-28 21:44:41</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-11-28)  
+**Filipino Pork Sausage**  
+In name:   
+ - Filipino Pork Sausage @ *Buona Cucina*  
+  
 **beef**  
 In name:   
  - Beef Hot Dog @ *Fired Up*  
@@ -11,13 +15,13 @@ In description:
   
 **pork**  
 In name:   
+ - Filipino Pork Sausage @ *Buona Cucina*  
  - Italian Pork Sausage @ *Buona Cucina*  
   
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
  - Chicken Chili @ *Great Greens*  
- - Brazilian Chicken w/ Salsa Vinaigrette @ *Buona Cucina*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
   
 In description:   
