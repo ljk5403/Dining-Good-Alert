@@ -1,13 +1,10 @@
 # 2026-11-29 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-11-29T15:45:52-06:00">Updated at: 2026-11-29 15:45:52</time>  
+<time class="menu-updated" datetime="2026-11-29T21:26:39-06:00">Updated at: 2026-11-29 21:26:39</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-11-29)  
 **curry**  
 In name:   
  - Curry Cauliflower & Butternut Squash @ *Global Kitchen*  
-  
-In description:   
- - Tikka Masala Chicken @ *Global Kitchen*  
   
 **beef**  
 In name:   
@@ -28,20 +25,25 @@ In name:
  - Blackened Chicken @ *1849*  
  - Chicken Chili @ *Great Greens*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
- - Tikka Masala Chicken @ *Global Kitchen*  
  - Fajita Chicken @ *Que Rico*  
   
 In description:   
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-11-29)  
-**steak**  
+**Cod**  
 In name:   
- - Brazilian Flank Steak @ *1849*  
+ - Breaded Cod @ *1849*  
   
 **lamb**  
 In name:   
  - Lamb Vindaloo @ *1849*  
+  
+**fish**  
+In name:   
+  
+In description:   
+ - Breaded Cod @ *1849*  
   
 **Tuna**  
 In name:   
@@ -58,19 +60,16 @@ In name:
  - Beef & Chicken Meatballs @ *Global Kitchen*  
  - Beef Taco Meat @ *Que Rico*  
   
-In description:   
- - Brazilian Flank Steak @ *1849*  
- - Fired Up Blended Burger @ *Fired Up*  
-  
 **pork**  
 In name:   
+ - Pork Italian Sausage @ *Global Kitchen*  
  - Pork Carnita @ *Que Rico*  
   
 **chicken**  
 In name:   
  - Chicken Chili @ *Great Greens*  
+ - Spicy Crispy Chicken Sandwich @ *Fired Up*  
  - Beef & Chicken Meatballs @ *Global Kitchen*  
- - Plant Based Chicken Strips @ *Global Kitchen*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-11-29)  
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-11-29)  
@@ -82,10 +81,11 @@ In name:
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
+ - Beef Chili @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
- - King's Hawaiian Sand Blended Burger @ *King's Hawaiian*  
+ - Bratwurst @ *King's Hawaiian*  
  - Gluten Free Pepperoni Pizza Quarter @ *Capital City Pizza*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
@@ -95,14 +95,13 @@ In name:
  - Italian Pork Sausage @ *Buona Cucina*  
   
 In description:   
+ - Bratwurst @ *King's Hawaiian*  
  - Pizza Slice Sausage @ *Capital City Pizza*  
   
 **chicken**  
 In name:   
  - Breaded Chicken Tenders @ *1849*  
  - Chicken Gravy @ *1849*  
- - Chicken Taco w/Pulled Meat @ *Gordon Que Rico*  
- - Chicken Chili @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   

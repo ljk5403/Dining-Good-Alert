@@ -1,6 +1,6 @@
 # 2026-11-29 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-11-29T15:45:51-06:00">Updated at: 2026-11-29 15:45:51</time>  
+<time class="menu-updated" datetime="2026-11-29T21:26:38-06:00">Updated at: 2026-11-29 21:26:38</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-11-29)  
 **beef**  
 In name:   
@@ -63,6 +63,7 @@ In name:
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
+ - Beef Chili @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
@@ -87,7 +88,6 @@ In name:
  - Chicken Gravy @ *1849*  
  - Chicken Taco w/Pulled Meat @ *Gordon Que Rico*  
  - Sausage Links Chicken (halal) (AYCTE) @ *Eggcetera*  
- - Chicken Chili @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
