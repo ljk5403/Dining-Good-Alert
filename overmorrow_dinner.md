@@ -1,6 +1,6 @@
 # 2026-12-03 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-01T00:52:38-06:00">Updated at: 2026-12-01 00:52:38</time>  
+<time class="menu-updated" datetime="2026-12-01T22:28:00-06:00">Updated at: 2026-12-01 22:28:00</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-03)  
 **Tilapia**  
 In name:   

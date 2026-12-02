@@ -1,6 +1,6 @@
 # 2026-12-02 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-01T00:52:35-06:00">Updated at: 2026-12-01 00:52:35</time>  
+<time class="menu-updated" datetime="2026-12-01T22:27:57-06:00">Updated at: 2026-12-01 22:27:57</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-02)  
 **Tuna**  
 In name:   
@@ -10,13 +10,13 @@ In name:
 In name:   
  - Beef Chili @ *Great Greens*  
  - Beef Broccoli Stir Fry w/Teriyaki Sauce @ *Global Kitchen*  
- - Plant-Based Beef & Broccoli Stir Fry @ *Global Kitchen*  
  - Beef Taco Meat @ *Que Rico*  
   
 In description:   
  - Italian Meat Sauce @ *Buona Cucina*  
  - Thin Crust Tavern Style Pepperoni Pizza @ *Capital City Pizza*  
  - Pork Bratwurst Sandwich @ *Fired Up*  
+ - Plant Protein Broccoli Stir Fry (VN) @ *Global Kitchen*  
   
 **pork**  
 In name:   
@@ -109,7 +109,6 @@ In description:
 **steak**  
 In name:   
  - Pepper Steak Stir Fry @ *Global Kitchen*  
- - Plant-Based Pepper Steak Stir Fry @ *Global Kitchen*  
   
 **watermelon**  
 In name:   
@@ -123,7 +122,7 @@ In name:
   
 In description:   
  - Pepper Steak Stir Fry @ *Global Kitchen*  
- - Plant-Based Pepper Steak Stir Fry @ *Global Kitchen*  
+ - Pepper and Plant Protein Stir Fry @ *Global Kitchen*  
  - Italian Meat Sauce @ *Buona Cucina*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   

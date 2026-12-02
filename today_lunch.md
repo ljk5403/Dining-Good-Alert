@@ -1,6 +1,6 @@
 # 2026-12-01 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-01T00:52:33-06:00">Updated at: 2026-12-01 00:52:33</time>  
+<time class="menu-updated" datetime="2026-12-01T22:27:55-06:00">Updated at: 2026-12-01 22:27:55</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-01)  
 **portabella**  
 In name:   
@@ -32,9 +32,6 @@ In description:
 In name:   
  - Pork Spicy Citrus w/Bl Beans & Rice @ *1849*  
   
-In description:   
- - Italian Sausage w/ Pepper & Onions @ *Fired Up*  
-  
 **chicken**  
 In name:   
  - Honey Mustard Chicken & Vegetables @ *1849*  
@@ -43,6 +40,7 @@ In name:
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Plant Based Chicken Strips @ *Buona Cucina*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
+ - Breaded Chicken Tenders @ *Fired Up*  
  - Mediterranean Chicken @ *Que Rico*  
   
 In description:   
@@ -53,6 +51,10 @@ In description:
 **broccoli rabe**  
 In name:   
  - Broccoli Rabe @ *1849*  
+  
+**Tuna**  
+In name:   
+ - Tuna Salad @ *Delicious*  
   
 **beef**  
 In name:   
@@ -71,9 +73,8 @@ In name:
 In name:   
  - Mediterranean Chicken @ *Create-A-Bowl*  
  - Diced Chicken @ *Great Greens*  
- - Chicken Dumpling Soup @ *Great Greens*  
- - Chicken Piece Seasoned Baked @ *1849*  
- - Lemon Pepper Chicken Salad @ *Delicious*  
+ - Chicken Noodle Soup @ *Great Greens*  
+ - Seasoned Baked Chicken Quarters @ *1849*  
  - Italian Chicken @ *Global Kitchen*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-01)  
@@ -104,21 +105,12 @@ In name:
  - Chicken Dumpling Soup @ *Great Greens*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/lunch/2026-12-01)  
-**steak**  
-In name:   
- - Grilled Flank Steak @ *1849*  
-  
-**haddock**  
-In name:   
- - Baked Haddock w/Butter & Lemon @ *1849*  
-  
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
- - Grilled Flank Steak @ *1849*  
  - King's Hawaiian Sand Brat @ *King's Hawaiian*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
@@ -176,7 +168,7 @@ In name:
  - Chicken Wings Boneless Plain @ *Carson's 1849:  Available Between 11am-2pm*  
  - Sausage Links Chicken (halal) (AYCTE) @ *Eggcetera:  Available Between 11am-2pm*  
  - Diced Chicken @ *Great Greens*  
- - Chicken Dumpling Soup @ *Great Greens*  
+ - Chicken Noodle Soup @ *Great Greens*  
   
 In description:   
  - Meat Lovers w/ Bacon (Pork) Pizza Slice @ *Capital City Pizza*  

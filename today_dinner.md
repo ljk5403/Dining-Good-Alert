@@ -1,10 +1,14 @@
 # 2026-12-01 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-01T00:52:34-06:00">Updated at: 2026-12-01 00:52:34</time>  
+<time class="menu-updated" datetime="2026-12-01T22:27:56-06:00">Updated at: 2026-12-01 22:27:56</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-01)  
-**portabella**  
+**Chicken Drummies**  
 In name:   
- - Portabella Mushroom Ravioli Plain @ *Buona Cucina*  
+ - Chicken Drummies @ *Fired Up*  
+  
+**Pakoras**  
+In name:   
+ - Appetizer -  Pakoras Vegetable (Veg) @ *Global Kitchen*  
   
 **watermelon**  
 In name:   
@@ -12,26 +16,20 @@ In name:
   
 **curry**  
 In name:   
- - Squash Curry @ *Global Kitchen*  
   
 In description:   
- - Chicken Korma @ *Global Kitchen*  
+ - Appetizer -  Pakoras Vegetable (Veg) @ *Global Kitchen*  
   
 **beef**  
 In name:   
  - Beef & Chicken Meatballs @ *Buona Cucina*  
+ - Beef Ravioli Plain @ *Buona Cucina*  
  - Beef Mediterranean @ *Que Rico*  
   
 In description:   
+ - Shepherds Pie @ *1849*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
  - Grilled Blended Burger w/ Cheese @ *Fired Up*  
-  
-**pork**  
-In name:   
- - Southern Style Pork Spare Ribs @ *1849*  
-  
-In description:   
- - Italian Sausage w/ Pepper & Onions @ *Fired Up*  
   
 **chicken**  
 In name:   
@@ -40,34 +38,35 @@ In name:
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Plant Based Chicken Strips @ *Buona Cucina*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
- - Chicken Korma @ *Global Kitchen*  
+ - Chicken Drummies @ *Fired Up*  
+ - Teriyaki Chicken Fillet @ *Global Kitchen*  
  - Mediterranean Chicken @ *Que Rico*  
   
 In description:   
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-01)  
+**Tuna**  
+In name:   
+ - Tuna Salad @ *Delicious*  
+  
 **beef**  
 In name:   
  - Mediterranean Beef @ *Create-A-Bowl*  
  - Beef French Dip Sandwich @ *1849*  
  - Beef Taco Meat @ *Que Rico*  
   
-In description:   
- - Pork Bratwurst Sandwich @ *Fired Up*  
-  
 **pork**  
 In name:   
- - Pork Bratwurst Sandwich @ *Fired Up*  
+ - Pork Italian Sausage @ *Fired Up*  
  - Pork Carnita @ *Que Rico*  
   
 **chicken**  
 In name:   
  - Mediterranean Chicken @ *Create-A-Bowl*  
  - Diced Chicken @ *Great Greens*  
- - Chicken Dumpling Soup @ *Great Greens*  
+ - Chicken Noodle Soup @ *Great Greens*  
  - Brazilian Chicken w/ Salsa Vinaigrette @ *1849*  
- - Lemon Pepper Chicken Salad @ *Delicious*  
  - Italian Chicken @ *Global Kitchen*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-01)  
@@ -98,19 +97,9 @@ In description:
  - Sausage (Pork) & Pepperoni Pizza Slice @ *Global Kitchen*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-01)  
-**drumstick**  
+**Cod**  
 In name:   
- - Chicken Drumstick BBQ Glazed @ *1849*  
-  
-**Salmon**  
-In name:   
- - Hoisin BBQ Glazed Salmon @ *1849*  
-  
-**fish**  
-In name:   
-  
-In description:   
- - Hoisin BBQ Glazed Salmon @ *1849*  
+ - Cod Nuggets @ *1849*  
   
 **beef**  
 In name:   
@@ -132,7 +121,7 @@ In description:
   
 **chicken**  
 In name:   
- - Chicken Drumstick BBQ Glazed @ *1849*  
+ - Boneless Plain Chicken Wings @ *1849*  
  - Diced Chicken @ *Great Greens*  
  - Chicken Dumpling Soup @ *Great Greens*  
  - Pizza Slice BBQ Chicken & Bacon @ *Capital City Pizza*  
@@ -178,7 +167,7 @@ In name:
 In name:   
  - Mediterranean Chicken @ *Global*  
  - Diced Chicken @ *Great Greens*  
- - Chicken Dumpling Soup @ *Great Greens*  
+ - Chicken Noodle Soup @ *Great Greens*  
   
 In description:   
  - Meat Lovers w/ Bacon (Pork) Pizza Slice @ *Capital City Pizza*  
