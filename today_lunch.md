@@ -1,14 +1,55 @@
-# 2026-12-01 lunch  
+# 2026-12-02 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-01T22:27:55-06:00">Updated at: 2026-12-01 22:27:55</time>  
-## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-01)  
-**portabella**  
+<time class="menu-updated" datetime="2026-12-02T23:00:17-06:00">Updated at: 2026-12-02 23:00:17</time>  
+## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-02)  
+**Tuna**  
 In name:   
- - Portabella Mushroom Ravioli Plain @ *Buona Cucina*  
+ - Lemon Pepper Tuna Salad @ *Delicious*  
   
-**Shrimp**  
+**beef**  
 In name:   
- - Shrimp Curry - Mango @ *Global Kitchen*  
+ - Beef Chili @ *Great Greens*  
+ - Beef Broccoli Stir Fry w/Teriyaki Sauce @ *Global Kitchen*  
+ - Beef Taco Meat @ *Que Rico*  
+  
+In description:   
+ - Italian Meat Sauce @ *Buona Cucina*  
+ - Thin Crust Tavern Style Pepperoni Pizza @ *Capital City Pizza*  
+ - Pork Bratwurst Sandwich @ *Fired Up*  
+ - Plant Protein Broccoli Stir Fry (VN) @ *Global Kitchen*  
+  
+**pork**  
+In name:   
+ - Italian Pork Sausage @ *Buona Cucina*  
+ - Tavern Style Sausage Pizza (Pork) @ *Capital City Pizza*  
+ - Pork Bratwurst Sandwich @ *Fired Up*  
+ - Pork Carnita @ *Que Rico*  
+  
+**chicken**  
+In name:   
+ - Chicken Breast w/Balsamic BBQ Sauce @ *1849*  
+ - Diced Chicken @ *Great Greens*  
+ - Spicy Crispy Chicken Sandwich @ *Fired Up*  
+ - Fajita Chicken @ *Que Rico*  
+  
+In description:   
+ - Thin Crust Tavern Style Pepperoni Pizza @ *Capital City Pizza*  
+  
+## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-02)  
+**drumstick**  
+In name:   
+  
+In description:   
+ - Irish Roast Chicken w/Leeks and Bacon @ *1849*  
+  
+**Salmon**  
+In name:   
+ - Smoked Salmon @ *1849*  
+  
+**Tuna**  
+In name:   
+ - Tuna @ *Great Greens*  
+ - Tuna Salad @ *Delicious*  
   
 **watermelon**  
 In name:   
@@ -16,117 +57,85 @@ In name:
   
 **curry**  
 In name:   
- - Shrimp Curry - Mango @ *Global Kitchen*  
- - Curry Mango - Tofu @ *Global Kitchen*  
+ - Seitan & Coconut Thai Curry @ *1849*  
   
 **beef**  
 In name:   
- - Beef & Chicken Meatballs @ *Buona Cucina*  
- - Beef Mediterranean @ *Que Rico*  
-  
-In description:   
- - Pepperoni Pizza Slice @ *Capital City Pizza*  
- - Grilled Blended Burger w/ Cheese @ *Fired Up*  
-  
-**pork**  
-In name:   
- - Pork Spicy Citrus w/Bl Beans & Rice @ *1849*  
-  
-**chicken**  
-In name:   
- - Honey Mustard Chicken & Vegetables @ *1849*  
- - Diced Chicken @ *Great Greens*  
- - Chicken Dumpling Soup @ *Great Greens*  
- - Beef & Chicken Meatballs @ *Buona Cucina*  
- - Plant Based Chicken Strips @ *Buona Cucina*  
- - Lemon Pepper Chicken Salad @ *Delicious*  
- - Breaded Chicken Tenders @ *Fired Up*  
- - Mediterranean Chicken @ *Que Rico*  
-  
-In description:   
- - Pork Spicy Citrus w/Bl Beans & Rice @ *1849*  
- - Pepperoni Pizza Slice @ *Capital City Pizza*  
-  
-## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-01)  
-**broccoli rabe**  
-In name:   
- - Broccoli Rabe @ *1849*  
-  
-**Tuna**  
-In name:   
- - Tuna Salad @ *Delicious*  
-  
-**beef**  
-In name:   
- - Mediterranean Beef @ *Create-A-Bowl*  
- - Beef Harissa @ *1849*  
+ - Beef Chili @ *Great Greens*  
+ - Beef Barbacoa @ *Que Rico*  
  - Beef Taco Meat @ *Que Rico*  
   
-In description:   
- - Grilled Blended Burger w/ Cheese @ *Fired Up*  
-  
-**pork**  
-In name:   
- - Pork Carnita @ *Que Rico*  
-  
 **chicken**  
 In name:   
- - Mediterranean Chicken @ *Create-A-Bowl*  
- - Diced Chicken @ *Great Greens*  
- - Chicken Noodle Soup @ *Great Greens*  
- - Seasoned Baked Chicken Quarters @ *1849*  
- - Italian Chicken @ *Global Kitchen*  
+ - Irish Roast Chicken w/Leeks and Bacon @ *1849*  
+ - Chicken Wings Boneless Plain @ *Global Kitchen*  
   
-## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-01)  
-**Salmon**  
+## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-02)  
+**lamb**  
 In name:   
- - Salmon Philly Roll - FujiSan @ *Global Kitchen - Monsoon Kitchen Takeover*  
- - Salmon Spicy Roll - FujiSan @ *Global Kitchen - Monsoon Kitchen Takeover*  
+ - Rogan Josh (Lamb) @ *Global Kitchen - Monsoon Kitchen Takeover*  
   
-**Tilapia**  
+**Pakoras**  
 In name:   
- - Tilapia Chipotle Lime Crusted @ *Global Kitchen - Monsoon Kitchen Takeover*  
+ - Appetizer -  Pakoras Vegetable (Veg) @ *Global Kitchen - Monsoon Kitchen Takeover*  
+  
+**watermelon**  
+In name:   
+ - Watermelon Slices @ *Great Greens*  
   
 **curry**  
 In name:   
+ - VEGAN Thai Chick'n w/ Green Curry (VN) @ *1849*  
+ - Curry Potatoes @ *Global Kitchen - Monsoon Kitchen Takeover*  
   
 In description:   
- - Cauliflower Masala Taco @ *1849*  
- - Chana Saag w/ Tofu @ *Global Kitchen - Monsoon Kitchen Takeover*  
+ - Appetizer -  Pakoras Vegetable (Veg) @ *Global Kitchen - Monsoon Kitchen Takeover*  
   
-**beef**  
+**pork**  
 In name:   
- - Beef Chimichurri Taco @ *1849*  
+ - Roasted Pork Loin @ *1849*  
   
 **chicken**  
 In name:   
  - Lemon Pepper Chicken Salad @ *Delicious*  
+ - Chicken Vindaloo @ *Global Kitchen - Monsoon Kitchen Takeover*  
  - Diced Chicken @ *Great Greens*  
- - Chicken Dumpling Soup @ *Great Greens*  
   
-## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/lunch/2026-12-01)  
+In description:   
+ - Rogan Josh (Lamb) @ *Global Kitchen - Monsoon Kitchen Takeover*  
+  
+## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/lunch/2026-12-02)  
+**steak**  
+In name:   
+ - Pepper Steak Stir Fry @ *Global Kitchen*  
+  
+**watermelon**  
+In name:   
+ - Watermelon Slices @ *Great Greens*  
+  
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
+ - Beef Chili @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
- - King's Hawaiian Sand Brat @ *King's Hawaiian*  
+ - Pepper Steak Stir Fry @ *Global Kitchen*  
+ - Pepper and Plant Protein Stir Fry @ *Global Kitchen*  
+ - Italian Meat Sauce @ *Buona Cucina*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 **pork**  
 In name:   
+ - Island Spiced Pork w/ Pineapple Salsa @ *1849*  
  - Pork Carnita @ *Gordon Que Rico*  
- - Pork & Broccoli Stir Fry @ *Global Kitchen*  
-  
-In description:   
- - King's Hawaiian Sand Brat @ *King's Hawaiian*  
   
 **chicken**  
 In name:   
+ - Chicken Baked  (1 piece) @ *1849*  
+ - Chicken Gravy @ *1849*  
  - Sausage Links Chicken (halal) (AYCTE) @ *Gordon Eggcetera*  
  - Diced Chicken @ *Great Greens*  
- - Chicken Dumpling Soup @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Italian Chicken @ *Buona Cucina*  
  - Pizza Slice BBQ Chicken & Bacon @ *Capital City Pizza*  
@@ -134,44 +143,41 @@ In name:
 In description:   
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
-## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/lunch/2026-12-01)  
-**Shrimp**  
+## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/lunch/2026-12-02)  
+**portabella**  
 In name:   
- - Brazillian Shrimp in Coconut Sauce @ *Global Kitchen:  Available Between 11am-2pm*  
+ - Bulgogi Portabella Mushrooms @ *Global Kitchen:  Available Between 11am-2pm*  
   
-**watermelon**  
+**Bulgogi**  
 In name:   
- - Watermelon Slices @ *Great Greens*  
+ - Bulgogi Chicken Thighs @ *Global Kitchen:  Available Between 11am-2pm*  
+ - Bulgogi Portabella Mushrooms @ *Global Kitchen:  Available Between 11am-2pm*  
   
-**curry**  
+**steak**  
 In name:   
-  
-In description:   
- - Coconut Vegetable Stew @ *Global Kitchen:  Available Between 11am-2pm*  
+ - Pizza Slice Philly Cheesesteak @ *Capital City Pizza*  
   
 **beef**  
 In name:   
- - Beef Quesadilla @ *Fired Up:  Available Between 11am-2pm*  
+ - Beef Chili @ *Great Greens*  
   
 In description:   
- - Nacho Sheet Tray @ *Fired Up:  Available Between 11am-2pm*  
- - Meat Lovers w/ Bacon (Pork) Pizza Slice @ *Capital City Pizza*  
- - Pepperoni Pizza Slice @ *Capital City Pizza*  
+ - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
+ - Pizza Slice Philly Cheesesteak @ *Capital City Pizza*  
   
 **pork**  
 In name:   
- - Pork Sausage Links @ *Eggcetera:  Available Between 11am-2pm*  
- - Meat Lovers w/ Bacon (Pork) Pizza Slice @ *Capital City Pizza*  
+ - Pork Chop Adobo (1) @ *Carson's 1849:  Available Between 11am-2pm*  
+ - Pork Sausage Patties @ *Eggcetera:  Available Between 11am-2pm*  
+ - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
   
 **chicken**  
 In name:   
- - Chicken Wings Boneless Plain @ *Carson's 1849:  Available Between 11am-2pm*  
- - Sausage Links Chicken (halal) (AYCTE) @ *Eggcetera:  Available Between 11am-2pm*  
+ - Bulgogi Chicken Thighs @ *Global Kitchen:  Available Between 11am-2pm*  
+ - Buffalo Chicken Sliders @ *Fired Up:  Available Between 11am-2pm*  
  - Diced Chicken @ *Great Greens*  
- - Chicken Noodle Soup @ *Great Greens*  
   
 In description:   
- - Meat Lovers w/ Bacon (Pork) Pizza Slice @ *Capital City Pizza*  
- - Pepperoni Pizza Slice @ *Capital City Pizza*  
+ - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
   
   
