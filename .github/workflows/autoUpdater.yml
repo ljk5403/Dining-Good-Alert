@@ -5,7 +5,7 @@ on:
   push:
   workflow_dispatch:
   schedule:
-    - cron: '19 * * * *'
+    #- cron: '19 * * * *'
     #- cron: '0 * * * *'
     #- cron: '0 1,9,10,11,12,15,16,17,18 * * *'
 
@@ -25,10 +25,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip3 install beautifulsoup4
-          pip3 install requests
+        run: python3 -m pip install --quiet beautifulsoup4 requests
       - name: move old to backup and generate new menus
         run: |
           python -c 'import Dining_Hall_scrapper; Dining_Hall_scrapper.github_autoUpdater()'
