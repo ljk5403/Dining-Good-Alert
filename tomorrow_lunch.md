@@ -1,6 +1,6 @@
 # 2026-12-04 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-03T17:05:43-06:00">Updated at: 2026-12-03 17:05:43</time>  
+<time class="menu-updated" datetime="2026-12-03T17:13:04-06:00">Updated at: 2026-12-03 17:13:04</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-04)  
 **Chicken Drumstick Gochujang Glazed**  
 In name:   
