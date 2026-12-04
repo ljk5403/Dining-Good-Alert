@@ -1,6 +1,6 @@
 # 2026-12-04 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-04T12:19:23-06:00">Updated at: 2026-12-04 12:19:23</time>  
+<time class="menu-updated" datetime="2026-12-04T13:19:19-06:00">Updated at: 2026-12-04 13:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-04)  
 **Chicken Drumstick Gochujang Glazed**  
 In name:   
@@ -9,10 +9,6 @@ In name:
 **drumstick**  
 In name:   
  - Chicken Drumstick Gochujang Glazed @ *1849*  
-  
-**Salmon**  
-In name:   
- - Grilled Sesame Ginger Salmon @ *1849*  
   
 **clam**  
 In name:   
@@ -44,6 +40,7 @@ In description:
   
 **pork**  
 In name:   
+ - Pork Adobo @ *1849*  
  - Meat Lovers w/ Bacon (Pork) Pizza Slice @ *Capital City Pizza*  
   
 In description:   
