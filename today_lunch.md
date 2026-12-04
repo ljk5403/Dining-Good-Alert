@@ -1,6 +1,6 @@
 # 2026-12-04 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-04T16:19:17-06:00">Updated at: 2026-12-04 16:19:17</time>  
+<time class="menu-updated" datetime="2026-12-04T17:19:19-06:00">Updated at: 2026-12-04 17:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-04)  
 **Chicken Drumstick Gochujang Glazed**  
 In name:   
@@ -111,12 +111,20 @@ In name:
 In description:   
  - Grilled Flank Steak @ *1849*  
   
+**pork**  
+In name:   
+  
+In description:   
+ - Kale, Sausage & Potato Soup @ *Great Greens*  
+  
 **chicken**  
 In name:   
  - Lemon Pepper Chicken Salad @ *Delicious*  
  - Chicken Tinga @ *Global Kitchen - Monsoon Kitchen Takeover*  
  - Diced Chicken @ *Great Greens*  
- - Chicken Noodle Soup @ *Great Greens*  
+  
+In description:   
+ - Kale, Sausage & Potato Soup @ *Great Greens*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/lunch/2026-12-04)  
 **steak**  
