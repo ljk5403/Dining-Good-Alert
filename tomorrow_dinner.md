@@ -1,6 +1,6 @@
 # 2026-12-05 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-04T11:19:20-06:00">Updated at: 2026-12-04 11:19:20</time>  
+<time class="menu-updated" datetime="2026-12-04T12:19:29-06:00">Updated at: 2026-12-04 12:19:29</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-05)  
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-05)  
 **FiIipino Pork Spring Roll**  
