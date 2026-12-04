@@ -1,6 +1,6 @@
 # 2026-12-03 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-03T19:19:29-06:00">Updated at: 2026-12-03 19:19:29</time>  
+<time class="menu-updated" datetime="2026-12-03T20:19:19-06:00">Updated at: 2026-12-03 20:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-03)  
 **Tilapia**  
 In name:   
@@ -63,9 +63,9 @@ In name:
 In name:   
  - Country Fried Steak @ *1849*  
   
-**haddock**  
+**Salmon**  
 In name:   
- - Haddock Ginger Glazed (AYCTE) @ *1849*  
+ - Blackened Salmon @ *1849*  
   
 **beef**  
 In name:   
