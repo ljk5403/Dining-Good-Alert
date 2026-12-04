@@ -1,6 +1,6 @@
 # 2026-12-03 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-03T18:19:21-06:00">Updated at: 2026-12-03 18:19:21</time>  
+<time class="menu-updated" datetime="2026-12-03T19:19:28-06:00">Updated at: 2026-12-03 19:19:28</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-03)  
 **steak**  
 In name:   
@@ -77,12 +77,20 @@ In name:
  - Beef @ *Global Kitchen*  
  - Beef Taco Meat @ *Que Rico*  
   
+**pork**  
+In name:   
+  
+In description:   
+ - Kale, Sausage & Potato Soup @ *Great Greens*  
+  
 **chicken**  
 In name:   
  - Bulgogi Chicken @ *Create-A-Bowl*  
- - Chicken Dumpling Soup @ *Great Greens*  
  - Chicken Drumstick Teriyaki Glazed @ *1849*  
  - Chicken Tinga @ *Que Rico*  
+  
+In description:   
+ - Kale, Sausage & Potato Soup @ *Great Greens*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-03)  
 **Cod**  
