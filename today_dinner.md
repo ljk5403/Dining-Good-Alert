@@ -1,6 +1,6 @@
 # 2026-12-04 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-04T10:19:18-06:00">Updated at: 2026-12-04 10:19:18</time>  
+<time class="menu-updated" datetime="2026-12-04T11:19:18-06:00">Updated at: 2026-12-04 11:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-04)  
 **duck**  
 In name:   
@@ -125,6 +125,7 @@ In name:
  - Honey Lime Chicken Breast @ *1849*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
  - Diced Chicken @ *Great Greens*  
+ - Chicken Noodle Soup @ *Great Greens*  
   
 In description:   
  - Cracker Crusted Cod w/ Lemon Sauce @ *1849*  

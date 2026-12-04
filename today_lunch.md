@@ -1,6 +1,6 @@
 # 2026-12-04 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-04T10:19:17-06:00">Updated at: 2026-12-04 10:19:17</time>  
+<time class="menu-updated" datetime="2026-12-04T11:19:17-06:00">Updated at: 2026-12-04 11:19:17</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-04)  
 **Chicken Drumstick Gochujang Glazed**  
 In name:   
@@ -96,7 +96,7 @@ In name:
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
- - Italian Chicken @ *Global Kitchen*  
+ - Mediterranean Chicken @ *Global Kitchen*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-04)  
 **steak**  
@@ -119,6 +119,7 @@ In name:
  - Lemon Pepper Chicken Salad @ *Delicious*  
  - Chicken Tinga @ *Global Kitchen - Monsoon Kitchen Takeover*  
  - Diced Chicken @ *Great Greens*  
+ - Chicken Noodle Soup @ *Great Greens*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/lunch/2026-12-04)  
 **steak**  
@@ -127,9 +128,12 @@ In name:
 In description:   
  - Montreal Chicken @ *1849*  
   
+**Shrimp**  
+In name:   
+ - Shrimp Etouffee @ *1849*  
+  
 **Cod**  
 In name:   
- - Breaded Cod @ *1849*  
   
 In description:   
  - King's Hawaiian Petite Fish Sandwich @ *King's Hawaiian*  
@@ -142,9 +146,6 @@ In name:
 In name:   
  - King's Hawaiian Petite Fish Sandwich @ *King's Hawaiian*  
  - Vegan Fish Sandwich @ *King's Hawaiian*  
-  
-In description:   
- - Breaded Cod @ *1849*  
   
 **beef**  
 In name:   
