@@ -1,8 +1,12 @@
 # 2026-12-05 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-05T10:19:16-06:00">Updated at: 2026-12-05 10:19:16</time>  
+<time class="menu-updated" datetime="2026-12-05T11:19:17-06:00">Updated at: 2026-12-05 11:19:17</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-05)  
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-05)  
+**portabella**  
+In name:   
+ - Portabella Mushroom Ravioli Plain @ *Global Kitchen*  
+  
 **watermelon**  
 In name:   
  - Watermelon Slices @ *Great Greens*  
@@ -73,6 +77,7 @@ In description:
 In name:   
  - Pork Carnita @ *Gordon Que Rico*  
  - Chorizo Sausage Patties (Pork) @ *Eggcetera*  
+ - Italian Pork Sausage @ *Buona Cucina*  
   
 In description:   
  - Kale, Sausage & Potato Soup @ *Great Greens*  
@@ -83,7 +88,6 @@ In name:
  - Sausage Links Chicken (halal) (AYCTE) @ *Eggcetera*  
  - Diced Chicken @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
- - Italian Chicken @ *Buona Cucina*  
  - Pizza Slice BBQ Chicken & Bacon @ *Capital City Pizza*  
   
 In description:   
