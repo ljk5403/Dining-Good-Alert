@@ -1,6 +1,6 @@
 # 2026-12-04 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-04T19:19:16-06:00">Updated at: 2026-12-04 19:19:16</time>  
+<time class="menu-updated" datetime="2026-12-04T20:19:27-06:00">Updated at: 2026-12-04 20:19:27</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-04)  
 **Chicken Drumstick Gochujang Glazed**  
 In name:   
@@ -64,10 +64,6 @@ In description:
 In name:   
  - Sauteed Shrimp @ *Que Rico*  
   
-**clam**  
-In name:   
- - Clam Chowder @ *Great Greens*  
-  
 **Tuna**  
 In name:   
  - Tuna Salad @ *Delicious*  
@@ -93,6 +89,7 @@ In name:
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
+ - Chicken Chili @ *Great Greens*  
  - Mediterranean Chicken @ *Global Kitchen*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-04)  

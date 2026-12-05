@@ -1,6 +1,6 @@
 # 2026-12-04 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-04T19:19:17-06:00">Updated at: 2026-12-04 19:19:17</time>  
+<time class="menu-updated" datetime="2026-12-04T20:19:28-06:00">Updated at: 2026-12-04 20:19:28</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-04)  
 **duck**  
 In name:   
@@ -70,17 +70,15 @@ In name:
 In description:   
  - Portobello Mushroom Stroganoff @ *1849*  
   
+**drumstick**  
+In name:   
+  
+In description:   
+ - Irish Roast Chicken w/Leeks and Bacon @ *1849*  
+  
 **haddock**  
 In name:   
  - Baked Haddock w/Butter & Lemon @ *1849*  
-  
-**Shrimp**  
-In name:   
- - Sauteed Shrimp @ *Que Rico*  
-  
-**clam**  
-In name:   
- - Clam Chowder @ *Great Greens*  
   
 **beef**  
 In name:   
@@ -90,11 +88,16 @@ In name:
 In description:   
  - Vegan Taco Filling @ *Que Rico*  
   
+**pork**  
+In name:   
+ - Pork Carnita @ *Que Rico*  
+  
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
- - Blackened Chicken @ *1849*  
- - Grilled Chicken Sandwich @ *Fired Up*  
+ - Chicken Chili @ *Great Greens*  
+ - Irish Roast Chicken w/Leeks and Bacon @ *1849*  
+ - Spicy Crispy Chicken Sandwich @ *Fired Up*  
  - Italian Chicken @ *Global Kitchen*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-04)  
