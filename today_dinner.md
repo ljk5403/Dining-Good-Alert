@@ -1,6 +1,6 @@
 # 2026-12-04 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-04T18:19:18-06:00">Updated at: 2026-12-04 18:19:18</time>  
+<time class="menu-updated" datetime="2026-12-04T19:19:17-06:00">Updated at: 2026-12-04 19:19:17</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-04)  
 **duck**  
 In name:   
@@ -84,6 +84,7 @@ In name:
   
 **beef**  
 In name:   
+ - Beef Chili w/ Beans @ *Create-A-Bowl*  
  - Beef Taco Meat @ *Que Rico*  
   
 In description:   
@@ -142,6 +143,10 @@ In name:
 In name:   
  - Blackened Catfish @ *1849*  
   
+**Shrimp**  
+In name:   
+ - Shrimp Etouffee @ *1849*  
+  
 **Cod**  
 In name:   
   
@@ -181,7 +186,6 @@ In name:
   
 **chicken**  
 In name:   
- - Jamaican Jerk Chicken @ *1849*  
  - Diced Chicken @ *Great Greens*  
  - Pizza Slice BBQ Chicken & Bacon @ *Capital City Pizza*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
