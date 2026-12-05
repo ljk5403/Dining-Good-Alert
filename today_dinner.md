@@ -1,6 +1,6 @@
 # 2026-12-04 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-04T17:19:20-06:00">Updated at: 2026-12-04 17:19:20</time>  
+<time class="menu-updated" datetime="2026-12-04T18:19:18-06:00">Updated at: 2026-12-04 18:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-04)  
 **duck**  
 In name:   
@@ -70,9 +70,9 @@ In name:
 In description:   
  - Portobello Mushroom Stroganoff @ *1849*  
   
-**Salmon**  
+**haddock**  
 In name:   
- - Baked Salmon w/ Lemon Dill Sauce @ *1849*  
+ - Baked Haddock w/Butter & Lemon @ *1849*  
   
 **Shrimp**  
 In name:   
@@ -95,9 +95,6 @@ In name:
  - Blackened Chicken @ *1849*  
  - Grilled Chicken Sandwich @ *Fired Up*  
  - Italian Chicken @ *Global Kitchen*  
-  
-In description:   
- - Baked Salmon w/ Lemon Dill Sauce @ *1849*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-04)  
 **Cod**  
