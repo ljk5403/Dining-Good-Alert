@@ -1,6 +1,6 @@
 # 2026-12-06 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-06T14:19:19-06:00">Updated at: 2026-12-06 14:19:19</time>  
+<time class="menu-updated" datetime="2026-12-06T15:19:18-06:00">Updated at: 2026-12-06 15:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-06)  
 **beef**  
 In name:   
@@ -36,6 +36,7 @@ In name:
   
 **beef**  
 In name:   
+ - Beef Chili @ *Great Greens*  
  - Beef & Tater Tot Bake @ *1849*  
  - Beef & Chicken Meatballs @ *Global Kitchen*  
  - Beef Taco Meat @ *Que Rico*  
@@ -50,7 +51,6 @@ In name:
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
- - Chicken Chili @ *Great Greens*  
  - Chicken Tenders Breaded @ *Fired Up*  
  - Beef & Chicken Meatballs @ *Global Kitchen*  
  - Plant Based Chicken Strips @ *Global Kitchen*  
