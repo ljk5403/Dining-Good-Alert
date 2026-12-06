@@ -1,6 +1,6 @@
 # 2026-12-05 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-05T18:19:18-06:00">Updated at: 2026-12-05 18:19:18</time>  
+<time class="menu-updated" datetime="2026-12-05T19:19:18-06:00">Updated at: 2026-12-05 19:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-05)  
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-05)  
 **portabella**  
@@ -86,7 +86,6 @@ In description:
   
 **pork**  
 In name:   
- - Pork Carnita @ *Gordon Que Rico*  
   
 In description:   
  - Kale, Sausage & Potato Soup @ *Great Greens*  
@@ -94,6 +93,7 @@ In description:
 **chicken**  
 In name:   
  - Huli Huli Chicken @ *1849*  
+ - Chicken Tinga @ *Gordon Que Rico*  
  - Diced Chicken @ *Great Greens*  
  - Pizza Slice BBQ Chicken & Bacon @ *Capital City Pizza*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
