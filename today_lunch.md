@@ -1,6 +1,6 @@
 # 2026-12-06 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-06T11:19:16-06:00">Updated at: 2026-12-06 11:19:16</time>  
+<time class="menu-updated" datetime="2026-12-06T12:19:19-06:00">Updated at: 2026-12-06 12:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-06)  
 **steak**  
 In name:   
@@ -87,13 +87,13 @@ In description:
 **pork**  
 In name:   
  - Jerk Pork Chop @ *1849*  
- - Pork Carnita @ *Gordon Que Rico*  
  - Biscuits & Pork Gravy @ *Eggcetera*  
  - Chorizo Sausage Patties (Pork) @ *Eggcetera*  
   
 **chicken**  
 In name:   
  - Chicken Drumstick Mango Habanero @ *1849*  
+ - Chicken Tinga @ *Gordon Que Rico*  
  - Sausage Links Chicken (halal) (AYCTE) @ *Eggcetera*  
  - Diced Chicken @ *Great Greens*  
  - Chicken Chili @ *Great Greens*  
