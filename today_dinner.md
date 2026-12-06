@@ -1,6 +1,6 @@
 # 2026-12-05 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-05T17:19:22-06:00">Updated at: 2026-12-05 17:19:22</time>  
+<time class="menu-updated" datetime="2026-12-05T18:19:18-06:00">Updated at: 2026-12-05 18:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-05)  
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-05)  
 **portabella**  
@@ -10,10 +10,6 @@ In name:
 **FiIipino Pork Spring Roll**  
 In name:   
  - FiIipino Pork Spring Roll @ *1849*  
-  
-**watermelon**  
-In name:   
- - Watermelon Slices @ *Great Greens*  
   
 **Filipino Pork Sausage**  
 In name:   
