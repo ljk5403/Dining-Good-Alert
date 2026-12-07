@@ -1,6 +1,6 @@
 # 2026-12-07 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-06T18:19:23-06:00">Updated at: 2026-12-06 18:19:23</time>  
+<time class="menu-updated" datetime="2026-12-06T19:19:24-06:00">Updated at: 2026-12-06 19:19:24</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-07)  
 **Samosas**  
 In name:   

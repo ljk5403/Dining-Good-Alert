@@ -1,7 +1,11 @@
 # 2026-12-06 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-06T18:19:19-06:00">Updated at: 2026-12-06 18:19:19</time>  
+<time class="menu-updated" datetime="2026-12-06T19:19:22-06:00">Updated at: 2026-12-06 19:19:22</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-06)  
+**Shrimp**  
+In name:   
+ - Sweet & Sour Shrimp @ *Global Kitchen*  
+  
 **beef**  
 In name:   
  - Corned Beef @ *1849*  
@@ -23,7 +27,6 @@ In name:
  - Diced Chicken @ *Great Greens*  
  - Chicken Chili @ *Great Greens*  
  - Chicken Salad @ *Delicious*  
- - General Tso's Chicken @ *Global Kitchen*  
  - Fajita Chicken @ *Que Rico*  
   
 In description:   
@@ -34,26 +37,25 @@ In description:
 In name:   
  - Cracker Crusted Cod w/ Lemon Sauce @ *1849*  
   
-**curry**  
-In name:   
- - Seitan & Coconut Thai Curry @ *1849*  
-  
 **beef**  
 In name:   
- - Beef Chili @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Global Kitchen*  
  - Beef Taco Meat @ *Que Rico*  
   
 In description:   
- - Italian Meat Sauce @ *Global Kitchen*  
+ - Bratwurst @ *1849*  
   
 **pork**  
 In name:   
  - Pork Carnita @ *Que Rico*  
   
+In description:   
+ - Bratwurst @ *1849*  
+  
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
+ - Lemon Chicken Rice Soup @ *Great Greens*  
  - Chicken Tenders Breaded @ *Fired Up*  
  - Beef & Chicken Meatballs @ *Global Kitchen*  
  - Plant Based Chicken Strips @ *Global Kitchen*  
@@ -65,12 +67,10 @@ In description:
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-06)  
 **curry**  
 In name:   
- - Mango Beef Curry @ *1849*  
  - Thai Veggie Meatballs w/ Green Curry @ *1849*  
   
 **beef**  
 In name:   
- - Mango Beef Curry @ *1849*  
  - Beef Taco Meat @ *Gordon Que Rico*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
@@ -84,6 +84,7 @@ In name:
   
 **chicken**  
 In name:   
+ - Boneless Plain Chicken Wings @ *1849*  
  - Chicken Tinga @ *Gordon Que Rico*  
  - Diced Chicken @ *Great Greens*  
  - Chicken Chili @ *Great Greens*  

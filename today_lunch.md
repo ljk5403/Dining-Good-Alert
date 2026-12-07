@@ -1,6 +1,6 @@
 # 2026-12-06 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-06T18:19:18-06:00">Updated at: 2026-12-06 18:19:18</time>  
+<time class="menu-updated" datetime="2026-12-06T19:19:21-06:00">Updated at: 2026-12-06 19:19:21</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-06)  
 **steak**  
 In name:   
@@ -48,7 +48,6 @@ In description:
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-06)  
 **beef**  
 In name:   
- - Beef Chili @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Global Kitchen*  
  - Beef Taco Meat @ *Que Rico*  
   
@@ -63,6 +62,7 @@ In name:
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
+ - Lemon Chicken Rice Soup @ *Great Greens*  
  - Sausage Links Chicken (halal) (AYCTE) @ *1849*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
  - Crispy Chicken Sandwich @ *Fired Up*  
