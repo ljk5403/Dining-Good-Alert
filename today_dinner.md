@@ -1,6 +1,6 @@
 # 2026-12-07 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-07T06:19:21-06:00">Updated at: 2026-12-07 06:19:21</time>  
+<time class="menu-updated" datetime="2026-12-07T07:19:18-06:00">Updated at: 2026-12-07 07:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-07)  
 **Samosas**  
 In name:   
@@ -9,7 +9,6 @@ In name:
 **Tuna**  
 In name:   
  - Tuna @ *Great Greens*  
- - Lemon Pepper Tuna Salad @ *Delicious*  
   
 **curry**  
 In name:   
@@ -149,7 +148,6 @@ In name:
  - Lemon Chicken Rice Soup @ *Great Greens*  
  - Chicken @ *Global Kitchen*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
- - Lemon Pepper Chicken Salad @ *Delicious*  
   
 In description:   
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
