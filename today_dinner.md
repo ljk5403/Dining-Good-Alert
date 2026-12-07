@@ -1,6 +1,6 @@
 # 2026-12-07 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-07T15:19:19-06:00">Updated at: 2026-12-07 15:19:19</time>  
+<time class="menu-updated" datetime="2026-12-07T16:19:22-06:00">Updated at: 2026-12-07 16:19:22</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-07)  
 **Samosas**  
 In name:   
@@ -80,7 +80,7 @@ In name:
  - Ground Chicken Curry @ *Create-A-Bowl*  
  - Lemon Chicken Rice Soup @ *Great Greens*  
  - General Tso's Chicken @ *1849*  
- - Crispy Buffalo Chicken Sandwich @ *Fired Up*  
+ - Chicken Tenders Breaded @ *Fired Up*  
  - Taco Chicken @ *Que Rico*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-07)  
@@ -108,6 +108,10 @@ In name:
 **Shrimp**  
 In name:   
  - Shrimp Curry @ *Global Kitchen*  
+  
+**Tilapia**  
+In name:   
+ - Blackened Tilapia @ *1849*  
   
 **Tuna**  
 In name:   
