@@ -1,6 +1,6 @@
 # 2026-12-07 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-07T10:19:21-06:00">Updated at: 2026-12-07 10:19:21</time>  
+<time class="menu-updated" datetime="2026-12-07T11:19:18-06:00">Updated at: 2026-12-07 11:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-07)  
 **Tuna**  
 In name:   
@@ -138,7 +138,6 @@ In description:
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
- - Beef @ *Global Kitchen*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
@@ -161,7 +160,6 @@ In name:
  - Chicken Tinga @ *Gordon Que Rico*  
  - Lemon Chicken Rice Soup @ *Great Greens*  
  - Marrakech Chicken Breast @ *Global Kitchen*  
- - Chicken @ *Global Kitchen*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
