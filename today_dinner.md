@@ -1,6 +1,6 @@
 # 2026-12-07 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-07T16:19:22-06:00">Updated at: 2026-12-07 16:19:22</time>  
+<time class="menu-updated" datetime="2026-12-07T17:19:22-06:00">Updated at: 2026-12-07 17:19:22</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-07)  
 **Samosas**  
 In name:   
@@ -130,7 +130,6 @@ In name:
 In name:   
  - Beef Stew @ *1849*  
  - Beef Taco Meat @ *Gordon Que Rico*  
- - Beef @ *Global Kitchen*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
@@ -150,7 +149,6 @@ In name:
  - Chicken Tinga @ *Gordon Que Rico*  
  - King's Hawaiian Sand Chicken Spicy Crisp @ *King's Hawaiian*  
  - Lemon Chicken Rice Soup @ *Great Greens*  
- - Chicken @ *Global Kitchen*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
