@@ -1,6 +1,6 @@
 # 2026-12-07 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-07T12:19:19-06:00">Updated at: 2026-12-07 12:19:19</time>  
+<time class="menu-updated" datetime="2026-12-07T14:19:19-06:00">Updated at: 2026-12-07 14:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-07)  
 **Tuna**  
 In name:   
@@ -9,7 +9,8 @@ In name:
 **beef**  
 In name:   
  - Beef Sirloin Tips @ *1849*  
- - Beef Bean & Carrot Stir Fry @ *Global Kitchen*  
+ - Beef Tortellini @ *Buona Cucina*  
+ - Beef Broccoli Stir Fry @ *Global Kitchen*  
  - Beef Taco Meat @ *Que Rico*  
   
 In description:   
@@ -197,7 +198,7 @@ In description:
   
 **chicken**  
 In name:   
- - Spicy Lo Mein w/Chicken @ *Global Kitchen:  Available Between 11am-2pm*  
+ - Sweet & Spicy Orange Chicken @ *Global Kitchen:  Available Between 11am-2pm*  
  - Lemon Chicken Rice Soup @ *Great Greens*  
  - Chicken, Bacon, Jalapeno Pizza @ *Capital City Pizza*  
   
