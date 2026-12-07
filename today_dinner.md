@@ -1,6 +1,6 @@
 # 2026-12-06 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-06T17:19:21-06:00">Updated at: 2026-12-06 17:19:21</time>  
+<time class="menu-updated" datetime="2026-12-06T18:19:19-06:00">Updated at: 2026-12-06 18:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-06)  
 **beef**  
 In name:   
@@ -34,10 +34,13 @@ In description:
 In name:   
  - Cracker Crusted Cod w/ Lemon Sauce @ *1849*  
   
+**curry**  
+In name:   
+ - Seitan & Coconut Thai Curry @ *1849*  
+  
 **beef**  
 In name:   
  - Beef Chili @ *Great Greens*  
- - Beef & Tater Tot Bake @ *1849*  
  - Beef & Chicken Meatballs @ *Global Kitchen*  
  - Beef Taco Meat @ *Que Rico*  
   

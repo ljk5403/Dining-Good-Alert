@@ -1,6 +1,6 @@
 # 2026-12-08 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-06T17:19:27-06:00">Updated at: 2026-12-06 17:19:27</time>  
+<time class="menu-updated" datetime="2026-12-06T18:19:24-06:00">Updated at: 2026-12-06 18:19:24</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-08)  
 **Tandoori Chicken**  
 In name:   
