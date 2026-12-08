@@ -1,6 +1,6 @@
 # 2026-12-07 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-07T17:19:22-06:00">Updated at: 2026-12-07 17:19:22</time>  
+<time class="menu-updated" datetime="2026-12-07T18:19:23-06:00">Updated at: 2026-12-07 18:19:23</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-07)  
 **Samosas**  
 In name:   
@@ -17,6 +17,7 @@ In name:
   
 **beef**  
 In name:   
+ - Beef Ravioli Plain @ *Buona Cucina*  
  - Beef Bombay Curry @ *Global Kitchen*  
  - Beef Taco Meat @ *Que Rico*  
   
@@ -29,6 +30,7 @@ In description:
 In name:   
  - Italian Pork Sausage @ *Buona Cucina*  
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
+ - Pork Carnita @ *Que Rico*  
   
 In description:   
  - Pizza Slice Sausage @ *Capital City Pizza*  
@@ -37,7 +39,7 @@ In description:
 In name:   
  - BBQ Chicken Wings Bone-In @ *1849*  
  - Lemon Chicken Rice Soup @ *Great Greens*  
- - Crispy Buffalo Chicken Sandwich @ *Fired Up*  
+ - Spicy Crispy Chicken Sandwich @ *Fired Up*  
  - Chicken Tinga @ *Que Rico*  
   
 In description:   
@@ -58,11 +60,11 @@ In name:
   
 **curry**  
 In name:   
- - Ground Chicken Curry @ *Create-A-Bowl*  
  - Curry Potatoes @ *Create-A-Bowl*  
   
 In description:   
  - Appetizer -  Pakoras Vegetable (Veg) @ *Create-A-Bowl*  
+ - Chicken Tikka Masala @ *Create-A-Bowl*  
   
 **beef**  
 In name:   
@@ -77,7 +79,7 @@ In description:
   
 **chicken**  
 In name:   
- - Ground Chicken Curry @ *Create-A-Bowl*  
+ - Chicken Tikka Masala @ *Create-A-Bowl*  
  - Lemon Chicken Rice Soup @ *Great Greens*  
  - General Tso's Chicken @ *1849*  
  - Chicken Tenders Breaded @ *Fired Up*  
@@ -128,7 +130,6 @@ In name:
   
 **beef**  
 In name:   
- - Beef Stew @ *1849*  
  - Beef Taco Meat @ *Gordon Que Rico*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
