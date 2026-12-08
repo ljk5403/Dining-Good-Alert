@@ -1,10 +1,18 @@
 # 2026-12-07 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-07T18:19:23-06:00">Updated at: 2026-12-07 18:19:23</time>  
+<time class="menu-updated" datetime="2026-12-07T19:19:17-06:00">Updated at: 2026-12-07 19:19:17</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-07)  
+**Chicken Drumstick Gochujang Glazed**  
+In name:   
+ - Chicken Drumstick Gochujang Glazed @ *1849*  
+  
 **Samosas**  
 In name:   
  - Samosas @ *Global Kitchen*  
+  
+**drumstick**  
+In name:   
+ - Chicken Drumstick Gochujang Glazed @ *1849*  
   
 **Tuna**  
 In name:   
@@ -25,6 +33,7 @@ In description:
  - Burnt Ends @ *1849*  
  - Italian Meat Sauce @ *Buona Cucina*  
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
+ - Blended Hamburger @ *Fired Up*  
   
 **pork**  
 In name:   
@@ -37,9 +46,8 @@ In description:
   
 **chicken**  
 In name:   
- - BBQ Chicken Wings Bone-In @ *1849*  
+ - Chicken Drumstick Gochujang Glazed @ *1849*  
  - Lemon Chicken Rice Soup @ *Great Greens*  
- - Spicy Crispy Chicken Sandwich @ *Fired Up*  
  - Chicken Tinga @ *Que Rico*  
   
 In description:   
