@@ -1,10 +1,10 @@
 # 2026-12-08 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-08T15:19:19-06:00">Updated at: 2026-12-08 15:19:19</time>  
+<time class="menu-updated" datetime="2026-12-08T16:19:19-06:00">Updated at: 2026-12-08 16:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-08)  
-**Shrimp**  
+**Tandoori Chicken**  
 In name:   
- - Sweet & Sour Shrimp @ *Global Kitchen*  
+ - Tandoori Chicken @ *Global Kitchen*  
   
 **Tuna**  
 In name:   
@@ -13,6 +13,12 @@ In name:
 **watermelon**  
 In name:   
  - Watermelon Slices @ *Great Greens*  
+  
+**curry**  
+In name:   
+  
+In description:   
+ - Tofu & Vegetable Tikka Masala @ *Global Kitchen*  
   
 **beef**  
 In name:   
@@ -35,6 +41,7 @@ In name:
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Plant Based Chicken Strips @ *Buona Cucina*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
+ - Tandoori Chicken @ *Global Kitchen*  
  - Mediterranean Chicken @ *Que Rico*  
   
 In description:   
@@ -101,6 +108,12 @@ In name:
 In name:   
  - Watermelon Slices @ *Great Greens*  
   
+**curry**  
+In name:   
+  
+In description:   
+ - Chicken Ala King over Biscuit @ *1849*  
+  
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
@@ -125,6 +138,7 @@ In description:
 **chicken**  
 In name:   
  - Jamaican Jerk Chicken @ *1849*  
+ - Chicken Ala King over Biscuit @ *1849*  
  - Chicken Tinga @ *Gordon Que Rico*  
  - Chicken Dumpling Soup @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
