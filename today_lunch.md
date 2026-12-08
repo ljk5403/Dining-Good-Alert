@@ -1,6 +1,6 @@
 # 2026-12-08 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-08T12:19:20-06:00">Updated at: 2026-12-08 12:19:20</time>  
+<time class="menu-updated" datetime="2026-12-08T13:19:18-06:00">Updated at: 2026-12-08 13:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-08)  
 **Tandoori Chicken**  
 In name:   
@@ -44,7 +44,6 @@ In name:
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Plant Based Chicken Strips @ *Buona Cucina*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
- - Chicken Parmesan Sandwich @ *Fired Up*  
  - Tandoori Chicken @ *Global Kitchen*  
  - Mediterranean Chicken @ *Que Rico*  
   
@@ -96,10 +95,13 @@ In name:
 In name:   
  - Beef Taco Meat @ *Global Kitchen - Monsoon Kitchen Takeover*  
   
+**pork**  
+In name:   
+ - Pork Carnita @ *Global Kitchen - Monsoon Kitchen Takeover*  
+  
 **chicken**  
 In name:   
  - Chicken Banh Mi @ *1849*  
- - Chicken Tinga @ *Global Kitchen - Monsoon Kitchen Takeover*  
  - Chicken Dumpling Soup @ *Great Greens*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/lunch/2026-12-08)  
