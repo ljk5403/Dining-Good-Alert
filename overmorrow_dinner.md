@@ -1,6 +1,6 @@
 # 2026-12-10 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-08T14:19:27-06:00">Updated at: 2026-12-08 14:19:27</time>  
+<time class="menu-updated" datetime="2026-12-08T15:19:24-06:00">Updated at: 2026-12-08 15:19:24</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-10)  
 **fish**  
 In name:   
