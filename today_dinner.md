@@ -1,6 +1,6 @@
 # 2026-12-08 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-08T17:19:21-06:00">Updated at: 2026-12-08 17:19:21</time>  
+<time class="menu-updated" datetime="2026-12-08T18:19:19-06:00">Updated at: 2026-12-08 18:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-08)  
 **Tandoori Chicken**  
 In name:   
@@ -75,7 +75,7 @@ In name:
  - Mediterranean Chicken @ *Create-A-Bowl*  
  - Chicken Dumpling Soup @ *Great Greens*  
  - Smoked Chicken Drumstick @ *1849*  
- - Chicken Tenders Breaded @ *Fired Up*  
+ - Crispy Buffalo Chicken Sandwich @ *Fired Up*  
  - Italian Chicken @ *Global Kitchen*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-08)  
