@@ -1,6 +1,6 @@
 # 2026-12-10 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-09T10:19:26-06:00">Updated at: 2026-12-09 10:19:26</time>  
+<time class="menu-updated" datetime="2026-12-09T11:19:29-06:00">Updated at: 2026-12-09 11:19:29</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-10)  
 **fish**  
 In name:   
@@ -136,22 +136,6 @@ In name:
 In name:   
  - Chicken Drumstick Gochujang Glazed @ *1849*  
   
-**fish**  
-In name:   
-  
-In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
-  
-**Tuna**  
-In name:   
- - Tuna @ *Great Greens*  
-  
-**curry**  
-In name:   
-  
-In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
-  
 **beef**  
 In name:   
  - Garlic Herb Roast Beef @ *1849*  
@@ -176,7 +160,6 @@ In name:
  - Chicken Drumstick Gochujang Glazed @ *1849*  
  - Chicken Tinga @ *Gordon Que Rico*  
  - King's Hawaiian Sand Chicken Crispy @ *King's Hawaiian*  
- - Chicken Noodle Soup @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   

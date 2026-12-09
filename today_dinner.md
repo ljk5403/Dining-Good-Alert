@@ -1,6 +1,6 @@
 # 2026-12-09 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-09T10:19:22-06:00">Updated at: 2026-12-09 10:19:22</time>  
+<time class="menu-updated" datetime="2026-12-09T11:19:25-06:00">Updated at: 2026-12-09 11:19:25</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-09)  
 **Beef Alicha**  
 In name:   
@@ -102,14 +102,9 @@ In name:
  - Tikka Masala Chicken @ *Global Kitchen*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-09)  
-**Tuna**  
-In name:   
- - Tuna @ *Great Greens*  
-  
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
- - Beef Chili @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
@@ -125,7 +120,6 @@ In description:
 **chicken**  
 In name:   
  - Chicken Tinga @ *Gordon Que Rico*  
- - Sweet & Sour Chicken @ *Global Kitchen*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 ## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/dinner/2026-12-09)  

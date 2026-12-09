@@ -1,6 +1,6 @@
 # 2026-12-11 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-09T10:19:29-06:00">Updated at: 2026-12-09 10:19:29</time>  
+<time class="menu-updated" datetime="2026-12-09T11:19:33-06:00">Updated at: 2026-12-09 11:19:33</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-11)  
 **drumstick**  
 In name:   
@@ -116,18 +116,10 @@ In name:
 In description:   
  - King's Hawaiian Petite Fish Sandwich @ *King's Hawaiian*  
   
-**clam**  
-In name:   
- - Clam Chowder @ *Great Greens*  
-  
 **fish**  
 In name:   
  - King's Hawaiian Petite Fish Sandwich @ *King's Hawaiian*  
  - Vegan Fish Sandwich @ *King's Hawaiian*  
-  
-**Tuna**  
-In name:   
- - Tuna @ *Great Greens*  
   
 **curry**  
 In name:   
