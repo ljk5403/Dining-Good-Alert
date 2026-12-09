@@ -1,7 +1,11 @@
 # 2026-12-08 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-08T18:19:19-06:00">Updated at: 2026-12-08 18:19:19</time>  
+<time class="menu-updated" datetime="2026-12-08T19:19:20-06:00">Updated at: 2026-12-08 19:19:20</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-08)  
+**portabella**  
+In name:   
+ - Portabella Mushroom Ravioli Plain @ *Buona Cucina*  
+  
 **Tandoori Chicken**  
 In name:   
  - Tandoori Chicken @ *Global Kitchen*  
@@ -49,9 +53,9 @@ In description:
  - Baked Corn Dog (Pork) @ *Fired Up*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-08)  
-**drumstick**  
+**Shrimp**  
 In name:   
- - Smoked Chicken Drumstick @ *1849*  
+ - Redhook Ale Breaded Shrimp @ *1849*  
   
 **Tilapia**  
 In name:   
@@ -74,7 +78,6 @@ In name:
 In name:   
  - Mediterranean Chicken @ *Create-A-Bowl*  
  - Chicken Dumpling Soup @ *Great Greens*  
- - Smoked Chicken Drumstick @ *1849*  
  - Crispy Buffalo Chicken Sandwich @ *Fired Up*  
  - Italian Chicken @ *Global Kitchen*  
   
