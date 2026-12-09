@@ -1,13 +1,7 @@
 # 2026-12-09 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-09T09:19:18-06:00">Updated at: 2026-12-09 09:19:18</time>  
+<time class="menu-updated" datetime="2026-12-09T10:19:21-06:00">Updated at: 2026-12-09 10:19:21</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-09)  
-**fish**  
-In name:   
-  
-In description:   
- - Filipino Barbecue Pork @ *1849*  
-  
 **Tuna**  
 In name:   
  - Tuna @ *Great Greens*  
@@ -25,7 +19,7 @@ In description:
   
 **pork**  
 In name:   
- - Filipino Barbecue Pork @ *1849*  
+ - Pork Adobo @ *1849*  
  - Italian Pork Sausage @ *Buona Cucina*  
   
 In description:   

@@ -1,6 +1,6 @@
 # 2026-12-10 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-09T09:19:21-06:00">Updated at: 2026-12-09 09:19:21</time>  
+<time class="menu-updated" datetime="2026-12-09T10:19:26-06:00">Updated at: 2026-12-09 10:19:26</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-10)  
 **fish**  
 In name:   
@@ -73,22 +73,6 @@ In name:
 In name:   
  - Grilled Flank Steak @ *1849*  
   
-**fish**  
-In name:   
-  
-In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
-  
-**Tuna**  
-In name:   
- - Tuna @ *Great Greens*  
-  
-**curry**  
-In name:   
-  
-In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
-  
 **beef**  
 In name:   
  - Bulgogi Beef @ *Create-A-Bowl*  
@@ -106,7 +90,6 @@ In description:
 **chicken**  
 In name:   
  - Bulgogi Chicken @ *Create-A-Bowl*  
- - Chicken Noodle Soup @ *Great Greens*  
  - Chicken Paprikash @ *1849*  
  - Chicken Drummies @ *Fired Up*  
  - Chicken Tinga @ *Que Rico*  
@@ -195,7 +178,6 @@ In name:
  - King's Hawaiian Sand Chicken Crispy @ *King's Hawaiian*  
  - Chicken Noodle Soup @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
- - Lemon Pepper Chicken Salad @ *Delicious*  
   
 In description:   
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  

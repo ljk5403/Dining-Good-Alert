@@ -1,6 +1,6 @@
 # 2026-12-09 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-09T09:19:19-06:00">Updated at: 2026-12-09 09:19:19</time>  
+<time class="menu-updated" datetime="2026-12-09T10:19:22-06:00">Updated at: 2026-12-09 10:19:22</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-09)  
 **Beef Alicha**  
 In name:   
@@ -52,24 +52,6 @@ In description:
  - Pepperoni & Mushrooms Pizza @ *Capital City Pizza*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-09)  
-**Tuna**  
-In name:   
- - Tuna @ *Great Greens*  
-  
-**watermelon**  
-In name:   
- - Watermelon Slices @ *Great Greens*  
-  
-**beef**  
-In name:   
- - Beef Chili @ *Great Greens*  
- - Beef Barbacoa @ *Que Rico*  
- - Beef Taco Meat @ *Que Rico*  
-  
-**chicken**  
-In name:   
- - Chicken Wings Boneless Plain @ *Global Kitchen*  
-  
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-09)  
 **steak**  
 In name:   
@@ -124,10 +106,6 @@ In name:
 In name:   
  - Tuna @ *Great Greens*  
   
-**curry**  
-In name:   
- - Thai Veggie Meatballs w/ Green Curry @ *1849*  
-  
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
@@ -140,18 +118,15 @@ In description:
   
 **pork**  
 In name:   
- - Roasted Pork Loin @ *1849*  
   
 In description:   
  - Andouille Sausage @ *Buona Cucina*  
   
 **chicken**  
 In name:   
- - Popcorn Chicken Basket @ *1849*  
  - Chicken Tinga @ *Gordon Que Rico*  
  - Sweet & Sour Chicken @ *Global Kitchen*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
- - Lemon Pepper Chicken Salad @ *Delicious*  
   
 ## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/dinner/2026-12-09)  
 **steak**  
