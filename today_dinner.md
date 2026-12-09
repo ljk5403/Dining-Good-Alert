@@ -1,14 +1,14 @@
 # 2026-12-08 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-08T19:19:20-06:00">Updated at: 2026-12-08 19:19:20</time>  
+<time class="menu-updated" datetime="2026-12-08T20:19:24-06:00">Updated at: 2026-12-08 20:19:24</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-08)  
 **portabella**  
 In name:   
  - Portabella Mushroom Ravioli Plain @ *Buona Cucina*  
   
-**Tandoori Chicken**  
+**Shrimp**  
 In name:   
- - Tandoori Chicken @ *Global Kitchen*  
+ - Sweet & Sour Shrimp @ *Global Kitchen*  
   
 **Tuna**  
 In name:   
@@ -45,7 +45,6 @@ In name:
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Plant Based Chicken Strips @ *Buona Cucina*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
- - Tandoori Chicken @ *Global Kitchen*  
  - Mediterranean Chicken @ *Que Rico*  
   
 In description:   
