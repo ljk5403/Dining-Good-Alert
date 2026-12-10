@@ -1,35 +1,36 @@
-# 2026-12-11 dinner  
+# 2026-12-12 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-09T20:19:28-06:00">Updated at: 2026-12-09 20:19:28</time>  
-## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-11)  
-**drumstick**  
+<time class="menu-updated" datetime="2026-12-10T06:19:26-06:00">Updated at: 2026-12-10 06:19:26</time>  
+## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-12)  
+## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-12)  
+**Flauta**  
 In name:   
- - Chicken Drumstick Teriyaki Glazed @ *1849*  
+ - Chicken Flautas @ *1849*  
   
-**steak**  
+**beef**  
 In name:   
- - Grilled Flank Steak @ *1849*  
- - Pizza Slice Philly Cheesesteak @ *Capital City Pizza*  
-  
-**Cod**  
-In name:   
- - Cod Nuggets @ *Fired Up*  
-  
-**clam**  
-In name:   
- - Clam Chowder @ *Great Greens*  
-  
-**fish**  
-In name:   
- - Vegan Fish Sandwich @ *Fired Up*  
+ - Empanada Beef Picadillo @ *1849*  
+ - Beef Taco Meat @ *Que Rico*  
   
 In description:   
- - Eggplant Miso-Glazed @ *1849*  
+ - Pork Bratwurst Sandwich @ *Fired Up*  
   
+**pork**  
+In name:   
+ - Pork Bratwurst Sandwich @ *Fired Up*  
+  
+**chicken**  
+In name:   
+ - Chicken Flautas @ *1849*  
+ - Giardiniera Chicken @ *Global Kitchen*  
+  
+In description:   
+ - Empanada Beef Picadillo @ *1849*  
+  
+## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-12)  
 **Tuna**  
 In name:   
  - Tuna @ *Great Greens*  
- - Lemon Pepper Tuna Salad @ *Delicious*  
   
 **watermelon**  
 In name:   
@@ -37,96 +38,23 @@ In name:
   
 **beef**  
 In name:   
- - Beef Taco Meat @ *Que Rico*  
-  
-In description:   
- - Grilled Flank Steak @ *1849*  
- - Pizza Slice Philly Cheesesteak @ *Capital City Pizza*  
+ - Beef Chimichurri Taco @ *Global Kitchen*  
   
 **pork**  
 In name:   
- - Pork Carnita @ *Que Rico*  
   
 In description:   
- - Pizza Slice Sausage @ *Capital City Pizza*  
+ - Kale, Sausage & Potato Soup @ *Great Greens*  
   
 **chicken**  
 In name:   
- - Chicken Drumstick Teriyaki Glazed @ *1849*  
- - Diced Chicken Breast @ *Buona Cucina*  
- - Dan Dan w/ Chicken @ *Global Kitchen*  
- - Fajita Chicken @ *Que Rico*  
-  
-## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-11)  
-**Salmon**  
-In name:   
- - Grilled Chipotle Salmon @ *1849*  
-  
-**Shrimp**  
-In name:   
- - Sauteed Shrimp @ *Que Rico*  
-  
-**fish**  
-In name:   
- - Vegan Fish Sandwich @ *Fired Up*  
-  
-**beef**  
-In name:   
- - Beef Taco Meat @ *Que Rico*  
-  
-In description:   
- - Vegan Taco Filling @ *Que Rico*  
-  
-**pork**  
-In name:   
- - Smoked Pulled Pork Sandwich @ *1849*  
-  
-**chicken**  
-In name:   
- - Spicy Crispy Chicken Sandwich @ *Fired Up*  
-  
-## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-11)  
-**Salmon**  
-In name:   
- - Salmon Tandoori Roasted @ *1849*  
-  
-**Tuna**  
-In name:   
- - Tuna @ *Great Greens*  
-  
-**beef**  
-In name:   
-  
-In description:   
- - Grilled Blended Burger w/ Cheese @ *Global Kitchen*  
-  
-**chicken**  
-In name:   
- - Butter Chicken @ *1849*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
-  
-## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-11)  
-**Salmon**  
-In name:   
- - Oven Roasted Salmon @ *1849*  
-  
-**Cod**  
-In name:   
+ - Chicken Taco Soft Shell (1) @ *Global Kitchen*  
   
 In description:   
- - King's Hawaiian Petite Fish Sandwich @ *King's Hawaiian*  
+ - Kale, Sausage & Potato Soup @ *Great Greens*  
   
-**fish**  
-In name:   
- - King's Hawaiian Petite Fish Sandwich @ *King's Hawaiian*  
- - Vegan Fish Sandwich @ *King's Hawaiian*  
-  
-**curry**  
-In name:   
-  
-In description:   
- - Chana Saag w/ Tofu @ *Global Kitchen*  
-  
+## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-12)  
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
@@ -134,13 +62,14 @@ In name:
   
 In description:   
  - Vegan Taco Filling @ *Gordon Que Rico*  
+ - King's Hawaiian Sand Hot Dog @ *King's Hawaiian*  
  - Gluten Free Pepperoni Pizza Quarter @ *Capital City Pizza*  
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 **pork**  
 In name:   
- - BBQ Pork Back Ribs @ *1849*  
+ - Herb Crusted Pork Loin @ *1849*  
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
   
 In description:   
@@ -148,8 +77,9 @@ In description:
   
 **chicken**  
 In name:   
+ - Chicken Gravy @ *1849*  
+ - Cajun Chicken Pasta @ *1849*  
  - Chicken Tinga @ *Gordon Que Rico*  
- - Sumac Chicken @ *Global Kitchen*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
@@ -157,5 +87,5 @@ In description:
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
-## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/dinner/2026-12-11)  
+## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/dinner/2026-12-12)  
   
