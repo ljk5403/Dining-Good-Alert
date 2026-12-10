@@ -1,6 +1,6 @@
 # 2026-12-10 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-10T07:19:22-06:00">Updated at: 2026-12-10 07:19:22</time>  
+<time class="menu-updated" datetime="2026-12-10T08:19:32-06:00">Updated at: 2026-12-10 08:19:32</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-10)  
 **fish**  
 In name:   
@@ -73,6 +73,23 @@ In name:
 In name:   
  - Grilled Flank Steak @ *1849*  
   
+**fish**  
+In name:   
+  
+In description:   
+ - Curried Pumpkin Soup @ *Great Greens*  
+  
+**Tuna**  
+In name:   
+ - Tuna Salad @ *Delicious*  
+ - Tuna @ *Great Greens*  
+  
+**curry**  
+In name:   
+  
+In description:   
+ - Curried Pumpkin Soup @ *Great Greens*  
+  
 **beef**  
 In name:   
  - Bulgogi Beef @ *Create-A-Bowl*  
@@ -90,6 +107,7 @@ In description:
 **chicken**  
 In name:   
  - Bulgogi Chicken @ *Create-A-Bowl*  
+ - Chicken Noodle Soup @ *Great Greens*  
  - Chicken Paprikash @ *1849*  
  - Chicken Drummies @ *Fired Up*  
  - Chicken Tinga @ *Que Rico*  
@@ -136,6 +154,22 @@ In name:
 In name:   
  - Chicken Drumstick Gochujang Glazed @ *1849*  
   
+**fish**  
+In name:   
+  
+In description:   
+ - Curried Pumpkin Soup @ *Great Greens*  
+  
+**Tuna**  
+In name:   
+ - Tuna @ *Great Greens*  
+  
+**curry**  
+In name:   
+  
+In description:   
+ - Curried Pumpkin Soup @ *Great Greens*  
+  
 **beef**  
 In name:   
  - Garlic Herb Roast Beef @ *1849*  
@@ -160,6 +194,8 @@ In name:
  - Chicken Drumstick Gochujang Glazed @ *1849*  
  - Chicken Tinga @ *Gordon Que Rico*  
  - King's Hawaiian Sand Chicken Crispy @ *King's Hawaiian*  
+ - Chicken Noodle Soup @ *Great Greens*  
+ - Lemon Pepper Chicken Salad @ *Delicious*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   

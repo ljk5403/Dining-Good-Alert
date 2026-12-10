@@ -1,6 +1,6 @@
 # 2026-12-11 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-10T07:19:25-06:00">Updated at: 2026-12-10 07:19:25</time>  
+<time class="menu-updated" datetime="2026-12-10T08:19:36-06:00">Updated at: 2026-12-10 08:19:36</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-11)  
 **drumstick**  
 In name:   
@@ -66,12 +66,23 @@ In name:
 In name:   
  - Sauteed Shrimp @ *Que Rico*  
   
+**clam**  
+In name:   
+ - Clam Chowder @ *Great Greens*  
+  
 **fish**  
 In name:   
  - Vegan Fish Sandwich @ *Fired Up*  
   
+**Tuna**  
+In name:   
+ - Tuna Salad @ *Delicious*  
+ - Tuna @ *Great Greens*  
+  
 **beef**  
 In name:   
+ - Roast Beef @ *Delicious*  
+ - Pork & Beef Hard Salami @ *Delicious*  
  - Beef Taco Meat @ *Que Rico*  
   
 In description:   
@@ -79,7 +90,12 @@ In description:
   
 **pork**  
 In name:   
+ - Pork & Beef Hard Salami @ *Delicious*  
  - Smoked Pulled Pork Sandwich @ *1849*  
+  
+In description:   
+ - Bacon @ *Delicious*  
+ - Smoked Ham @ *Delicious*  
   
 **chicken**  
 In name:   
@@ -116,10 +132,18 @@ In name:
 In description:   
  - King's Hawaiian Petite Fish Sandwich @ *King's Hawaiian*  
   
+**clam**  
+In name:   
+ - Clam Chowder @ *Great Greens*  
+  
 **fish**  
 In name:   
  - King's Hawaiian Petite Fish Sandwich @ *King's Hawaiian*  
  - Vegan Fish Sandwich @ *King's Hawaiian*  
+  
+**Tuna**  
+In name:   
+ - Tuna @ *Great Greens*  
   
 **curry**  
 In name:   
@@ -149,6 +173,7 @@ In description:
 **chicken**  
 In name:   
  - Chicken Tinga @ *Gordon Que Rico*  
+ - Lemon Pepper Chicken Salad @ *Delicious*  
  - Sumac Chicken @ *Global Kitchen*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   

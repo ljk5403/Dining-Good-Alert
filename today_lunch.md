@@ -1,6 +1,6 @@
 # 2026-12-10 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-10T07:19:21-06:00">Updated at: 2026-12-10 07:19:21</time>  
+<time class="menu-updated" datetime="2026-12-10T08:19:30-06:00">Updated at: 2026-12-10 08:19:30</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-10)  
 **squid**  
 In name:   
@@ -90,8 +90,6 @@ In description:
 **beef**  
 In name:   
  - Bulgogi Beef @ *Create-A-Bowl*  
- - Roast Beef @ *Delicious*  
- - Pork & Beef Hard Salami @ *Delicious*  
  - Beef Taco Meat @ *Que Rico*  
   
 In description:   
@@ -100,11 +98,8 @@ In description:
 **pork**  
 In name:   
  - Pork Loin Spicy Greenbush @ *1849*  
- - Pork & Beef Hard Salami @ *Delicious*  
   
 In description:   
- - Bacon @ *Delicious*  
- - Smoked Ham @ *Delicious*  
  - Andouille Sausage @ *Global Kitchen*  
   
 **chicken**  
