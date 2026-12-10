@@ -1,6 +1,6 @@
 # 2026-12-10 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-10T13:19:17-06:00">Updated at: 2026-12-10 13:19:17</time>  
+<time class="menu-updated" datetime="2026-12-10T14:19:19-06:00">Updated at: 2026-12-10 14:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-10)  
 **squid**  
 In name:   
@@ -68,10 +68,6 @@ In name:
 In name:   
  - Duck Curry @ *1849*  
   
-**Tilapia**  
-In name:   
- - Blackened Tilapia @ *1849*  
-  
 **fish**  
 In name:   
   
@@ -106,6 +102,9 @@ In description:
 In name:   
  - Bulgogi Chicken @ *Create-A-Bowl*  
  - Chicken Dumpling Soup @ *Great Greens*  
+  
+In description:   
+ - Egg, Sausage & Potato Empanada @ *1849*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-10)  
 **Bibimbap Bowl**  
