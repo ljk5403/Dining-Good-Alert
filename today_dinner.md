@@ -1,6 +1,6 @@
 # 2026-12-10 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-10T11:19:25-06:00">Updated at: 2026-12-10 11:19:25</time>  
+<time class="menu-updated" datetime="2026-12-10T12:19:21-06:00">Updated at: 2026-12-10 12:19:21</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-10)  
 **fish**  
 In name:   
@@ -110,7 +110,6 @@ In description:
 **Tuna**  
 In name:   
  - Tuna @ *Great Greens*  
- - Poke Tuna @ *Global Kitchen*  
   
 **curry**  
 In name:   
@@ -131,7 +130,6 @@ In name:
  - Chicken Baked  (1 piece) @ *1849*  
  - Chicken Gravy @ *1849*  
  - Chicken Noodle Soup @ *Great Greens*  
- - Poke Chicken (Sauced) @ *Global Kitchen*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-10)  
 **Chicken Drumstick Gochujang Glazed**  
