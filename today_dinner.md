@@ -1,6 +1,6 @@
 # 2026-12-10 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-10T14:19:20-06:00">Updated at: 2026-12-10 14:19:20</time>  
+<time class="menu-updated" datetime="2026-12-10T15:19:20-06:00">Updated at: 2026-12-10 15:19:20</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-10)  
 **fish**  
 In name:   
@@ -91,6 +91,7 @@ In name:
   
 In description:   
  - Andouille Sausage @ *Global Kitchen*  
+ - Chorizo Sausage @ *Que Rico*  
   
 **chicken**  
 In name:   
@@ -98,7 +99,6 @@ In name:
  - Chicken Dumpling Soup @ *Great Greens*  
  - Chicken Paprikash @ *1849*  
  - Chicken Drummies @ *Fired Up*  
- - Chicken Tinga @ *Que Rico*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-10)  
 **fish**  
