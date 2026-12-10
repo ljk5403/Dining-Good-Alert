@@ -1,6 +1,6 @@
 # 2026-12-10 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-10T15:19:20-06:00">Updated at: 2026-12-10 15:19:20</time>  
+<time class="menu-updated" datetime="2026-12-10T16:19:22-06:00">Updated at: 2026-12-10 16:19:22</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-10)  
 **fish**  
 In name:   
@@ -140,21 +140,13 @@ In name:
 In name:   
  - Chicken Drumstick Gochujang Glazed @ *1849*  
   
-**fish**  
+**Shrimp**  
 In name:   
-  
-In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
+ - Shrimp Etouffee @ *1849*  
   
 **Tuna**  
 In name:   
  - Tuna @ *Great Greens*  
-  
-**curry**  
-In name:   
-  
-In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
   
 **beef**  
 In name:   
@@ -172,6 +164,7 @@ In description:
 In name:   
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
  - Jerk Pork Chop @ *Global Kitchen*  
+ - Cajun Rice w/ Pork & Black Eyed Peas @ *Global Kitchen*  
   
 In description:   
  - Andouille Sausage @ *Buona Cucina*  
