@@ -1,6 +1,6 @@
 # 2026-12-10 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-10T09:19:17-06:00">Updated at: 2026-12-10 09:19:17</time>  
+<time class="menu-updated" datetime="2026-12-10T10:19:23-06:00">Updated at: 2026-12-10 10:19:23</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-10)  
 **squid**  
 In name:   
@@ -72,7 +72,6 @@ In name:
 In name:   
   
 In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
  - Duck Curry @ *1849*  
   
 **Tuna**  
@@ -83,9 +82,6 @@ In name:
 **curry**  
 In name:   
  - Duck Curry @ *1849*  
-  
-In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
   
 **beef**  
 In name:   
@@ -101,12 +97,12 @@ In name:
   
 In description:   
  - Andouille Sausage @ *Global Kitchen*  
+ - Chorizo Sausage @ *Que Rico*  
   
 **chicken**  
 In name:   
  - Bulgogi Chicken @ *Create-A-Bowl*  
- - Chicken Noodle Soup @ *Great Greens*  
- - Chicken Tinga @ *Que Rico*  
+ - Chicken Dumpling Soup @ *Great Greens*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-10)  
 **Bibimbap Bowl**  
