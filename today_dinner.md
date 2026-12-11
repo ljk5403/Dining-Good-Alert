@@ -1,6 +1,6 @@
 # 2026-12-10 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-10T18:19:19-06:00">Updated at: 2026-12-10 18:19:19</time>  
+<time class="menu-updated" datetime="2026-12-10T19:19:23-06:00">Updated at: 2026-12-10 19:19:23</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-10)  
 **fish**  
 In name:   
@@ -22,7 +22,7 @@ In description:
   
 **beef**  
 In name:   
- - Traditional Beef Shepard's Pie @ *1849*  
+ - Beef Sirloin Tips @ *1849*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Beef Mediterranean @ *Que Rico*  
   
@@ -65,10 +65,6 @@ In name:
  - Bulgogi Portabella Mushrooms @ *Create-A-Bowl*  
  - Build Your Own Bulgogi Bar - Four Lakes @ *Create-A-Bowl*  
   
-**Chicken Drummies**  
-In name:   
- - Chicken Drummies @ *Fired Up*  
-  
 **steak**  
 In name:   
  - Grilled Flank Steak @ *1849*  
@@ -98,7 +94,7 @@ In name:
  - Bulgogi Chicken @ *Create-A-Bowl*  
  - Chicken Dumpling Soup @ *Great Greens*  
  - Chicken Paprikash @ *1849*  
- - Chicken Drummies @ *Fired Up*  
+ - Crispy Chicken Sandwich @ *Fired Up*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-10)  
 **fish**  
