@@ -1,6 +1,6 @@
 # 2026-12-11 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-11T15:19:26-06:00">Updated at: 2026-12-11 15:19:26</time>  
+<time class="menu-updated" datetime="2026-12-11T17:19:24-06:00">Updated at: 2026-12-11 17:19:24</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-11)  
 **drumstick**  
 In name:   
@@ -8,7 +8,6 @@ In name:
   
 **steak**  
 In name:   
- - Grilled Flank Steak @ *1849*  
  - Pizza Slice Philly Cheesesteak @ *Capital City Pizza*  
   
 **Cod**  
@@ -35,12 +34,17 @@ In name:
 In name:   
  - Watermelon Slices @ *Great Greens*  
   
+**curry**  
+In name:   
+ - Beef Bombay Curry w/Basmati Rice @ *Global Kitchen*  
+  
 **beef**  
 In name:   
+ - Beef Sirloin Tips @ *1849*  
+ - Beef Bombay Curry w/Basmati Rice @ *Global Kitchen*  
  - Beef Taco Meat @ *Que Rico*  
   
 In description:   
- - Grilled Flank Steak @ *1849*  
  - Pizza Slice Philly Cheesesteak @ *Capital City Pizza*  
   
 **pork**  
@@ -54,7 +58,6 @@ In description:
 In name:   
  - Chicken Drumstick Teriyaki Glazed @ *1849*  
  - Diced Chicken Breast @ *Buona Cucina*  
- - Dan Dan w/ Chicken @ *Global Kitchen*  
  - Fajita Chicken @ *Que Rico*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-11)  

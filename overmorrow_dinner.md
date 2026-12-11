@@ -1,6 +1,6 @@
 # 2026-12-13 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-11T15:19:30-06:00">Updated at: 2026-12-11 15:19:30</time>  
+<time class="menu-updated" datetime="2026-12-11T17:19:29-06:00">Updated at: 2026-12-11 17:19:29</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-13)  
 **Tuna**  
 In name:   
