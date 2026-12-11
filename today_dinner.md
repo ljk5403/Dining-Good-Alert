@@ -1,6 +1,6 @@
 # 2026-12-11 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-11T14:19:22-06:00">Updated at: 2026-12-11 14:19:22</time>  
+<time class="menu-updated" datetime="2026-12-11T15:19:26-06:00">Updated at: 2026-12-11 15:19:26</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-11)  
 **drumstick**  
 In name:   
@@ -66,17 +66,9 @@ In name:
 In name:   
  - Grilled Chipotle Salmon @ *1849*  
   
-**Shrimp**  
-In name:   
- - Sauteed Shrimp @ *Que Rico*  
-  
 **clam**  
 In name:   
  - Clam Chowder @ *Great Greens*  
-  
-**fish**  
-In name:   
- - Vegan Fish Sandwich @ *Fired Up*  
   
 **Tuna**  
 In name:   
@@ -85,6 +77,7 @@ In name:
 **beef**  
 In name:   
  - Beef Taco Meat @ *Que Rico*  
+ - Beef Barbacoa @ *Que Rico*  
   
 In description:   
  - Vegan Taco Filling @ *Que Rico*  
@@ -96,7 +89,8 @@ In name:
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
- - Spicy Crispy Chicken Sandwich @ *Fired Up*  
+ - Breaded Chicken Tenders @ *Fired Up*  
+ - Mediterranean Chicken @ *Global Kitchen*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-11)  
 **Salmon**  
