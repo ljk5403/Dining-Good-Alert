@@ -1,73 +1,82 @@
-# 2026-12-10 dinner  
+# 2026-12-11 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-10T19:19:23-06:00">Updated at: 2026-12-10 19:19:23</time>  
-## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-10)  
-**fish**  
+<time class="menu-updated" datetime="2026-12-11T06:19:23-06:00">Updated at: 2026-12-11 06:19:23</time>  
+## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-11)  
+**drumstick**  
 In name:   
-  
-In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
-  
-**Tuna**  
-In name:   
- - Tuna @ *Great Greens*  
-  
-**curry**  
-In name:   
- - Currywurst (Pork) @ *Fired Up*  
- - Vegan Currywurst @ *Fired Up*  
-  
-In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
-  
-**beef**  
-In name:   
- - Beef Sirloin Tips @ *1849*  
- - Beef & Chicken Meatballs @ *Buona Cucina*  
- - Beef Mediterranean @ *Que Rico*  
-  
-In description:   
- - Thin Crust Tavern Style Pepperoni Pizza @ *Capital City Pizza*  
- - Currywurst (Pork) @ *Fired Up*  
-  
-**pork**  
-In name:   
- - Currywurst (Pork) @ *Fired Up*  
-  
-In description:   
- - Chorizo Sauce @ *Buona Cucina*  
-  
-**chicken**  
-In name:   
- - Chicken Breast w/Red Pepper Cream @ *1849*  
- - Chicken Noodle Soup @ *Great Greens*  
- - Beef & Chicken Meatballs @ *Buona Cucina*  
- - Plant Based Chicken Strips @ *Buona Cucina*  
- - Lemon Pepper Chicken Salad @ *Delicious*  
- - Mediterranean Chicken @ *Que Rico*  
-  
-In description:   
- - Chorizo Sauce @ *Buona Cucina*  
- - Thin Crust Tavern Style Pepperoni Pizza @ *Capital City Pizza*  
-  
-## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-10)  
-**portabella**  
-In name:   
- - Bulgogi Portabella Mushrooms @ *Create-A-Bowl*  
-  
-In description:   
- - Portobello Mushroom Stroganoff @ *1849*  
-  
-**Bulgogi**  
-In name:   
- - Bulgogi Beef @ *Create-A-Bowl*  
- - Bulgogi Chicken @ *Create-A-Bowl*  
- - Bulgogi Portabella Mushrooms @ *Create-A-Bowl*  
- - Build Your Own Bulgogi Bar - Four Lakes @ *Create-A-Bowl*  
+ - Chicken Drumstick Teriyaki Glazed @ *1849*  
   
 **steak**  
 In name:   
  - Grilled Flank Steak @ *1849*  
+ - Pizza Slice Philly Cheesesteak @ *Capital City Pizza*  
+  
+**Cod**  
+In name:   
+ - Cod Nuggets @ *Fired Up*  
+  
+**clam**  
+In name:   
+ - Clam Chowder @ *Great Greens*  
+  
+**fish**  
+In name:   
+ - Vegan Fish Sandwich @ *Fired Up*  
+  
+In description:   
+ - Eggplant Miso-Glazed @ *1849*  
+  
+**Tuna**  
+In name:   
+ - Tuna @ *Great Greens*  
+ - Lemon Pepper Tuna Salad @ *Delicious*  
+  
+**watermelon**  
+In name:   
+ - Watermelon Slices @ *Great Greens*  
+  
+**beef**  
+In name:   
+ - Beef Taco Meat @ *Que Rico*  
+  
+In description:   
+ - Grilled Flank Steak @ *1849*  
+ - Pizza Slice Philly Cheesesteak @ *Capital City Pizza*  
+  
+**pork**  
+In name:   
+ - Pork Carnita @ *Que Rico*  
+  
+In description:   
+ - Pizza Slice Sausage @ *Capital City Pizza*  
+  
+**chicken**  
+In name:   
+ - Chicken Drumstick Teriyaki Glazed @ *1849*  
+ - Diced Chicken Breast @ *Buona Cucina*  
+ - Dan Dan w/ Chicken @ *Global Kitchen*  
+ - Fajita Chicken @ *Que Rico*  
+  
+## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-11)  
+**Poke Bar**  
+In name:   
+ - Build Your Own Poke Bar @ *Create-A-Bowl*  
+  
+**Salmon**  
+In name:   
+ - Grilled Chipotle Salmon @ *1849*  
+  
+**Shrimp**  
+In name:   
+ - Sauteed Shrimp @ *Que Rico*  
+  
+**clam**  
+In name:   
+ - Clam Chowder @ *Great Greens*  
+  
+**fish**  
+In name:   
+ - Vegan Fish Sandwich @ *Fired Up*  
   
 **Tuna**  
 In name:   
@@ -76,32 +85,58 @@ In name:
   
 **beef**  
 In name:   
- - Bulgogi Beef @ *Create-A-Bowl*  
  - Beef Taco Meat @ *Que Rico*  
   
 In description:   
- - Grilled Flank Steak @ *1849*  
+ - Vegan Taco Filling @ *Que Rico*  
   
 **pork**  
 In name:   
-  
-In description:   
- - Andouille Sausage @ *Global Kitchen*  
- - Chorizo Sausage @ *Que Rico*  
+ - Smoked Pulled Pork Sandwich @ *1849*  
   
 **chicken**  
 In name:   
- - Bulgogi Chicken @ *Create-A-Bowl*  
- - Chicken Dumpling Soup @ *Great Greens*  
- - Chicken Paprikash @ *1849*  
- - Crispy Chicken Sandwich @ *Fired Up*  
+ - Spicy Crispy Chicken Sandwich @ *Fired Up*  
   
-## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-10)  
-**fish**  
+## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-11)  
+**Salmon**  
+In name:   
+ - Salmon Tandoori Roasted @ *1849*  
+  
+**Tuna**  
+In name:   
+ - Tuna @ *Great Greens*  
+  
+**beef**  
 In name:   
   
 In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
+ - Grilled Blended Burger w/ Cheese @ *Global Kitchen*  
+  
+**chicken**  
+In name:   
+ - Butter Chicken @ *1849*  
+ - Lemon Pepper Chicken Salad @ *Delicious*  
+  
+## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-11)  
+**Salmon**  
+In name:   
+ - Oven Roasted Salmon @ *1849*  
+  
+**Cod**  
+In name:   
+  
+In description:   
+ - King's Hawaiian Petite Fish Sandwich @ *King's Hawaiian*  
+  
+**clam**  
+In name:   
+ - Clam Chowder @ *Great Greens*  
+  
+**fish**  
+In name:   
+ - King's Hawaiian Petite Fish Sandwich @ *King's Hawaiian*  
+ - Vegan Fish Sandwich @ *King's Hawaiian*  
   
 **Tuna**  
 In name:   
@@ -111,42 +146,7 @@ In name:
 In name:   
   
 In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
-  
-**beef**  
-In name:   
- - Beef Mediterranean @ *Global Kitchen*  
-  
-**pork**  
-In name:   
- - BBQ Pork Chop @ *1849*  
-  
-**chicken**  
-In name:   
- - Chicken Baked  (1 piece) @ *1849*  
- - Chicken Gravy @ *1849*  
- - Chicken Noodle Soup @ *Great Greens*  
-  
-## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-10)  
-**Chicken Drumstick Gochujang Glazed**  
-In name:   
- - Chicken Drumstick Gochujang Glazed @ *1849*  
-  
-**drumstick**  
-In name:   
- - Chicken Drumstick Gochujang Glazed @ *1849*  
-  
-**Shrimp**  
-In name:   
- - Shrimp Etouffee @ *1849*  
-  
-**Tilapia**  
-In name:   
- - Blackened Tilapia @ *1849*  
-  
-**Tuna**  
-In name:   
- - Tuna @ *Great Greens*  
+ - Chana Saag w/ Tofu @ *Global Kitchen*  
   
 **beef**  
 In name:   
@@ -155,62 +155,29 @@ In name:
   
 In description:   
  - Vegan Taco Filling @ *Gordon Que Rico*  
+ - Gluten Free Pepperoni Pizza Quarter @ *Capital City Pizza*  
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
- - Italian Meat Sauce @ *Buona Cucina*  
   
 **pork**  
 In name:   
+ - BBQ Pork Back Ribs @ *1849*  
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
- - Jerk Pork Chop @ *Global Kitchen*  
- - Cajun Rice w/ Pork & Black Eyed Peas @ *Global Kitchen*  
   
 In description:   
- - Chorizo Sausage @ *Gordon Que Rico*  
  - Andouille Sausage @ *Buona Cucina*  
   
 **chicken**  
 In name:   
- - Chicken Drumstick Gochujang Glazed @ *1849*  
- - King's Hawaiian Sand Chicken Crispy @ *King's Hawaiian*  
+ - Chicken Tinga @ *Gordon Que Rico*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
+ - Sumac Chicken @ *Global Kitchen*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
+ - Gluten Free Pepperoni Pizza Quarter @ *Capital City Pizza*  
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
-## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/dinner/2026-12-10)  
-**Shrimp**  
-In name:   
- - Chipotle Shrimp @ *Fired Up*  
-  
-**Tuna**  
-In name:   
- - Tuna @ *Great Greens*  
-  
-**beef**  
-In name:   
- - Beef & Chicken Meatballs @ *Global*  
-  
-In description:   
- - Thin Crust Tavern Style Pepperoni Pizza @ *Capital City Pizza*  
-  
-**pork**  
-In name:   
- - Tavern Style Sausage Pizza (Pork) @ *Capital City Pizza*  
-  
-In description:   
- - Andouille Sausage @ *Global*  
-  
-**chicken**  
-In name:   
- - Beef & Chicken Meatballs @ *Global*  
- - Diced Chicken @ *Global*  
- - Chicken Tenders Breaded @ *1849*  
- - Chicken Noodle Soup @ *Great Greens*  
-  
-In description:   
- - Thin Crust Tavern Style Pepperoni Pizza @ *Capital City Pizza*  
-  
+## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/dinner/2026-12-11)  
   
