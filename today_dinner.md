@@ -1,6 +1,6 @@
 # 2026-12-10 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-10T17:19:19-06:00">Updated at: 2026-12-10 17:19:19</time>  
+<time class="menu-updated" datetime="2026-12-10T18:19:19-06:00">Updated at: 2026-12-10 18:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-10)  
 **fish**  
 In name:   
@@ -144,13 +144,16 @@ In name:
 In name:   
  - Shrimp Etouffee @ *1849*  
   
+**Tilapia**  
+In name:   
+ - Blackened Tilapia @ *1849*  
+  
 **Tuna**  
 In name:   
  - Tuna @ *Great Greens*  
   
 **beef**  
 In name:   
- - Garlic Herb Roast Beef @ *1849*  
  - Beef Taco Meat @ *Gordon Que Rico*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
@@ -167,14 +170,13 @@ In name:
  - Cajun Rice w/ Pork & Black Eyed Peas @ *Global Kitchen*  
   
 In description:   
+ - Chorizo Sausage @ *Gordon Que Rico*  
  - Andouille Sausage @ *Buona Cucina*  
   
 **chicken**  
 In name:   
  - Chicken Drumstick Gochujang Glazed @ *1849*  
- - Chicken Tinga @ *Gordon Que Rico*  
  - King's Hawaiian Sand Chicken Crispy @ *King's Hawaiian*  
- - Chicken Noodle Soup @ *Great Greens*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
