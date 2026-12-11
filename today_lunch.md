@@ -1,6 +1,6 @@
 # 2026-12-11 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-11T12:19:24-06:00">Updated at: 2026-12-11 12:19:24</time>  
+<time class="menu-updated" datetime="2026-12-11T13:19:20-06:00">Updated at: 2026-12-11 13:19:20</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-11)  
 **steak**  
 In name:   
@@ -170,6 +170,7 @@ In name:
  - Lemon Pepper Chicken Salad @ *Delicious*  
   
 In description:   
+ - Egg, Sausage & Potato Empanada @ *Gordon Eggcetera*  
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
