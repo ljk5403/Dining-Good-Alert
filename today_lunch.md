@@ -1,6 +1,6 @@
 # 2026-12-11 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-11T09:19:21-06:00">Updated at: 2026-12-11 09:19:21</time>  
+<time class="menu-updated" datetime="2026-12-11T10:19:19-06:00">Updated at: 2026-12-11 10:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-11)  
 **steak**  
 In name:   
@@ -59,12 +59,6 @@ In name:
  - Fajita Chicken @ *Que Rico*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-11)  
-**portabella**  
-In name:   
-  
-In description:   
- - Grilled Portabello Mushroom Sandwich @ *Fired Up*  
-  
 **Poke Bar**  
 In name:   
  - Build Your Own Poke Bar @ *Create-A-Bowl*  
@@ -83,7 +77,6 @@ In name:
   
 **Tuna**  
 In name:   
- - Tuna @ *Great Greens*  
  - Tuna Salad @ *Delicious*  
   
 **beef**  
@@ -101,6 +94,7 @@ In name:
   
 **chicken**  
 In name:   
+ - Diced Chicken @ *Great Greens*  
  - Grilled Chicken Sandwich @ *Fired Up*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-11)  
