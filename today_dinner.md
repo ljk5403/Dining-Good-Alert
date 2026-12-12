@@ -1,6 +1,6 @@
 # 2026-12-11 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-11T19:19:22-06:00">Updated at: 2026-12-11 19:19:22</time>  
+<time class="menu-updated" datetime="2026-12-11T20:19:19-06:00">Updated at: 2026-12-11 20:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-11)  
 **steak**  
 In name:   
@@ -30,10 +30,6 @@ In name:
 In name:   
  - Watermelon Slices @ *Great Greens*  
   
-**Filipino Pork Sausage**  
-In name:   
- - Filipino Pork Sausage @ *1849*  
-  
 **curry**  
 In name:   
  - Beef Bombay Curry w/Basmati Rice @ *Global Kitchen*  
@@ -50,7 +46,6 @@ In description:
 **pork**  
 In name:   
  - Andouille Pork Sausage @ *1849*  
- - Filipino Pork Sausage @ *1849*  
  - Pork Carnita @ *Que Rico*  
   
 In description:   
@@ -78,18 +73,20 @@ In name:
 In name:   
  - Tuna Salad @ *Delicious*  
   
+**Filipino Pork Sausage**  
+In name:   
+ - Filipino Pork Sausage @ *1849*  
+  
 **beef**  
 In name:   
  - Beef Taco Meat @ *Que Rico*  
   
 In description:   
- - Pork Jaeger Schnitzel Plate @ *1849*  
  - Vegan Taco Filling @ *Que Rico*  
   
 **pork**  
 In name:   
- - Pork Jaeger Schnitzel Plate @ *1849*  
- - Smoked Pulled Pork Sandwich @ *1849*  
+ - Filipino Pork Sausage @ *1849*  
   
 In description:   
  - Chorizo Sausage @ *Que Rico*  
@@ -106,10 +103,10 @@ In name:
   
 **beef**  
 In name:   
- - Beef Hamburger @ *Global Kitchen*  
   
 In description:   
  - Brazilian Pork Feijoada @ *1849*  
+ - Grilled Blended Burger w/ Cheese @ *Global Kitchen*  
   
 **pork**  
 In name:   
