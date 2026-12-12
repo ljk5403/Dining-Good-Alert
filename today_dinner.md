@@ -1,6 +1,6 @@
 # 2026-12-11 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-11T18:19:36-06:00">Updated at: 2026-12-11 18:19:36</time>  
+<time class="menu-updated" datetime="2026-12-11T19:19:22-06:00">Updated at: 2026-12-11 19:19:22</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-11)  
 **steak**  
 In name:   
@@ -40,7 +40,7 @@ In name:
   
 **beef**  
 In name:   
- - Beef Sirloin Tips @ *1849*  
+ - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Beef Bombay Curry w/Basmati Rice @ *Global Kitchen*  
  - Beef Taco Meat @ *Que Rico*  
   
@@ -49,6 +49,7 @@ In description:
   
 **pork**  
 In name:   
+ - Andouille Pork Sausage @ *1849*  
  - Filipino Pork Sausage @ *1849*  
  - Pork Carnita @ *Que Rico*  
   
@@ -57,7 +58,7 @@ In description:
   
 **chicken**  
 In name:   
- - Diced Chicken Breast @ *Buona Cucina*  
+ - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Fajita Chicken @ *Que Rico*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-11)  
@@ -65,9 +66,9 @@ In name:
 In name:   
  - Build Your Own Poke Bar @ *Create-A-Bowl*  
   
-**Salmon**  
+**Shrimp**  
 In name:   
- - Grilled Chipotle Salmon @ *1849*  
+ - Sauteed Shrimp @ *Global Kitchen*  
   
 **clam**  
 In name:   
@@ -80,39 +81,43 @@ In name:
 **beef**  
 In name:   
  - Beef Taco Meat @ *Que Rico*  
- - Beef Barbacoa @ *Que Rico*  
   
 In description:   
+ - Pork Jaeger Schnitzel Plate @ *1849*  
  - Vegan Taco Filling @ *Que Rico*  
   
 **pork**  
 In name:   
+ - Pork Jaeger Schnitzel Plate @ *1849*  
  - Smoked Pulled Pork Sandwich @ *1849*  
+  
+In description:   
+ - Chorizo Sausage @ *Que Rico*  
   
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
- - Breaded Chicken Tenders @ *Fired Up*  
- - Mediterranean Chicken @ *Global Kitchen*  
+ - Crispy Chicken Sandwich @ *Fired Up*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-11)  
-**Salmon**  
-In name:   
- - Salmon Tandoori Roasted @ *1849*  
-  
 **Tuna**  
 In name:   
  - Tuna @ *Great Greens*  
   
 **beef**  
 In name:   
+ - Beef Hamburger @ *Global Kitchen*  
   
 In description:   
- - Grilled Blended Burger w/ Cheese @ *Global Kitchen*  
+ - Brazilian Pork Feijoada @ *1849*  
+  
+**pork**  
+In name:   
+ - Brazilian Pork Feijoada @ *1849*  
   
 **chicken**  
 In name:   
- - Butter Chicken @ *1849*  
+ - Chicken Baked  (1 piece) @ *1849*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-11)  
