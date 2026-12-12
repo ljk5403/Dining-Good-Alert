@@ -1,6 +1,6 @@
 # 2026-12-12 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-12T14:19:17-06:00">Updated at: 2026-12-12 14:19:17</time>  
+<time class="menu-updated" datetime="2026-12-12T15:19:22-06:00">Updated at: 2026-12-12 15:19:22</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-12)  
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-12)  
 **Cod**  
@@ -35,10 +35,6 @@ In description:
  - Kale, Sausage & Potato Soup @ *Great Greens*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-12)  
-**Tuna**  
-In name:   
- - Tuna @ *Great Greens*  
-  
 **watermelon**  
 In name:   
  - Watermelon Slices @ *Great Greens*  
