@@ -1,11 +1,7 @@
 # 2026-12-11 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-11T17:19:24-06:00">Updated at: 2026-12-11 17:19:24</time>  
+<time class="menu-updated" datetime="2026-12-11T18:19:36-06:00">Updated at: 2026-12-11 18:19:36</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-11)  
-**drumstick**  
-In name:   
- - Chicken Drumstick Teriyaki Glazed @ *1849*  
-  
 **steak**  
 In name:   
  - Pizza Slice Philly Cheesesteak @ *Capital City Pizza*  
@@ -34,6 +30,10 @@ In name:
 In name:   
  - Watermelon Slices @ *Great Greens*  
   
+**Filipino Pork Sausage**  
+In name:   
+ - Filipino Pork Sausage @ *1849*  
+  
 **curry**  
 In name:   
  - Beef Bombay Curry w/Basmati Rice @ *Global Kitchen*  
@@ -49,6 +49,7 @@ In description:
   
 **pork**  
 In name:   
+ - Filipino Pork Sausage @ *1849*  
  - Pork Carnita @ *Que Rico*  
   
 In description:   
@@ -56,7 +57,6 @@ In description:
   
 **chicken**  
 In name:   
- - Chicken Drumstick Teriyaki Glazed @ *1849*  
  - Diced Chicken Breast @ *Buona Cucina*  
  - Fajita Chicken @ *Que Rico*  
   
