@@ -1,6 +1,6 @@
 # 2026-12-12 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-12T15:19:23-06:00">Updated at: 2026-12-12 15:19:23</time>  
+<time class="menu-updated" datetime="2026-12-12T16:19:19-06:00">Updated at: 2026-12-12 16:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-12)  
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-12)  
 **portabella**  
@@ -68,6 +68,10 @@ In description:
  - Kale, Sausage & Potato Soup @ *Great Greens*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-12)  
+**drumstick**  
+In name:   
+ - Chicken Drumstick BBQ Glazed @ *1849*  
+  
 **Tuna**  
 In name:   
  - Tuna @ *Great Greens*  
@@ -101,6 +105,7 @@ In description:
 In name:   
  - Chicken Gravy @ *1849*  
  - Cajun Chicken Pasta @ *1849*  
+ - Chicken Drumstick BBQ Glazed @ *1849*  
  - Chicken Tinga @ *Gordon Que Rico*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
