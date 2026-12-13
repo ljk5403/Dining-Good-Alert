@@ -1,6 +1,6 @@
 # 2026-12-12 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-12T19:19:18-06:00">Updated at: 2026-12-12 19:19:18</time>  
+<time class="menu-updated" datetime="2026-12-12T20:19:19-06:00">Updated at: 2026-12-12 20:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-12)  
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-12)  
 **portabella**  
@@ -22,27 +22,26 @@ In name:
   
 **beef**  
 In name:   
- - Empanada Beef Picadillo @ *1849*  
  - Beef Taco Meat @ *Que Rico*  
   
 In description:   
- - Pork Bratwurst Sandwich @ *Fired Up*  
+ - Polish Sausage @ *Fired Up*  
   
 **pork**  
 In name:   
  - FiIipino Pork Spring Roll @ *1849*  
- - Pork Bratwurst Sandwich @ *Fired Up*  
   
 In description:   
  - Kale, Sausage & Potato Soup @ *Great Greens*  
+ - Polish Sausage @ *Fired Up*  
   
 **chicken**  
 In name:   
+ - Chicken Empanada with Green Chili @ *1849*  
  - Giardiniera Chicken @ *Global Kitchen*  
   
 In description:   
  - Kale, Sausage & Potato Soup @ *Great Greens*  
- - Empanada Beef Picadillo @ *1849*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-12)  
 **watermelon**  
