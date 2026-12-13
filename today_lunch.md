@@ -1,6 +1,6 @@
 # 2026-12-13 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-13T14:19:18-06:00">Updated at: 2026-12-13 14:19:18</time>  
+<time class="menu-updated" datetime="2026-12-13T15:19:18-06:00">Updated at: 2026-12-13 15:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-13)  
 **Tuna**  
 In name:   
@@ -30,6 +30,16 @@ In description:
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-13)  
+**Cod**  
+In name:   
+  
+In description:   
+ - Clam Chowder (Pork) @ *Great Greens*  
+  
+**clam**  
+In name:   
+ - Clam Chowder (Pork) @ *Great Greens*  
+  
 **Tuna**  
 In name:   
  - Tuna @ *Great Greens*  
@@ -45,12 +55,12 @@ In description:
   
 **pork**  
 In name:   
+ - Clam Chowder (Pork) @ *Great Greens*  
  - Corn Dog (Pork) @ *Fired Up*  
  - Pork Carnita @ *Que Rico*  
   
 **chicken**  
 In name:   
- - Chicken Chili @ *Great Greens*  
  - Sausage Links Chicken (halal) (AYCTE) @ *1849*  
  - Beef & Chicken Meatballs @ *Global Kitchen*  
  - Plant Based Chicken Strips @ *Global Kitchen*  

@@ -1,6 +1,6 @@
 # 2026-12-13 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-13T14:19:20-06:00">Updated at: 2026-12-13 14:19:20</time>  
+<time class="menu-updated" datetime="2026-12-13T15:19:19-06:00">Updated at: 2026-12-13 15:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-13)  
 **Tuna**  
 In name:   
@@ -43,6 +43,16 @@ In description:
 In name:   
  - Tuscan Butter Salmon @ *1849*  
   
+**Cod**  
+In name:   
+  
+In description:   
+ - Clam Chowder (Pork) @ *Great Greens*  
+  
+**clam**  
+In name:   
+ - Clam Chowder (Pork) @ *Great Greens*  
+  
 **Tuna**  
 In name:   
  - Tuna Salad @ *Delicious*  
@@ -59,11 +69,11 @@ In description:
   
 **pork**  
 In name:   
+ - Clam Chowder (Pork) @ *Great Greens*  
  - Pork Carnita @ *Que Rico*  
   
 **chicken**  
 In name:   
- - Chicken Chili @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Global Kitchen*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-13)  
