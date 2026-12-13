@@ -1,15 +1,11 @@
 # 2026-12-12 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-12T17:19:32-06:00">Updated at: 2026-12-12 17:19:32</time>  
+<time class="menu-updated" datetime="2026-12-12T18:19:24-06:00">Updated at: 2026-12-12 18:19:24</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-12)  
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-12)  
 **portabella**  
 In name:   
  - Portabella Mushroom Ravioli Plain @ *Global Kitchen*  
-  
-**Flauta**  
-In name:   
- - Chicken Flautas @ *1849*  
   
 **Tuna**  
 In name:   
@@ -19,6 +15,10 @@ In name:
 **watermelon**  
 In name:   
  - Watermelon Slices @ *Great Greens*  
+  
+**Chicken Tamale with Oaxaca**  
+In name:   
+ - Chicken Tamale with Oaxaca @ *1849*  
   
 **beef**  
 In name:   
@@ -37,7 +37,7 @@ In description:
   
 **chicken**  
 In name:   
- - Chicken Flautas @ *1849*  
+ - Chicken Tamale with Oaxaca @ *1849*  
  - Giardiniera Chicken @ *Global Kitchen*  
   
 In description:   
