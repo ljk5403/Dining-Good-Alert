@@ -1,11 +1,15 @@
 # 2026-12-12 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-12T18:19:24-06:00">Updated at: 2026-12-12 18:19:24</time>  
+<time class="menu-updated" datetime="2026-12-12T19:19:18-06:00">Updated at: 2026-12-12 19:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-12)  
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-12)  
 **portabella**  
 In name:   
  - Portabella Mushroom Ravioli Plain @ *Global Kitchen*  
+  
+**FiIipino Pork Spring Roll**  
+In name:   
+ - FiIipino Pork Spring Roll @ *1849*  
   
 **Tuna**  
 In name:   
@@ -15,10 +19,6 @@ In name:
 **watermelon**  
 In name:   
  - Watermelon Slices @ *Great Greens*  
-  
-**Chicken Tamale with Oaxaca**  
-In name:   
- - Chicken Tamale with Oaxaca @ *1849*  
   
 **beef**  
 In name:   
@@ -30,6 +30,7 @@ In description:
   
 **pork**  
 In name:   
+ - FiIipino Pork Spring Roll @ *1849*  
  - Pork Bratwurst Sandwich @ *Fired Up*  
   
 In description:   
@@ -37,7 +38,6 @@ In description:
   
 **chicken**  
 In name:   
- - Chicken Tamale with Oaxaca @ *1849*  
  - Giardiniera Chicken @ *Global Kitchen*  
   
 In description:   
@@ -68,10 +68,6 @@ In description:
  - Kale, Sausage & Potato Soup @ *Great Greens*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-12)  
-**drumstick**  
-In name:   
- - Chicken Drumstick BBQ Glazed @ *1849*  
-  
 **Tuna**  
 In name:   
  - Tuna @ *Great Greens*  
@@ -80,8 +76,13 @@ In name:
 In name:   
  - Watermelon Slices @ *Great Greens*  
   
+**curry**  
+In name:   
+ - Beef Bombay Curry w/Basmati Rice @ *1849*  
+  
 **beef**  
 In name:   
+ - Beef Bombay Curry w/Basmati Rice @ *1849*  
  - Beef Taco Meat @ *Gordon Que Rico*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
@@ -105,7 +106,6 @@ In description:
 In name:   
  - Chicken Gravy @ *1849*  
  - Cajun Chicken Pasta @ *1849*  
- - Chicken Drumstick BBQ Glazed @ *1849*  
  - Chicken Tinga @ *Gordon Que Rico*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
