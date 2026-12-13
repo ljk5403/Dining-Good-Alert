@@ -1,6 +1,6 @@
 # 2026-12-13 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-13T15:19:19-06:00">Updated at: 2026-12-13 15:19:19</time>  
+<time class="menu-updated" datetime="2026-12-13T16:19:22-06:00">Updated at: 2026-12-13 16:19:22</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-13)  
 **Tuna**  
 In name:   
@@ -31,9 +31,10 @@ In description:
 In name:   
  - Chicken Tenders Breaded @ *1849*  
  - Chicken Chili @ *Great Greens*  
+ - Plant Based Chicken Strips @ *Buona Cucina*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
  - Chicken Teriyaki Stir Fry @ *Global Kitchen*  
- - Fajita Chicken @ *Que Rico*  
+ - Chicken Tinga @ *Que Rico*  
   
 In description:   
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
@@ -102,6 +103,7 @@ In description:
 **pork**  
 In name:   
  - Boneless Baked Pork Ham @ *1849*  
+ - Jerk Pork Chop @ *1849*  
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
   
 In description:   
