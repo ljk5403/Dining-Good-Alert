@@ -1,6 +1,6 @@
 # 2026-12-13 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-13T12:19:22-06:00">Updated at: 2026-12-13 12:19:22</time>  
+<time class="menu-updated" datetime="2026-12-13T13:19:22-06:00">Updated at: 2026-12-13 13:19:22</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-13)  
 **Tuna**  
 In name:   
@@ -71,6 +71,12 @@ In name:
 **Tuna**  
 In name:   
  - Tuna @ *Great Greens*  
+  
+**curry**  
+In name:   
+  
+In description:   
+ - Chana Saag w/ Tofu @ *1849*  
   
 **beef**  
 In name:   
