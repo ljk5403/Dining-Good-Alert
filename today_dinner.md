@@ -1,6 +1,6 @@
 # 2026-12-13 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-13T16:19:22-06:00">Updated at: 2026-12-13 16:19:22</time>  
+<time class="menu-updated" datetime="2026-12-13T17:19:21-06:00">Updated at: 2026-12-13 17:19:21</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-13)  
 **Tuna**  
 In name:   
@@ -95,6 +95,7 @@ In name:
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
+ - Pepper and Plant Protein Stir Fry @ *1849*  
  - Vegan Taco Filling @ *Gordon Que Rico*  
  - King's Hawaiian Sand Blended Burger @ *King's Hawaiian*  
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
