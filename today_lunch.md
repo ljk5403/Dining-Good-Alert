@@ -1,6 +1,6 @@
 # 2026-12-14 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-14T09:19:23-06:00">Updated at: 2026-12-14 09:19:23</time>  
+<time class="menu-updated" datetime="2026-12-14T10:19:19-06:00">Updated at: 2026-12-14 10:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-14)  
 **Tuna**  
 In name:   
@@ -170,29 +170,27 @@ In description:
 ## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/lunch/2026-12-14)  
 **steak**  
 In name:   
+ - Grilled Flank Steak @ *Global Kitchen:  Available Between 11am-2pm*  
  - Ham Steak @ *Eggcetera:  Available Between 11am-2pm*  
   
-**Salmon**  
+**Tilapia**  
 In name:   
- - Blackened Salmon @ *Carson's 1849:  Available Between 11am-2pm*  
-  
-**BBQ Pork Sandwich**  
-In name:   
- - BBQ Pork Sandwich @ *Fired Up:  Available Between 11am-2pm*  
+ - Island Spiced Tilapia @ *Carson's 1849:  Available Between 11am-2pm*  
   
 **beef**  
 In name:   
- - Beef Tri Tip Carved w/ Chimichurri @ *Global Kitchen:  Available Between 11am-2pm*  
   
 In description:   
+ - Grilled Flank Steak @ *Global Kitchen:  Available Between 11am-2pm*  
+ - Baked Corn Dog @ *Fired Up:  Available Between 11am-2pm*  
  - Thin Crust Tavern Style Pepperoni Pizza @ *Capital City Pizza*  
   
 **pork**  
 In name:   
- - BBQ Pork Sandwich @ *Fired Up:  Available Between 11am-2pm*  
   
 In description:   
  - Ham Steak @ *Eggcetera:  Available Between 11am-2pm*  
+ - Baked Corn Dog @ *Fired Up:  Available Between 11am-2pm*  
   
 **chicken**  
 In name:   
@@ -201,6 +199,7 @@ In name:
  - Chicken, Bacon, Jalapeno Pizza @ *Capital City Pizza*  
   
 In description:   
+ - Baked Corn Dog @ *Fired Up:  Available Between 11am-2pm*  
  - Thin Crust Tavern Style Pepperoni Pizza @ *Capital City Pizza*  
   
   
