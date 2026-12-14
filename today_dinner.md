@@ -1,6 +1,6 @@
 # 2026-12-13 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-13T19:19:24-06:00">Updated at: 2026-12-13 19:19:24</time>  
+<time class="menu-updated" datetime="2026-12-13T20:19:18-06:00">Updated at: 2026-12-13 20:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-13)  
 **Tuna**  
 In name:   
@@ -34,16 +34,12 @@ In name:
  - Plant Based Chicken Strips @ *Buona Cucina*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
  - Chicken Teriyaki Stir Fry @ *Global Kitchen*  
- - Chicken Tinga @ *Que Rico*  
+ - Fajita Chicken @ *Que Rico*  
   
 In description:   
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-13)  
-**Salmon**  
-In name:   
- - Tuscan Butter Salmon @ *1849*  
-  
 **Tuna**  
 In name:   
  - Tuna Salad @ *Delicious*  
@@ -67,6 +63,7 @@ In description:
 **chicken**  
 In name:   
  - Beef & Chicken Meatballs @ *Global Kitchen*  
+ - Taco Chicken @ *Que Rico*  
   
 In description:   
  - Kale, Sausage & Potato Soup @ *Great Greens*  
@@ -101,9 +98,6 @@ In name:
  - Jerk Pork Chop @ *1849*  
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
   
-In description:   
- - Andouille Sausage @ *Buona Cucina*  
-  
 **chicken**  
 In name:   
  - Chicken Pot Pie w/Biscuit @ *1849*  
@@ -111,6 +105,7 @@ In name:
  - Chicken Chili @ *Great Greens*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
+ - Italian Chicken @ *Buona Cucina*  
   
 In description:   
  - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
