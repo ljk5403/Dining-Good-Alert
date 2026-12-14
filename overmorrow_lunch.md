@@ -1,6 +1,6 @@
 # 2026-12-16 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-14T11:19:38-06:00">Updated at: 2026-12-14 11:19:38</time>  
+<time class="menu-updated" datetime="2026-12-14T12:19:23-06:00">Updated at: 2026-12-14 12:19:23</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-16)  
 **FiIipino Pork Spring Roll**  
 In name:   
