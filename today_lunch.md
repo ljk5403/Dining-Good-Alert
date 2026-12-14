@@ -1,6 +1,6 @@
 # 2026-12-13 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-13T18:19:16-06:00">Updated at: 2026-12-13 18:19:16</time>  
+<time class="menu-updated" datetime="2026-12-13T19:19:21-06:00">Updated at: 2026-12-13 19:19:21</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-13)  
 **Tuna**  
 In name:   
@@ -30,16 +30,6 @@ In description:
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-13)  
-**Cod**  
-In name:   
-  
-In description:   
- - Clam Chowder (Pork) @ *Great Greens*  
-  
-**clam**  
-In name:   
- - Clam Chowder (Pork) @ *Great Greens*  
-  
 **Tuna**  
 In name:   
  - Tuna @ *Great Greens*  
@@ -55,9 +45,11 @@ In description:
   
 **pork**  
 In name:   
- - Clam Chowder (Pork) @ *Great Greens*  
  - Corn Dog (Pork) @ *Fired Up*  
  - Pork Carnita @ *Que Rico*  
+  
+In description:   
+ - Kale, Sausage & Potato Soup @ *Great Greens*  
   
 **chicken**  
 In name:   
@@ -66,6 +58,7 @@ In name:
  - Plant Based Chicken Strips @ *Global Kitchen*  
   
 In description:   
+ - Kale, Sausage & Potato Soup @ *Great Greens*  
  - Corn Dog (Pork) @ *Fired Up*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-13)  
