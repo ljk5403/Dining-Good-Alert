@@ -1,6 +1,6 @@
 # 2026-12-15 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-14T10:19:22-06:00">Updated at: 2026-12-14 10:19:22</time>  
+<time class="menu-updated" datetime="2026-12-14T11:19:33-06:00">Updated at: 2026-12-14 11:19:33</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-15)  
 **portabella**  
 In name:   

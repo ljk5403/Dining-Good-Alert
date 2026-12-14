@@ -1,6 +1,6 @@
 # 2026-12-14 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-14T10:19:19-06:00">Updated at: 2026-12-14 10:19:19</time>  
+<time class="menu-updated" datetime="2026-12-14T11:19:30-06:00">Updated at: 2026-12-14 11:19:30</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-14)  
 **Tuna**  
 In name:   
@@ -28,12 +28,12 @@ In description:
 In name:   
  - Diced Chicken @ *Great Greens*  
  - Lemon Chicken Rice Soup @ *Great Greens*  
- - Noodles Sesame w/ Chicken @ *Global Kitchen*  
  - Chicken Tinga @ *Que Rico*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-14)  
 **Tuna**  
 In name:   
+ - Tuna @ *Great Greens*  
  - Tuna Salad @ *Delicious*  
   
 **Pakoras**  
@@ -99,6 +99,7 @@ In name:
 **beef**  
 In name:   
  - Lamb & Beef Gyro Sandwich @ *Global Kitchen - Monsoon Kitchen Takeover*  
+ - Beef Chili @ *Great Greens*  
   
 In description:   
  - Brazilian Flank Steak @ *Global Kitchen - Monsoon Kitchen Takeover*  
@@ -107,14 +108,9 @@ In description:
 In name:   
  - Pork Sausage Country Gravy w/ Biscuit @ *1849*  
   
-In description:   
- - Chicken Sausage Gumbo @ *1849*  
-  
 **chicken**  
 In name:   
- - Chicken Sausage Gumbo @ *1849*  
  - Diced Chicken @ *Great Greens*  
- - Lemon Chicken Rice Soup @ *Great Greens*  
   
 In description:   
  - Pork Sausage Country Gravy w/ Biscuit @ *1849*  
@@ -145,6 +141,7 @@ In name:
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
+ - Gluten Free Pepperoni Pizza Quarter @ *Capital City Pizza*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 **pork**  
@@ -165,6 +162,7 @@ In name:
  - Chicken Bacon (Pork) Ranch Pizza @ *Capital City Pizza*  
   
 In description:   
+ - Gluten Free Pepperoni Pizza Quarter @ *Capital City Pizza*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/lunch/2026-12-14)  
@@ -175,7 +173,7 @@ In name:
   
 **Tilapia**  
 In name:   
- - Island Spiced Tilapia @ *Carson's 1849:  Available Between 11am-2pm*  
+ - Blackened Tilapia @ *Carson's 1849:  Available Between 11am-2pm*  
   
 **beef**  
 In name:   

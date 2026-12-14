@@ -1,6 +1,6 @@
 # 2026-12-14 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-14T10:19:20-06:00">Updated at: 2026-12-14 10:19:20</time>  
+<time class="menu-updated" datetime="2026-12-14T11:19:31-06:00">Updated at: 2026-12-14 11:19:31</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-14)  
 **steak**  
 In name:   
@@ -31,7 +31,6 @@ In description:
 In name:   
  - Sausage (Pork), Potatoes, & Peppers @ *1849*  
  - Italian Pork Sausage @ *Buona Cucina*  
- - Pork & Broccoli Stir Fry @ *Global Kitchen*  
   
 In description:   
  - Pizza Slice Sausage @ *Capital City Pizza*  
@@ -47,6 +46,7 @@ In name:
 **Tuna**  
 In name:   
  - Tuna Salad @ *Delicious*  
+ - Tuna @ *Great Greens*  
   
 **Pakoras**  
 In name:   
@@ -82,10 +82,6 @@ In name:
  - Taco Chicken @ *Que Rico*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-14)  
-**fish**  
-In name:   
- - Fish Sauce @ *Global Kitchen*  
-  
 **Tuna**  
 In name:   
  - Tuna Salad @ *Delicious*  
@@ -96,24 +92,18 @@ In name:
   
 **beef**  
 In name:   
+ - Beef Chili @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Global Kitchen*  
- - Protein - Beef Thinly Sliced @ *Global Kitchen*  
-  
-In description:   
- - Pork Bratwurst Sandwich @ *1849*  
   
 **pork**  
 In name:   
  - Italian Sausage (Pork) w/ Pepper & Onion @ *1849*  
- - Pork Bratwurst Sandwich @ *1849*  
   
 **chicken**  
 In name:   
  - Sweet & Sour Chicken @ *1849*  
  - Diced Chicken @ *Great Greens*  
- - Lemon Chicken Rice Soup @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Global Kitchen*  
- - Protein - Chicken Thinly Sliced @ *Global Kitchen*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-14)  
 **drumstick**  
