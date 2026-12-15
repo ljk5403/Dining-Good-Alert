@@ -1,6 +1,6 @@
 # 2026-12-15 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-15T10:19:30-06:00">Updated at: 2026-12-15 10:19:30</time>  
+<time class="menu-updated" datetime="2026-12-15T11:19:18-06:00">Updated at: 2026-12-15 11:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-15)  
 **portabella**  
 In name:   
@@ -29,7 +29,7 @@ In name:
  - Beef Mediterranean @ *Que Rico*  
   
 In description:   
- - Thin Crust Tavern Style Pepperoni Pizza @ *Capital City Pizza*  
+ - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 **pork**  
 In name:   
@@ -47,12 +47,16 @@ In name:
  - Mediterranean Chicken @ *Que Rico*  
   
 In description:   
- - Thin Crust Tavern Style Pepperoni Pizza @ *Capital City Pizza*  
+ - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-15)  
 **lamb**  
 In name:   
  - Smoked Leg of Lamb @ *1849*  
+  
+**Tuna**  
+In name:   
+ - Tuna Salad @ *Delicious*  
   
 **beef**  
 In name:   
@@ -63,31 +67,26 @@ In name:
 In name:   
  - Pork Carnita @ *Que Rico*  
   
+In description:   
+ - Kale, Sausage & Potato Soup @ *Great Greens*  
+  
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
- - Chicken Dumpling Soup @ *Great Greens*  
- - Lemon Pepper Chicken Salad @ *Delicious*  
  - Grilled Chicken Sandwich @ *Fired Up*  
  - Italian Chicken @ *Global Kitchen*  
   
-## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-15)  
-**Salmon**  
-In name:   
- - Salmon Philly Roll - FujiSan @ *Global Kitchen - Monsoon Kitchen Takeover*  
- - Salmon Spicy Roll - FujiSan @ *Global Kitchen - Monsoon Kitchen Takeover*  
+In description:   
+ - Kale, Sausage & Potato Soup @ *Great Greens*  
   
+## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-15)  
 **Cod**  
 In name:   
  - Breaded Cod @ *Global Kitchen - Monsoon Kitchen Takeover*  
  - Vegan Cod Battered (2 pc) @ *Global Kitchen - Monsoon Kitchen Takeover*  
   
-In description:   
- - Petite Fish Sandwich @ *Global Kitchen - Monsoon Kitchen Takeover*  
-  
 **fish**  
 In name:   
- - Petite Fish Sandwich @ *Global Kitchen - Monsoon Kitchen Takeover*  
   
 In description:   
  - Breaded Cod @ *Global Kitchen - Monsoon Kitchen Takeover*  
@@ -105,11 +104,9 @@ In name:
 **beef**  
 In name:   
  - Beef Curry Stew @ *1849*  
- - Beef Taco Meat @ *Global Kitchen - Monsoon Kitchen Takeover*  
   
 **chicken**  
 In name:   
- - Chicken Tinga @ *Global Kitchen - Monsoon Kitchen Takeover*  
  - Diced Chicken @ *Great Greens*  
  - Chicken Dumpling Soup @ *Great Greens*  
   
@@ -140,11 +137,11 @@ In name:
   
 In description:   
  - King's Hawaiian Sand Brat @ *King's Hawaiian*  
+ - Gluten Free Pepperoni Pizza Quarter @ *Capital City Pizza*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 **pork**  
 In name:   
- - Gluten Free Pork Sausage Pizza Quarter @ *Capital City Pizza*  
  - Chicken Bacon (Pork) Ranch Pizza @ *Capital City Pizza*  
   
 In description:   
@@ -162,6 +159,7 @@ In name:
  - Chicken Bacon (Pork) Ranch Pizza @ *Capital City Pizza*  
   
 In description:   
+ - Gluten Free Pepperoni Pizza Quarter @ *Capital City Pizza*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/lunch/2026-12-15)  
@@ -184,14 +182,13 @@ In name:
   
 In description:   
  - Nacho Sheet Tray @ *Fired Up:  Available Between 11am-2pm*  
+ - Meat Lovers w/ Bacon (Pork) Pizza Slice @ *Capital City Pizza*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 **pork**  
 In name:   
  - Pork Sausage Links @ *Eggcetera:  Available Between 11am-2pm*  
-  
-In description:   
- - Pizza Slice Sausage @ *Capital City Pizza*  
+ - Meat Lovers w/ Bacon (Pork) Pizza Slice @ *Capital City Pizza*  
   
 **chicken**  
 In name:   
@@ -201,6 +198,7 @@ In name:
  - Chicken Dumpling Soup @ *Great Greens*  
   
 In description:   
+ - Meat Lovers w/ Bacon (Pork) Pizza Slice @ *Capital City Pizza*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
   
