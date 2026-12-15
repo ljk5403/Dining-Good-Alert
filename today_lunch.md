@@ -1,6 +1,6 @@
 # 2026-12-14 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-14T18:19:17-06:00">Updated at: 2026-12-14 18:19:17</time>  
+<time class="menu-updated" datetime="2026-12-14T19:19:19-06:00">Updated at: 2026-12-14 19:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-14)  
 **Tuna**  
 In name:   
@@ -97,7 +97,6 @@ In name:
 **beef**  
 In name:   
  - Lamb & Beef Gyro Sandwich @ *Global Kitchen - Monsoon Kitchen Takeover*  
- - Beef Chili @ *Great Greens*  
   
 In description:   
  - Brazilian Flank Steak @ *Global Kitchen - Monsoon Kitchen Takeover*  

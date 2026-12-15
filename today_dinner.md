@@ -1,12 +1,10 @@
 # 2026-12-14 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-14T18:19:18-06:00">Updated at: 2026-12-14 18:19:18</time>  
+<time class="menu-updated" datetime="2026-12-14T19:19:22-06:00">Updated at: 2026-12-14 19:19:22</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-14)  
-**steak**  
+**Shrimp**  
 In name:   
-  
-In description:   
- - Montreal Chicken @ *1849*  
+ - Fried Popcorn Shrimp @ *1849*  
   
 **Tuna**  
 In name:   
@@ -23,13 +21,11 @@ In name:
  - Beef Taco Meat @ *Que Rico*  
   
 In description:   
- - Sausage (Pork), Potatoes, & Peppers @ *1849*  
  - Italian Meat Sauce @ *Buona Cucina*  
  - Chicago-Style Hot Dog @ *Fired Up*  
   
 **pork**  
 In name:   
- - Sausage (Pork), Potatoes, & Peppers @ *1849*  
  - Italian Pork Sausage @ *Buona Cucina*  
   
 In description:   
@@ -37,7 +33,7 @@ In description:
   
 **chicken**  
 In name:   
- - Montreal Chicken @ *1849*  
+ - Breaded Chicken Tenders @ *1849*  
  - Diced Chicken @ *Great Greens*  
  - Lemon Chicken Rice Soup @ *Great Greens*  
  - Chicken Tinga @ *Que Rico*  
@@ -66,12 +62,12 @@ In description:
   
 **beef**  
 In name:   
- - Beef Broccoli Stir Fry @ *1849*  
  - Barbacoa Beef w/Mango Habanero Sandwich @ *Fired Up*  
  - Beef Taco Meat @ *Que Rico*  
   
 **pork**  
 In name:   
+ - Pork & Broccoli Stir Fry @ *1849*  
  - Italian Pork Sausage @ *Global Kitchen*  
   
 **chicken**  
@@ -92,7 +88,6 @@ In name:
   
 **beef**  
 In name:   
- - Beef Chili @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Global Kitchen*  
   
 **pork**  
