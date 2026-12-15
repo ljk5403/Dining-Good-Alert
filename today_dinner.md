@@ -1,6 +1,6 @@
 # 2026-12-14 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-14T17:19:31-06:00">Updated at: 2026-12-14 17:19:31</time>  
+<time class="menu-updated" datetime="2026-12-14T18:19:18-06:00">Updated at: 2026-12-14 18:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-14)  
 **steak**  
 In name:   
@@ -140,7 +140,7 @@ In name:
  - Lemon Chicken Rice Soup @ *Great Greens*  
  - Chicken Bacon (Pork) Ranch Pizza @ *Capital City Pizza*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
- - Diced Chicken Breast @ *Buona Cucina*  
+ - Italian Chicken @ *Buona Cucina*  
   
 In description:   
  - Swedish Meatballs (AYCTE) @ *1849*  
