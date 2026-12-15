@@ -1,6 +1,6 @@
 # 2026-12-15 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-15T14:19:23-06:00">Updated at: 2026-12-15 14:19:23</time>  
+<time class="menu-updated" datetime="2026-12-15T15:19:34-06:00">Updated at: 2026-12-15 15:19:34</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-15)  
 **portabella**  
 In name:   
@@ -59,10 +59,10 @@ In name:
 In name:   
  - Mediterranean Beef @ *Create-A-Bowl*  
  - Beef Taco Meat @ *Que Rico*  
+ - Beef Barbacoa @ *Que Rico*  
   
 **pork**  
 In name:   
- - Pork Carnita @ *Que Rico*  
   
 In description:   
  - Kale, Sausage & Potato Soup @ *Great Greens*  
