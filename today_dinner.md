@@ -1,6 +1,6 @@
 # 2026-12-14 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-14T19:19:22-06:00">Updated at: 2026-12-14 19:19:22</time>  
+<time class="menu-updated" datetime="2026-12-14T20:19:31-06:00">Updated at: 2026-12-14 20:19:31</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-14)  
 **Shrimp**  
 In name:   
@@ -101,9 +101,9 @@ In name:
  - Beef & Chicken Meatballs @ *Global Kitchen*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-14)  
-**drumstick**  
+**steak**  
 In name:   
- - Chicken Drumstick BBQ Glazed @ *1849*  
+ - Island Spiced Beef Steak @ *1849*  
   
 **Tuna**  
 In name:   
@@ -115,6 +115,7 @@ In name:
   
 **beef**  
 In name:   
+ - Island Spiced Beef Steak @ *1849*  
  - Beef Taco Meat @ *Gordon Que Rico*  
  - Beef Broccoli Stir Fry w/Teriyaki Sauce @ *Global Kitchen*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
@@ -129,7 +130,6 @@ In name:
   
 **chicken**  
 In name:   
- - Chicken Drumstick BBQ Glazed @ *1849*  
  - King's Hawaiian Sand Chicken Crispy @ *King's Hawaiian*  
  - Diced Chicken @ *Great Greens*  
  - Lemon Chicken Rice Soup @ *Great Greens*  
