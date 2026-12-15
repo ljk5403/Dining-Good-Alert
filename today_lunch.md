@@ -1,6 +1,6 @@
 # 2026-12-15 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-15T12:19:20-06:00">Updated at: 2026-12-15 12:19:20</time>  
+<time class="menu-updated" datetime="2026-12-15T13:19:21-06:00">Updated at: 2026-12-15 13:19:21</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-15)  
 **portabella**  
 In name:   
@@ -38,21 +38,21 @@ In description:
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-15)  
-**lamb**  
-In name:   
- - Smoked Leg of Lamb @ *1849*  
-  
 **Tuna**  
 In name:   
  - Tuna Salad @ *Delicious*  
   
+**Filipino Pork Sausage**  
+In name:   
+ - Filipino Pork Sausage @ *1849*  
+  
 **beef**  
 In name:   
- - Traditional Beef Shepard's Pie @ *1849*  
  - Beef Taco Meat @ *Que Rico*  
   
 **pork**  
 In name:   
+ - Filipino Pork Sausage @ *1849*  
  - Pork Carnita @ *Que Rico*  
   
 In description:   
@@ -61,6 +61,7 @@ In description:
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
+ - Chicken Vindaloo @ *1849*  
  - Grilled Chicken Sandwich @ *Fired Up*  
  - Italian Chicken @ *Global Kitchen*  
   
@@ -92,7 +93,7 @@ In name:
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
- - Soup Chicken Noodle @ *Great Greens*  
+ - Lemon Chicken Rice Soup @ *Great Greens*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/lunch/2026-12-15)  
 **Tandoori Chicken**  
