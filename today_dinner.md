@@ -1,6 +1,6 @@
 # 2026-12-15 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-15T15:19:34-06:00">Updated at: 2026-12-15 15:19:34</time>  
+<time class="menu-updated" datetime="2026-12-15T16:19:20-06:00">Updated at: 2026-12-15 16:19:20</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-15)  
 **portabella**  
 In name:   
@@ -94,6 +94,12 @@ In name:
 In description:   
  - Tempeh w/Red Peppers & Broc Rabe @ *1849*  
   
+**drumstick**  
+In name:   
+  
+In description:   
+ - Irish Roast Chicken w/Leeks and Bacon @ *1849*  
+  
 **Tuna**  
 In name:   
  - Tuna Salad @ *Delicious*  
@@ -120,6 +126,7 @@ In description:
 **chicken**  
 In name:   
  - Baked BBQ Chicken @ *1849*  
+ - Irish Roast Chicken w/Leeks and Bacon @ *1849*  
  - Diced Chicken @ *Great Greens*  
  - Chicken Dumpling Soup @ *Great Greens*  
  - Chicken Bacon (Pork) Ranch Pizza @ *Capital City Pizza*  
