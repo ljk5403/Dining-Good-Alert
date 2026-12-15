@@ -1,11 +1,7 @@
 # 2026-12-15 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-15T16:19:20-06:00">Updated at: 2026-12-15 16:19:20</time>  
+<time class="menu-updated" datetime="2026-12-15T17:19:30-06:00">Updated at: 2026-12-15 17:19:30</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-15)  
-**portabella**  
-In name:   
- - Portabella Mushroom Ravioli Plain @ *Buona Cucina*  
-  
 **Salmon**  
 In name:   
  - Ginger Glazed Salmon @ *1849*  
@@ -21,6 +17,7 @@ In name:
 **beef**  
 In name:   
  - Beef & Chicken Meatballs @ *Buona Cucina*  
+ - Beef Ravioli Plain @ *Buona Cucina*  
   
 In description:   
  - Thin Crust Tavern Style Pepperoni Pizza @ *Capital City Pizza*  
@@ -141,6 +138,10 @@ In description:
 In name:   
  - Portabella Mediterranean @ *Global*  
   
+**steak**  
+In name:   
+ - Brazilian Flank Steak @ *1849*  
+  
 **watermelon**  
 In name:   
  - Watermelon Slices @ *Great Greens*  
@@ -152,9 +153,9 @@ In name:
 **beef**  
 In name:   
  - Mediterranean Beef @ *Global*  
- - Texas BBQ Sliced Beef Brisket @ *1849*  
   
 In description:   
+ - Brazilian Flank Steak @ *1849*  
  - Meat Lovers w/ Bacon (Pork) Pizza Slice @ *Capital City Pizza*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
