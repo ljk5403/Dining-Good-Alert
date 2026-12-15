@@ -1,11 +1,7 @@
 # 2026-12-16 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-15T11:19:20-06:00">Updated at: 2026-12-15 11:19:20</time>  
+<time class="menu-updated" datetime="2026-12-15T12:19:24-06:00">Updated at: 2026-12-15 12:19:24</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-16)  
-**FiIipino Pork Spring Roll**  
-In name:   
- - FiIipino Pork Spring Roll @ *Global Kitchen*  
-  
 **broccoli rabe**  
 In name:   
  - Broccoli Rabe @ *1849*  
@@ -13,10 +9,6 @@ In name:
 **Tuna**  
 In name:   
  - Lemon Pepper Tuna Salad @ *Delicious*  
-  
-**Filipino Pork Sausage**  
-In name:   
- - Filipino Pork Sausage @ *Global Kitchen*  
   
 **beef**  
 In name:   
@@ -31,8 +23,6 @@ In description:
 In name:   
  - Sliced Kielbasa (Pork) @ *1849*  
  - Italian Pork Sausage @ *Buona Cucina*  
- - FiIipino Pork Spring Roll @ *Global Kitchen*  
- - Filipino Pork Sausage @ *Global Kitchen*  
   
 In description:   
  - Pizza Slice Sausage @ *Capital City Pizza*  

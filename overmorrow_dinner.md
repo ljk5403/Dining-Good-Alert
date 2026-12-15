@@ -1,6 +1,6 @@
 # 2026-12-17 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-15T11:19:24-06:00">Updated at: 2026-12-15 11:19:24</time>  
+<time class="menu-updated" datetime="2026-12-15T12:19:30-06:00">Updated at: 2026-12-15 12:19:30</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-17)  
 **Chicken Drummies**  
 In name:   
@@ -98,10 +98,6 @@ In name:
  - Chicken Tinga @ *Que Rico*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-17)  
-**steak**  
-In name:   
- - Country Fried Steak @ *1849*  
-  
 **Salmon**  
 In name:   
  - Ginger Glazed Salmon @ *Global Kitchen*  
@@ -118,16 +114,8 @@ In name:
 In description:   
  - Curried Pumpkin Soup @ *Great Greens*  
   
-**beef**  
-In name:   
-  
-In description:   
- - Country Fried Steak @ *1849*  
-  
 **chicken**  
 In name:   
- - Plant-Based Chicken & Gravy (VN) @ *1849*  
- - Chicken Pot Pie w/Biscuit @ *1849*  
  - Diced Chicken @ *Great Greens*  
  - Chicken Noodle Soup @ *Great Greens*  
  - Kung Pao Chicken @ *Global Kitchen*  
