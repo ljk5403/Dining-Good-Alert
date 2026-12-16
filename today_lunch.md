@@ -1,6 +1,6 @@
 # 2026-12-16 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T13:19:45-06:00">Updated at: 2026-12-16 13:19:45</time>  
+<time class="menu-updated" datetime="2026-12-16T14:19:18-06:00">Updated at: 2026-12-16 14:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-16)  
 **broccoli rabe**  
 In name:   
@@ -36,10 +36,6 @@ In name:
  - Fajita Chicken @ *Que Rico*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-16)  
-**drumstick**  
-In name:   
- - Chicken Drumstick BBQ Glazed @ *1849*  
-  
 **Tuna**  
 In name:   
  - Tuna Salad @ *Delicious*  
@@ -63,7 +59,7 @@ In description:
 In name:   
  - Diced Chicken @ *Great Greens*  
  - Chicken Chili @ *Great Greens*  
- - Chicken Drumstick BBQ Glazed @ *1849*  
+ - Grilled Chicken Fillet @ *1849*  
  - Chicken Wings Boneless Plain @ *Global Kitchen*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-16)  
@@ -129,11 +125,8 @@ In name:
   
 **curry**  
 In name:   
- - Thai Veggie Meatballs w/ Green Curry @ *1849*  
  - Shrimp Curry @ *1849*  
-  
-In description:   
- - Chicken Tikka Masala @ *1849*  
+ - Thai Veggie Meatballs w/ Green Curry @ *1849*  
   
 **beef**  
 In name:   
@@ -151,7 +144,6 @@ In name:
   
 **chicken**  
 In name:   
- - Chicken Tikka Masala @ *1849*  
  - King's Hawaiian Sand Chicken Crispy @ *King's Hawaiian*  
  - Diced Chicken @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
