@@ -1,6 +1,6 @@
 # 2026-12-15 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-15T17:19:28-06:00">Updated at: 2026-12-15 17:19:28</time>  
+<time class="menu-updated" datetime="2026-12-15T18:19:21-06:00">Updated at: 2026-12-15 18:19:21</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-15)  
 **portabella**  
 In name:   
@@ -80,11 +80,15 @@ In name:
 In description:   
  - Breaded Cod @ *Global Kitchen - Monsoon Kitchen Takeover*  
  - Vegan Cod Battered (2 pc) @ *Global Kitchen - Monsoon Kitchen Takeover*  
+ - Curried Pumpkin Soup @ *Great Greens*  
   
 **curry**  
 In name:   
  - Beef Curry Stew @ *1849*  
  - Vegan Curry Stew @ *1849*  
+  
+In description:   
+ - Curried Pumpkin Soup @ *Great Greens*  
   
 **beef**  
 In name:   

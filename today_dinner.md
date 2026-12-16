@@ -1,10 +1,14 @@
 # 2026-12-15 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-15T17:19:30-06:00">Updated at: 2026-12-15 17:19:30</time>  
+<time class="menu-updated" datetime="2026-12-15T18:19:23-06:00">Updated at: 2026-12-15 18:19:23</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-15)  
-**Salmon**  
+**Flauta**  
 In name:   
- - Ginger Glazed Salmon @ *1849*  
+ - Chicken and Cheese Flauta @ *Fired Up*  
+  
+**Shrimp**  
+In name:   
+ - Sweet & Sour Shrimp @ *1849*  
   
 **watermelon**  
 In name:   
@@ -33,7 +37,7 @@ In name:
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Plant Based Chicken Strips @ *Buona Cucina*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
- - Spicy Crispy Chicken Sandwich @ *Fired Up*  
+ - Chicken and Cheese Flauta @ *Fired Up*  
  - Brown Stew w/ Chicken @ *Global Kitchen*  
   
 In description:   
@@ -54,7 +58,6 @@ In name:
   
 **beef**  
 In name:   
- - Mediterranean Beef @ *Create-A-Bowl*  
  - Beef Taco Meat @ *Que Rico*  
  - Beef Barbacoa @ *Que Rico*  
   
@@ -66,7 +69,6 @@ In description:
   
 **chicken**  
 In name:   
- - Mediterranean Chicken @ *Create-A-Bowl*  
  - Diced Chicken @ *Great Greens*  
  - Smoked Chicken Quarters - 2 pc @ *1849*  
  - Italian Chicken @ *Global Kitchen*  
@@ -75,6 +77,18 @@ In description:
  - Kale, Sausage & Potato Soup @ *Great Greens*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-15)  
+**fish**  
+In name:   
+  
+In description:   
+ - Curried Pumpkin Soup @ *Great Greens*  
+  
+**curry**  
+In name:   
+  
+In description:   
+ - Curried Pumpkin Soup @ *Great Greens*  
+  
 **beef**  
 In name:   
  - Beef Broccoli Stir Fry @ *1849*  
