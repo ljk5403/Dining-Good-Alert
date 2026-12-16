@@ -1,6 +1,6 @@
 # 2026-12-16 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T10:19:24-06:00">Updated at: 2026-12-16 10:19:24</time>  
+<time class="menu-updated" datetime="2026-12-16T11:19:30-06:00">Updated at: 2026-12-16 11:19:30</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-16)  
 **fish**  
 In name:   
@@ -56,7 +56,6 @@ In name:
   
 **beef**  
 In name:   
- - Beef Chili @ *Great Greens*  
  - Beef Stroganoff Creamy @ *1849*  
  - Beef Barbacoa @ *Que Rico*  
  - Beef Taco Meat @ *Que Rico*  
@@ -64,6 +63,7 @@ In name:
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
+ - Chicken Chili @ *Great Greens*  
  - Chicken Wings Boneless Plain @ *Global Kitchen*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-16)  
@@ -75,6 +75,9 @@ In name:
 In name:   
  - Vietnamese Pork with Rice (No Fish) @ *Global Kitchen*  
   
+In description:   
+ - Curried Pumpkin Soup @ *Great Greens*  
+  
 **watermelon**  
 In name:   
  - Watermelon Slices @ *Great Greens*  
@@ -85,22 +88,28 @@ In name:
  - Thai Veggie Meatballs w/ Green Curry @ *Global Kitchen*  
   
 In description:   
+ - Curried Pumpkin Soup @ *Great Greens*  
  - Chicken Madras @ *Global Kitchen*  
   
 **beef**  
 In name:   
- - Beef Chili @ *Great Greens*  
  - Beef Vindaloo @ *Global Kitchen*  
   
 **pork**  
 In name:   
  - Vietnamese Pork with Rice (No Fish) @ *Global Kitchen*  
   
+In description:   
+ - Kale, Sausage & Potato Soup @ *Great Greens*  
+  
 **chicken**  
 In name:   
  - Orange Sweet & Spicy Chicken @ *1849*  
  - Diced Chicken @ *Great Greens*  
  - Chicken Madras @ *Global Kitchen*  
+  
+In description:   
+ - Kale, Sausage & Potato Soup @ *Great Greens*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-16)  
 **Chicken Drummies**  
@@ -130,7 +139,6 @@ In name:
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
- - Beef Chili @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   

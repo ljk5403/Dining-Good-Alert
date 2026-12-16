@@ -1,6 +1,6 @@
 # 2026-12-16 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T10:19:22-06:00">Updated at: 2026-12-16 10:19:22</time>  
+<time class="menu-updated" datetime="2026-12-16T11:19:29-06:00">Updated at: 2026-12-16 11:19:29</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-16)  
 **broccoli rabe**  
 In name:   
@@ -30,7 +30,7 @@ In description:
   
 **chicken**  
 In name:   
- - Breaded Chicken Parmigiana @ *1849*  
+ - Chicken Parmigiana @ *1849*  
  - Diced Chicken @ *Great Greens*  
  - Pizza Slice BBQ Chicken & Bacon @ *Capital City Pizza*  
  - Fajita Chicken @ *Que Rico*  
@@ -50,7 +50,6 @@ In name:
   
 **beef**  
 In name:   
- - Beef Chili @ *Great Greens*  
  - Beef Barbacoa @ *Que Rico*  
  - Beef Taco Meat @ *Que Rico*  
   
@@ -63,10 +62,17 @@ In description:
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
+ - Chicken Chili @ *Great Greens*  
  - Chicken Drumstick BBQ Glazed @ *1849*  
  - Chicken Wings Boneless Plain @ *Global Kitchen*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-16)  
+**fish**  
+In name:   
+  
+In description:   
+ - Curried Pumpkin Soup @ *Great Greens*  
+  
 **Pakoras**  
 In name:   
  - Appetizer -  Pakoras Vegetable (Veg) @ *Global Kitchen - Monsoon Kitchen Takeover*  
@@ -83,16 +89,22 @@ In description:
  - Appetizer -  Pakoras Vegetable (Veg) @ *Global Kitchen - Monsoon Kitchen Takeover*  
  - Chicken Tikka Masala @ *Global Kitchen - Monsoon Kitchen Takeover*  
  - Tofu & Vegetable Tikka Masala @ *Global Kitchen - Monsoon Kitchen Takeover*  
+ - Curried Pumpkin Soup @ *Great Greens*  
   
-**beef**  
+**pork**  
 In name:   
- - Beef Chili @ *Great Greens*  
+  
+In description:   
+ - Kale, Sausage & Potato Soup @ *Great Greens*  
   
 **chicken**  
 In name:   
  - General Tso's Chicken @ *1849*  
  - Chicken Tikka Masala @ *Global Kitchen - Monsoon Kitchen Takeover*  
  - Diced Chicken @ *Great Greens*  
+  
+In description:   
+ - Kale, Sausage & Potato Soup @ *Great Greens*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/lunch/2026-12-16)  
 **steak**  
@@ -121,7 +133,6 @@ In description:
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
- - Beef Chili @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
@@ -136,11 +147,8 @@ In name:
 **chicken**  
 In name:   
  - Chicken Tikka Masala @ *1849*  
- - Sausage Links Chicken (halal) (AYCTE) @ *Gordon Eggcetera*  
  - King's Hawaiian Sand Chicken Crispy @ *King's Hawaiian*  
  - Diced Chicken @ *Great Greens*  
- - General Tso's Chicken @ *Global Kitchen*  
- - Battered Chicken Thighs @ *Global Kitchen*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Diced Chicken Breast @ *Buona Cucina*  
  - Chicken Bacon (Pork) Ranch Pizza @ *Capital City Pizza*  
@@ -152,6 +160,7 @@ In description:
 **steak**  
 In name:   
  - Beef Pepper Steak Stir Fry w/Teryiaki @ *Global Kitchen:  Available Between 11am-2pm*  
+ - Pizza Slice Philly Cheesesteak @ *Capital City Pizza*  
   
 **curry**  
 In name:   
@@ -163,16 +172,14 @@ In name:
  - Beef Chili @ *Great Greens*  
   
 In description:   
- - Pizza Slice Brat @ *Capital City Pizza*  
- - Pepperoni Pizza Slice @ *Capital City Pizza*  
+ - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
+ - Pizza Slice Philly Cheesesteak @ *Capital City Pizza*  
   
 **pork**  
 In name:   
  - BBQ Pork Chop @ *Carson's 1849:  Available Between 11am-2pm*  
  - Pork Sausage Patties @ *Eggcetera:  Available Between 11am-2pm*  
-  
-In description:   
- - Pizza Slice Brat @ *Capital City Pizza*  
+ - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
   
 **chicken**  
 In name:   
@@ -180,6 +187,6 @@ In name:
  - Diced Chicken @ *Great Greens*  
   
 In description:   
- - Pepperoni Pizza Slice @ *Capital City Pizza*  
+ - Pizza Slice Deluxe (Pork) @ *Capital City Pizza*  
   
   
