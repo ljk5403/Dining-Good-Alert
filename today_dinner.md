@@ -1,7 +1,11 @@
 # 2026-12-15 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-15T18:19:23-06:00">Updated at: 2026-12-15 18:19:23</time>  
+<time class="menu-updated" datetime="2026-12-15T19:19:22-06:00">Updated at: 2026-12-15 19:19:22</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-15)  
+**portabella**  
+In name:   
+ - Portabella Mushroom Ravioli Plain @ *Buona Cucina*  
+  
 **Flauta**  
 In name:   
  - Chicken and Cheese Flauta @ *Fired Up*  
@@ -21,7 +25,6 @@ In name:
 **beef**  
 In name:   
  - Beef & Chicken Meatballs @ *Buona Cucina*  
- - Beef Ravioli Plain @ *Buona Cucina*  
   
 In description:   
  - Thin Crust Tavern Style Pepperoni Pizza @ *Capital City Pizza*  
@@ -50,7 +53,7 @@ In name:
   
 **Shrimp**  
 In name:   
- - Shrimp Po-Boy Sandwich @ *Fired Up*  
+ - Fried Popcorn Shrimp @ *Fired Up*  
   
 **Tuna**  
 In name:   
@@ -59,7 +62,6 @@ In name:
 **beef**  
 In name:   
  - Beef Taco Meat @ *Que Rico*  
- - Beef Barbacoa @ *Que Rico*  
   
 **pork**  
 In name:   
@@ -72,6 +74,7 @@ In name:
  - Diced Chicken @ *Great Greens*  
  - Smoked Chicken Quarters - 2 pc @ *1849*  
  - Italian Chicken @ *Global Kitchen*  
+ - Chicken Tinga @ *Que Rico*  
   
 In description:   
  - Kale, Sausage & Potato Soup @ *Great Greens*  
@@ -89,9 +92,9 @@ In name:
 In description:   
  - Curried Pumpkin Soup @ *Great Greens*  
   
-**beef**  
+**pork**  
 In name:   
- - Beef Broccoli Stir Fry @ *1849*  
+ - Italian Sausage (Pork) w/ Pepper & Onion @ *1849*  
   
 **chicken**  
 In name:   
@@ -117,7 +120,6 @@ In name:
   
 **beef**  
 In name:   
- - Texas BBQ Sliced Beef Brisket @ *1849*  
  - Beef Gravy @ *1849*  
  - Beef Taco Meat @ *Gordon Que Rico*  
  - Beef Harissa w/Couscous @ *Global Kitchen*  
@@ -145,6 +147,7 @@ In name:
  - Diced Chicken Breast @ *Buona Cucina*  
   
 In description:   
+ - Egg, Sausage & Potato Empanada @ *1849*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/dinner/2026-12-15)  
