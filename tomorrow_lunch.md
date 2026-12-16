@@ -1,6 +1,6 @@
 # 2026-12-17 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T09:19:27-06:00">Updated at: 2026-12-16 09:19:27</time>  
+<time class="menu-updated" datetime="2026-12-16T10:19:26-06:00">Updated at: 2026-12-16 10:19:26</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-17)  
 **fish**  
 In name:   
@@ -71,7 +71,6 @@ In description:
 In name:   
  - Bulgogi Beef @ *Create-A-Bowl*  
  - Beef Tri Tip Carved w/ Chimichurri @ *1849*  
- - Roast Beef & Cheddar Panini on Rye @ *Fired Up*  
  - Beef Taco Meat @ *Que Rico*  
   
 **pork**  

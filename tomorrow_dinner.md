@@ -1,6 +1,6 @@
 # 2026-12-17 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T09:19:28-06:00">Updated at: 2026-12-16 09:19:28</time>  
+<time class="menu-updated" datetime="2026-12-16T10:19:28-06:00">Updated at: 2026-12-16 10:19:28</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-17)  
 **Chicken Drummies**  
 In name:   
@@ -78,9 +78,6 @@ In name:
  - Bulgogi Beef @ *Create-A-Bowl*  
  - Italian Beef Sandwich @ *1849*  
  - Beef Taco Meat @ *Que Rico*  
-  
-In description:   
- - Grilled Blended Burger w/ Cheese @ *Fired Up*  
   
 **pork**  
 In name:   

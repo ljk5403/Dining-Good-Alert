@@ -1,6 +1,6 @@
 # 2026-12-16 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T09:19:25-06:00">Updated at: 2026-12-16 09:19:25</time>  
+<time class="menu-updated" datetime="2026-12-16T10:19:22-06:00">Updated at: 2026-12-16 10:19:22</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-16)  
 **broccoli rabe**  
 In name:   
@@ -26,13 +26,13 @@ In name:
   
 In description:   
  - Pizza Slice Sausage @ *Capital City Pizza*  
+ - Spam Dog @ *Fired Up*  
   
 **chicken**  
 In name:   
  - Breaded Chicken Parmigiana @ *1849*  
  - Diced Chicken @ *Great Greens*  
  - Pizza Slice BBQ Chicken & Bacon @ *Capital City Pizza*  
- - Chicken Tenders Breaded @ *Fired Up*  
  - Fajita Chicken @ *Que Rico*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-16)  
@@ -99,6 +99,10 @@ In name:
 In name:   
  - Grilled Flank Steak @ *1849*  
   
+**clam**  
+In name:   
+ - Clam Chowder @ *Great Greens*  
+  
 **Tuna**  
 In name:   
  - Tuna Salad @ *Delicious*  
@@ -145,13 +149,17 @@ In description:
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/lunch/2026-12-16)  
+**steak**  
+In name:   
+ - Beef Pepper Steak Stir Fry w/Teryiaki @ *Global Kitchen:  Available Between 11am-2pm*  
+  
 **curry**  
 In name:   
  - Eggplant Curry @ *Global Kitchen:  Available Between 11am-2pm*  
   
 **beef**  
 In name:   
- - Beef Harissa @ *Global Kitchen:  Available Between 11am-2pm*  
+ - Beef Pepper Steak Stir Fry w/Teryiaki @ *Global Kitchen:  Available Between 11am-2pm*  
  - Beef Chili @ *Great Greens*  
   
 In description:   
@@ -160,7 +168,7 @@ In description:
   
 **pork**  
 In name:   
- - Spicy Greenbush Pork Loin @ *Carson's 1849:  Available Between 11am-2pm*  
+ - BBQ Pork Chop @ *Carson's 1849:  Available Between 11am-2pm*  
  - Pork Sausage Patties @ *Eggcetera:  Available Between 11am-2pm*  
   
 In description:   
