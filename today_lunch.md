@@ -1,6 +1,6 @@
 # 2026-12-16 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T15:19:30-06:00">Updated at: 2026-12-16 15:19:30</time>  
+<time class="menu-updated" datetime="2026-12-16T16:19:31-06:00">Updated at: 2026-12-16 16:19:31</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-16)  
 **broccoli rabe**  
 In name:   
@@ -13,7 +13,6 @@ In name:
 **beef**  
 In name:   
  - Beef Chili @ *Great Greens*  
- - Beef Fajita Meat @ *Que Rico*  
  - Beef Taco Meat @ *Que Rico*  
   
 In description:   
@@ -23,6 +22,7 @@ In description:
 In name:   
  - Sliced Kielbasa (Pork) @ *1849*  
  - Italian Pork Sausage @ *Buona Cucina*  
+ - Pork Carnita @ *Que Rico*  
   
 In description:   
  - Pizza Slice Sausage @ *Capital City Pizza*  
@@ -111,9 +111,11 @@ In name:
 In name:   
  - Shrimp Curry @ *1849*  
   
-**clam**  
+**fish**  
 In name:   
- - Clam Chowder @ *Great Greens*  
+  
+In description:   
+ - Curried Pumpkin Soup @ *Great Greens*  
   
 **Tuna**  
 In name:   
@@ -128,6 +130,9 @@ In name:
  - Shrimp Curry @ *1849*  
  - Thai Veggie Meatballs w/ Green Curry @ *1849*  
   
+In description:   
+ - Curried Pumpkin Soup @ *Great Greens*  
+  
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
@@ -135,12 +140,16 @@ In name:
   
 In description:   
  - Grilled Flank Steak @ *1849*  
+ - Soup Cream of Potato w/ Bacon @ *Great Greens*  
  - Italian Meat Sauce @ *Buona Cucina*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 **pork**  
 In name:   
  - Chicken Bacon (Pork) Ranch Pizza @ *Capital City Pizza*  
+  
+In description:   
+ - Soup Cream of Potato w/ Bacon @ *Great Greens*  
   
 **chicken**  
 In name:   
@@ -151,6 +160,7 @@ In name:
  - Chicken Bacon (Pork) Ranch Pizza @ *Capital City Pizza*  
   
 In description:   
+ - Soup Cream of Potato w/ Bacon @ *Great Greens*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/lunch/2026-12-16)  

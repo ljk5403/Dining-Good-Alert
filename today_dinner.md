@@ -1,6 +1,6 @@
 # 2026-12-16 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T15:19:32-06:00">Updated at: 2026-12-16 15:19:32</time>  
+<time class="menu-updated" datetime="2026-12-16T16:19:34-06:00">Updated at: 2026-12-16 16:19:34</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-16)  
 **fish**  
 In name:   
@@ -19,24 +19,24 @@ In name:
 **beef**  
 In name:   
  - Beef Chili @ *Great Greens*  
- - Beef Fajita Meat @ *Que Rico*  
  - Beef Taco Meat @ *Que Rico*  
   
 **pork**  
 In name:   
- - BBQ Pork Chop @ *1849*  
+ - Pork Chop (1) @ *1849*  
  - Italian Pork Sausage @ *Buona Cucina*  
  - Thai BBQ Pork Ribs @ *Global Kitchen*  
+ - Pork Carnita @ *Que Rico*  
   
 In description:   
  - Pizza Slice Sausage @ *Capital City Pizza*  
+ - Spam Dog @ *Fired Up*  
   
 **chicken**  
 In name:   
  - Chicken Pot Pie w/Biscuit @ *1849*  
  - Diced Chicken @ *Great Greens*  
  - Pizza Slice BBQ Chicken & Bacon @ *Capital City Pizza*  
- - Spicy Crispy Chicken Sandwich @ *Fired Up*  
  - Fajita Chicken @ *Que Rico*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-16)  
@@ -101,21 +101,11 @@ In description:
  - Kale, Sausage & Potato Soup @ *Great Greens*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-16)  
-**Chicken Drummies**  
+**fish**  
 In name:   
- - Chicken Drummies @ *1849*  
   
-**Shrimp**  
-In name:   
- - Sweet & Sour Shrimp @ *Global Kitchen*  
-  
-**Cod**  
-In name:   
- - Basque Style Cod @ *1849*  
-  
-**clam**  
-In name:   
- - Clam Chowder @ *Great Greens*  
+In description:   
+ - Curried Pumpkin Soup @ *Great Greens*  
   
 **Tuna**  
 In name:   
@@ -125,20 +115,38 @@ In name:
 In name:   
  - Watermelon Slices @ *Great Greens*  
   
+**curry**  
+In name:   
+ - Thai Veggie Meatballs w/ Green Curry @ *1849*  
+  
+In description:   
+ - Curried Pumpkin Soup @ *Great Greens*  
+  
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
+ - Soup Cream of Potato w/ Bacon @ *Great Greens*  
  - Italian Meat Sauce @ *Buona Cucina*  
+  
+**pork**  
+In name:   
+  
+In description:   
+ - Soup Cream of Potato w/ Bacon @ *Great Greens*  
   
 **chicken**  
 In name:   
- - Chicken Drummies @ *1849*  
+ - Baked BBQ Chicken @ *1849*  
+ - King's Hawaiian Spicy Chicken Sandwich @ *King's Hawaiian*  
  - Diced Chicken @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Diced Chicken Breast @ *Buona Cucina*  
+  
+In description:   
+ - Soup Cream of Potato w/ Bacon @ *Great Greens*  
   
 ## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/dinner/2026-12-16)  
 **steak**  
