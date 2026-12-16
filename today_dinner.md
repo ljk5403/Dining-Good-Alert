@@ -1,6 +1,6 @@
 # 2026-12-16 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T08:19:18-06:00">Updated at: 2026-12-16 08:19:18</time>  
+<time class="menu-updated" datetime="2026-12-16T09:19:26-06:00">Updated at: 2026-12-16 09:19:26</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-16)  
 **fish**  
 In name:   
@@ -46,6 +46,10 @@ In name:
 In description:   
  - Portobello Mushroom Stroganoff @ *1849*  
   
+**Tuna**  
+In name:   
+ - Tuna Salad @ *Delicious*  
+  
 **watermelon**  
 In name:   
  - Watermelon Slices @ *Great Greens*  
@@ -59,7 +63,6 @@ In name:
   
 **chicken**  
 In name:   
- - Lemon Pepper Chicken Salad @ *Delicious*  
  - Diced Chicken @ *Great Greens*  
  - Chicken Wings Boneless Plain @ *Global Kitchen*  
   
