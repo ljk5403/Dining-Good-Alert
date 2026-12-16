@@ -1,6 +1,6 @@
 # 2026-12-16 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T14:19:19-06:00">Updated at: 2026-12-16 14:19:19</time>  
+<time class="menu-updated" datetime="2026-12-16T15:19:32-06:00">Updated at: 2026-12-16 15:19:32</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-16)  
 **fish**  
 In name:   
@@ -67,10 +67,6 @@ In name:
  - Chicken Wings Boneless Plain @ *Global Kitchen*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-16)  
-**Samosas**  
-In name:   
- - Samosas @ *Global Kitchen*  
-  
 **fish**  
 In name:   
  - Vietnamese Pork with Rice (No Fish) @ *Global Kitchen*  
@@ -84,16 +80,10 @@ In name:
   
 **curry**  
 In name:   
- - Curry Potatoes @ *Global Kitchen*  
  - Thai Veggie Meatballs w/ Green Curry @ *Global Kitchen*  
   
 In description:   
  - Curried Pumpkin Soup @ *Great Greens*  
- - Chicken Madras @ *Global Kitchen*  
-  
-**beef**  
-In name:   
- - Beef Vindaloo @ *Global Kitchen*  
   
 **pork**  
 In name:   
@@ -106,7 +96,6 @@ In description:
 In name:   
  - Orange Sweet & Spicy Chicken @ *1849*  
  - Diced Chicken @ *Great Greens*  
- - Chicken Madras @ *Global Kitchen*  
   
 In description:   
  - Kale, Sausage & Potato Soup @ *Great Greens*  
