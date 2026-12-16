@@ -1,6 +1,6 @@
 # 2026-12-16 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T06:19:20-06:00">Updated at: 2026-12-16 06:19:20</time>  
+<time class="menu-updated" datetime="2026-12-16T07:19:19-06:00">Updated at: 2026-12-16 07:19:19</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-16)  
 **broccoli rabe**  
 In name:   
@@ -92,9 +92,9 @@ In name:
  - Diced Chicken @ *Great Greens*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/lunch/2026-12-16)  
-**mahi mahi**  
+**steak**  
 In name:   
- - Baked Mahi Mahi w/ Butter & Lemon @ *1849*  
+ - Grilled Flank Steak @ *1849*  
   
 **Tuna**  
 In name:   
@@ -108,6 +108,9 @@ In name:
 In name:   
  - VEGAN Thai Chick'n w/ Green Curry (VN) @ *1849*  
   
+In description:   
+ - Chicken Tikka Masala @ *1849*  
+  
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
@@ -115,18 +118,19 @@ In name:
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
 In description:   
+ - Grilled Flank Steak @ *1849*  
  - Italian Meat Sauce @ *Buona Cucina*  
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 **pork**  
 In name:   
- - Chicken & Pork Sausage Gumbo @ *1849*  
  - Chicken Bacon (Pork) Ranch Pizza @ *Capital City Pizza*  
   
 **chicken**  
 In name:   
- - Chicken & Pork Sausage Gumbo @ *1849*  
+ - Chicken Tikka Masala @ *1849*  
  - Sausage Links Chicken (halal) (AYCTE) @ *Gordon Eggcetera*  
+ - King's Hawaiian Sand Chicken Crispy @ *King's Hawaiian*  
  - Diced Chicken @ *Great Greens*  
  - General Tso's Chicken @ *Global Kitchen*  
  - Battered Chicken Thighs @ *Global Kitchen*  
