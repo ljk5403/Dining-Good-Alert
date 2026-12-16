@@ -1,6 +1,6 @@
 # 2026-12-16 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T12:19:29-06:00">Updated at: 2026-12-16 12:19:29</time>  
+<time class="menu-updated" datetime="2026-12-16T13:19:45-06:00">Updated at: 2026-12-16 13:19:45</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-16)  
 **broccoli rabe**  
 In name:   
@@ -111,6 +111,10 @@ In description:
 In name:   
  - Grilled Flank Steak @ *1849*  
   
+**Shrimp**  
+In name:   
+ - Shrimp Curry @ *1849*  
+  
 **clam**  
 In name:   
  - Clam Chowder @ *Great Greens*  
@@ -126,6 +130,7 @@ In name:
 **curry**  
 In name:   
  - Thai Veggie Meatballs w/ Green Curry @ *1849*  
+ - Shrimp Curry @ *1849*  
   
 In description:   
  - Chicken Tikka Masala @ *1849*  
