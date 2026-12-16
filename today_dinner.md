@@ -1,6 +1,6 @@
 # 2026-12-15 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-15T19:19:22-06:00">Updated at: 2026-12-15 19:19:22</time>  
+<time class="menu-updated" datetime="2026-12-15T20:19:29-06:00">Updated at: 2026-12-15 20:19:29</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-15)  
 **portabella**  
 In name:   
@@ -21,6 +21,7 @@ In name:
 **curry**  
 In name:   
  - Curry Mango - Pork @ *1849*  
+ - Curry Cauliflower & Butternut Squash @ *1849*  
   
 **beef**  
 In name:   
@@ -47,13 +48,9 @@ In description:
  - Thin Crust Tavern Style Pepperoni Pizza @ *Capital City Pizza*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-15)  
-**mahi mahi**  
-In name:   
- - Blackened Mahi Mahi @ *1849*  
-  
 **Shrimp**  
 In name:   
- - Fried Popcorn Shrimp @ *Fired Up*  
+ - Redhook Ale Shrimp Basket @ *Fired Up*  
   
 **Tuna**  
 In name:   
@@ -72,7 +69,8 @@ In description:
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
- - Smoked Chicken Quarters - 2 pc @ *1849*  
+ - Baked BBQ Chicken Quarters @ *1849*  
+ - Chicken Vindaloo @ *1849*  
  - Italian Chicken @ *Global Kitchen*  
  - Chicken Tinga @ *Que Rico*  
   
