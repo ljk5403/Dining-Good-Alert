@@ -1,6 +1,6 @@
 # 2026-12-16 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T18:19:29-06:00">Updated at: 2026-12-16 18:19:29</time>  
+<time class="menu-updated" datetime="2026-12-16T19:19:18-06:00">Updated at: 2026-12-16 19:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-16)  
 **fish**  
 In name:   
@@ -20,6 +20,7 @@ In name:
 In name:   
  - Beef Chili @ *Great Greens*  
  - Beef Ravioli Plain @ *Buona Cucina*  
+ - Beef Fajita @ *Que Rico*  
  - Beef Taco Meat @ *Que Rico*  
   
 **pork**  
@@ -27,7 +28,6 @@ In name:
  - Pork Chop (1) @ *1849*  
  - Italian Pork Sausage @ *Buona Cucina*  
  - Thai BBQ Pork Ribs @ *Global Kitchen*  
- - Pork Carnita @ *Que Rico*  
   
 In description:   
  - Pizza Slice Sausage @ *Capital City Pizza*  
@@ -134,13 +134,13 @@ In description:
   
 **pork**  
 In name:   
+ - Pork Chop (1) @ *1849*  
   
 In description:   
  - Soup Cream of Potato w/ Bacon @ *Great Greens*  
   
 **chicken**  
 In name:   
- - Baked BBQ Chicken @ *1849*  
  - King's Hawaiian Spicy Chicken Sandwich @ *King's Hawaiian*  
  - Diced Chicken @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
