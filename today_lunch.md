@@ -1,6 +1,6 @@
 # 2026-12-17 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-17T09:19:18-06:00">Updated at: 2026-12-17 09:19:18</time>  
+<time class="menu-updated" datetime="2026-12-17T10:19:20-06:00">Updated at: 2026-12-17 10:19:20</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-17)  
 **fish**  
 In name:   
@@ -10,27 +10,19 @@ In description:
   
 **curry**  
 In name:   
- - Garbanzo Bean Curry @ *1849*  
   
 In description:   
  - Curried Pumpkin Soup @ *Great Greens*  
   
 **beef**  
 In name:   
- - Cowboy Bean w/ Beef & Pork @ *1849*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
- - Beef Mediterranean @ *Que Rico*  
   
 In description:   
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
-**pork**  
-In name:   
- - Cowboy Bean w/ Beef & Pork @ *1849*  
-  
 **chicken**  
 In name:   
- - Huli Huli Chicken @ *1849*  
  - Diced Chicken @ *Great Greens*  
  - Chicken Noodle Soup @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
@@ -38,7 +30,6 @@ In name:
  - Pizza Slice Chicken Broccoli Alfredo @ *Capital City Pizza*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
  - Chicken Breakfast Biscuit @ *Fired Up*  
- - Mediterranean Chicken @ *Que Rico*  
   
 In description:   
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
@@ -136,7 +127,7 @@ In name:
   
 **chicken**  
 In name:   
- - Boneless BBQ Chicken Wings @ *1849*  
+ - Boneless Plain Chicken Wings @ *1849*  
  - Sausage Links Chicken (halal) (AYCTE) @ *Gordon Eggcetera*  
  - King's Hawaiian Sand Chicken Crispy @ *King's Hawaiian*  
  - Diced Chicken @ *Great Greens*  
