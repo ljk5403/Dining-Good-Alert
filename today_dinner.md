@@ -1,6 +1,6 @@
 # 2026-12-17 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-17T13:19:23-06:00">Updated at: 2026-12-17 13:19:23</time>  
+<time class="menu-updated" datetime="2026-12-17T14:19:18-06:00">Updated at: 2026-12-17 14:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-17)  
 **Chicken Drummies**  
 In name:   
@@ -58,8 +58,11 @@ In name:
 **beef**  
 In name:   
  - Beef Chili @ *Great Greens*  
- - Italian Beef Sandwich @ *1849*  
  - Beef Taco Meat @ *Que Rico*  
+  
+**pork**  
+In name:   
+ - Pork & Broccoli Stir Fry @ *1849*  
   
 **chicken**  
 In name:   
