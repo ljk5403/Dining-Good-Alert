@@ -1,6 +1,6 @@
 # 2026-12-18 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-17T10:19:22-06:00">Updated at: 2026-12-17 10:19:22</time>  
+<time class="menu-updated" datetime="2026-12-17T11:19:39-06:00">Updated at: 2026-12-17 11:19:39</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-18)  
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-18)  
 **Shrimp**  
@@ -65,7 +65,6 @@ In description:
   
 **chicken**  
 In name:   
- - Sausage Links Chicken (halal) (AYCTE) @ *Gordon Eggcetera*  
  - Diced Chicken @ *Great Greens*  
  - Greek Chicken @ *Global Kitchen*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
