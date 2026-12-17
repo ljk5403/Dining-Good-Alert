@@ -1,14 +1,14 @@
 # 2026-12-17 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-17T16:19:26-06:00">Updated at: 2026-12-17 16:19:26</time>  
+<time class="menu-updated" datetime="2026-12-17T17:19:20-06:00">Updated at: 2026-12-17 17:19:20</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-17)  
+**portabella**  
+In name:   
+ - Portabella Mushroom Ravioli Plain @ *Buona Cucina*  
+  
 **Flauta**  
 In name:   
  - Chicken and Cheese Flauta @ *Fired Up*  
-  
-**Shrimp**  
-In name:   
- - Blackened Shrimp @ *1849*  
   
 **fish**  
 In name:   
@@ -24,23 +24,22 @@ In description:
   
 **beef**  
 In name:   
- - Beef & Chicken Meatballs @ *Buona Cucina*  
- - Beef Mediterranean @ *Que Rico*  
   
 In description:   
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
+**pork**  
+In name:   
+ - Pork Italian Sausage @ *Buona Cucina*  
+  
 **chicken**  
 In name:   
- - Chicken Spaghetti @ *1849*  
  - Diced Chicken @ *Great Greens*  
  - Chicken Noodle Soup @ *Great Greens*  
- - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Plant Based Chicken Strips @ *Buona Cucina*  
  - Pizza Slice Chicken Broccoli Alfredo @ *Capital City Pizza*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
  - Chicken and Cheese Flauta @ *Fired Up*  
- - Mediterranean Chicken @ *Que Rico*  
   
 In description:   
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
@@ -105,6 +104,9 @@ In name:
  - Diced Chicken @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Diced Chicken Breast @ *Buona Cucina*  
+  
+In description:   
+ - Egg, Sausage & Potato Empanada @ *1849*  
   
 ## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/dinner/2026-12-17)  
 **Shrimp**  
