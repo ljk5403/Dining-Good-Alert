@@ -1,6 +1,6 @@
 # 2026-12-17 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-17T08:19:39-06:00">Updated at: 2026-12-17 08:19:39</time>  
+<time class="menu-updated" datetime="2026-12-17T09:19:18-06:00">Updated at: 2026-12-17 09:19:18</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-17)  
 **fish**  
 In name:   
@@ -50,6 +50,10 @@ In name:
 In description:   
  - Curried Pumpkin Soup @ *Great Greens*  
   
+**Tuna**  
+In name:   
+ - Tuna Salad @ *Delicious*  
+  
 **curry**  
 In name:   
   
@@ -58,22 +62,18 @@ In description:
   
 **beef**  
 In name:   
- - Beef Tri Tip Carved w/ Chimichurri @ *1849*  
  - Beef Taco Meat @ *Que Rico*  
   
 **pork**  
 In name:   
- - Apple Cider Braised Pork @ *1849*  
+ - Pork & Broccoli Stir Fry @ *1849*  
   
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
  - Chicken Noodle Soup @ *Great Greens*  
- - Lemon Pepper Chicken Salad @ *Delicious*  
+ - Chipotle Chicken Baked Pasta @ *1849*  
  - Chicken Tinga @ *Que Rico*  
-  
-In description:   
- - Apple Cider Braised Pork @ *1849*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/lunch/2026-12-17)  
 **portabella**  
@@ -109,6 +109,10 @@ In name:
 In name:   
  - FiIipino Pork Spring Roll @ *Global Kitchen*  
   
+**Shrimp**  
+In name:   
+ - Coconut Shrimp @ *1849*  
+  
 **Tuna**  
 In name:   
  - Tuna Salad @ *Delicious*  
@@ -127,13 +131,12 @@ In description:
   
 **pork**  
 In name:   
- - Pork Chop (1) @ *1849*  
  - FiIipino Pork Spring Roll @ *Global Kitchen*  
  - Filipino Pork Sausage @ *Global Kitchen*  
   
 **chicken**  
 In name:   
- - Chicken Baked  (1 piece) @ *1849*  
+ - Boneless BBQ Chicken Wings @ *1849*  
  - Sausage Links Chicken (halal) (AYCTE) @ *Gordon Eggcetera*  
  - King's Hawaiian Sand Chicken Crispy @ *King's Hawaiian*  
  - Diced Chicken @ *Great Greens*  
