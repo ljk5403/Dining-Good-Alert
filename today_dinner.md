@@ -1,6 +1,6 @@
 # 2026-12-17 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-17T07:19:19-06:00">Updated at: 2026-12-17 07:19:19</time>  
+<time class="menu-updated" datetime="2026-12-17T08:19:42-06:00">Updated at: 2026-12-17 08:19:42</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-17)  
 **Chicken Drummies**  
 In name:   
@@ -46,17 +46,6 @@ In description:
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-17)  
-**portabella**  
-In name:   
- - Bulgogi Portabella Mushrooms @ *Create-A-Bowl*  
-  
-**Bulgogi**  
-In name:   
- - Bulgogi Beef @ *Create-A-Bowl*  
- - Bulgogi Chicken @ *Create-A-Bowl*  
- - Bulgogi Portabella Mushrooms @ *Create-A-Bowl*  
- - Build Your Own Bulgogi Bar - Four Lakes @ *Create-A-Bowl*  
-  
 **drumstick**  
 In name:   
  - Jamaican Jerk Chicken Drumstick @ *1849*  
@@ -75,19 +64,11 @@ In description:
   
 **beef**  
 In name:   
- - Bulgogi Beef @ *Create-A-Bowl*  
  - Italian Beef Sandwich @ *1849*  
  - Beef Taco Meat @ *Que Rico*  
   
-**pork**  
-In name:   
-  
-In description:   
- - Andouille Sausage @ *Global Kitchen*  
-  
 **chicken**  
 In name:   
- - Bulgogi Chicken @ *Create-A-Bowl*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
  - Diced Chicken @ *Great Greens*  
  - Chicken Noodle Soup @ *Great Greens*  
@@ -126,12 +107,6 @@ In name:
 In name:   
  - Coconut Shrimp @ *1849*  
   
-**fish**  
-In name:   
-  
-In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
-  
 **Tuna**  
 In name:   
  - Tuna Salad @ *Delicious*  
@@ -141,7 +116,6 @@ In name:
   
 In description:   
  - Coconut Vegetable Stew @ *1849*  
- - Curried Pumpkin Soup @ *Great Greens*  
   
 **beef**  
 In name:   
@@ -153,7 +127,6 @@ In name:
  - Huli Huli Chicken @ *1849*  
  - King's Hawaiian Sand Chicken Crispy @ *King's Hawaiian*  
  - Diced Chicken @ *Great Greens*  
- - Chicken Noodle Soup @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Diced Chicken Breast @ *Buona Cucina*  
   

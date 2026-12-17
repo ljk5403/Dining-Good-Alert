@@ -1,6 +1,6 @@
 # 2026-12-17 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-17T07:19:18-06:00">Updated at: 2026-12-17 07:19:18</time>  
+<time class="menu-updated" datetime="2026-12-17T08:19:39-06:00">Updated at: 2026-12-17 08:19:39</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-17)  
 **fish**  
 In name:   
@@ -44,17 +44,6 @@ In description:
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-17)  
-**portabella**  
-In name:   
- - Bulgogi Portabella Mushrooms @ *Create-A-Bowl*  
-  
-**Bulgogi**  
-In name:   
- - Bulgogi Beef @ *Create-A-Bowl*  
- - Bulgogi Chicken @ *Create-A-Bowl*  
- - Bulgogi Portabella Mushrooms @ *Create-A-Bowl*  
- - Build Your Own Bulgogi Bar - Four Lakes @ *Create-A-Bowl*  
-  
 **fish**  
 In name:   
   
@@ -69,7 +58,6 @@ In description:
   
 **beef**  
 In name:   
- - Bulgogi Beef @ *Create-A-Bowl*  
  - Beef Tri Tip Carved w/ Chimichurri @ *1849*  
  - Beef Taco Meat @ *Que Rico*  
   
@@ -77,12 +65,8 @@ In name:
 In name:   
  - Apple Cider Braised Pork @ *1849*  
   
-In description:   
- - Andouille Sausage @ *Global Kitchen*  
-  
 **chicken**  
 In name:   
- - Bulgogi Chicken @ *Create-A-Bowl*  
  - Diced Chicken @ *Great Greens*  
  - Chicken Noodle Soup @ *Great Greens*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
@@ -125,12 +109,6 @@ In name:
 In name:   
  - FiIipino Pork Spring Roll @ *Global Kitchen*  
   
-**fish**  
-In name:   
-  
-In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
-  
 **Tuna**  
 In name:   
  - Tuna Salad @ *Delicious*  
@@ -139,16 +117,13 @@ In name:
 In name:   
  - Filipino Pork Sausage @ *Global Kitchen*  
   
-**curry**  
-In name:   
-  
-In description:   
- - Curried Pumpkin Soup @ *Great Greens*  
-  
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
+  
+In description:   
+ - Italian Meat Sauce @ *Buona Cucina*  
   
 **pork**  
 In name:   
@@ -162,7 +137,6 @@ In name:
  - Sausage Links Chicken (halal) (AYCTE) @ *Gordon Eggcetera*  
  - King's Hawaiian Sand Chicken Crispy @ *King's Hawaiian*  
  - Diced Chicken @ *Great Greens*  
- - Chicken Noodle Soup @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Diced Chicken Breast @ *Buona Cucina*  
   
