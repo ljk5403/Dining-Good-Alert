@@ -1,10 +1,10 @@
 # 2026-12-17 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-17T15:19:25-06:00">Updated at: 2026-12-17 15:19:25</time>  
+<time class="menu-updated" datetime="2026-12-17T16:19:26-06:00">Updated at: 2026-12-17 16:19:26</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-17)  
-**Chicken Drummies**  
+**Flauta**  
 In name:   
- - Chicken Drummies @ *Fired Up*  
+ - Chicken and Cheese Flauta @ *Fired Up*  
   
 **Shrimp**  
 In name:   
@@ -39,7 +39,7 @@ In name:
  - Plant Based Chicken Strips @ *Buona Cucina*  
  - Pizza Slice Chicken Broccoli Alfredo @ *Capital City Pizza*  
  - Lemon Pepper Chicken Salad @ *Delicious*  
- - Chicken Drummies @ *Fired Up*  
+ - Chicken and Cheese Flauta @ *Fired Up*  
  - Mediterranean Chicken @ *Que Rico*  
   
 In description:   
@@ -84,29 +84,24 @@ In name:
  - Kung Pao Chicken @ *Global Kitchen*  
   
 ## [gordon-avenue-market](https://wisc-housingdining.nutrislice.com/menu/gordon-avenue-market/dinner/2026-12-17)  
-**Shrimp**  
-In name:   
- - Coconut Shrimp @ *1849*  
-  
 **Tuna**  
 In name:   
  - Tuna Salad @ *Delicious*  
-  
-**curry**  
-In name:   
-  
-In description:   
- - Coconut Vegetable Stew @ *1849*  
   
 **beef**  
 In name:   
  - Beef Taco Meat @ *Gordon Que Rico*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
   
+In description:   
+ - King's Hawaiian Sand Hot Dog @ *King's Hawaiian*  
+  
+**pork**  
+In name:   
+ - Spicy Greenbush Pork Loin @ *1849*  
+  
 **chicken**  
 In name:   
- - Huli Huli Chicken @ *1849*  
- - King's Hawaiian Sand Chicken Crispy @ *King's Hawaiian*  
  - Diced Chicken @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Diced Chicken Breast @ *Buona Cucina*  
