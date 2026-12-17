@@ -1,6 +1,6 @@
 # 2026-12-17 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T19:19:20-06:00">Updated at: 2026-12-16 19:19:20</time>  
+<time class="menu-updated" datetime="2026-12-16T20:19:20-06:00">Updated at: 2026-12-16 20:19:20</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-17)  
 **Chicken Drummies**  
 In name:   

@@ -1,6 +1,6 @@
 # 2026-12-16 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-16T19:19:18-06:00">Updated at: 2026-12-16 19:19:18</time>  
+<time class="menu-updated" datetime="2026-12-16T20:19:17-06:00">Updated at: 2026-12-16 20:19:17</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-16)  
 **fish**  
 In name:   
@@ -130,7 +130,6 @@ In name:
   
 In description:   
  - Soup Cream of Potato w/ Bacon @ *Great Greens*  
- - Italian Meat Sauce @ *Buona Cucina*  
   
 **pork**  
 In name:   
