@@ -1,6 +1,6 @@
 # 2026-12-18 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-17T18:19:56-06:00">Updated at: 2026-12-17 18:19:56</time>  
+<time class="menu-updated" datetime="2026-12-17T19:19:28-06:00">Updated at: 2026-12-17 19:19:28</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-18)  
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-18)  
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-18)  

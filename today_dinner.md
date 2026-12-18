@@ -1,6 +1,6 @@
 # 2026-12-17 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-17T18:19:51-06:00">Updated at: 2026-12-17 18:19:51</time>  
+<time class="menu-updated" datetime="2026-12-17T19:19:25-06:00">Updated at: 2026-12-17 19:19:25</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-17)  
 **portabella**  
 In name:   
@@ -57,6 +57,7 @@ In name:
 **beef**  
 In name:   
  - Beef Chili @ *Great Greens*  
+ - Beef Harissa @ *Que Rico*  
   
 **pork**  
 In name:   
@@ -66,12 +67,15 @@ In name:
 In name:   
  - Jamaican Jerk Chicken Drumstick @ *1849*  
  - Taco Chicken @ *Que Rico*  
- - Chicken Tinga @ *Que Rico*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-17)  
-**Tilapia**  
+**catfish**  
 In name:   
- - Tilapia Chipotle Lime Crusted @ *Global Kitchen*  
+ - Panfried Southern Catfish @ *Global Kitchen*  
+  
+**fish**  
+In name:   
+ - Panfried Southern Catfish @ *Global Kitchen*  
   
 **beef**  
 In name:   
