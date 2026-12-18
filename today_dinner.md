@@ -1,6 +1,6 @@
 # 2026-12-17 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-17T17:19:20-06:00">Updated at: 2026-12-17 17:19:20</time>  
+<time class="menu-updated" datetime="2026-12-17T18:19:51-06:00">Updated at: 2026-12-17 18:19:51</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-17)  
 **portabella**  
 In name:   
@@ -94,6 +94,7 @@ In name:
   
 In description:   
  - King's Hawaiian Sand Hot Dog @ *King's Hawaiian*  
+ - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 **pork**  
 In name:   
@@ -103,10 +104,10 @@ In name:
 In name:   
  - Diced Chicken @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
- - Diced Chicken Breast @ *Buona Cucina*  
   
 In description:   
  - Egg, Sausage & Potato Empanada @ *1849*  
+ - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/dinner/2026-12-17)  
 **Shrimp**  
