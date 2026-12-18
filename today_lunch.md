@@ -1,6 +1,6 @@
 # 2026-12-18 lunch  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-18T10:19:22-06:00">Updated at: 2026-12-18 10:19:22</time>  
+<time class="menu-updated" datetime="2026-12-18T11:19:26-06:00">Updated at: 2026-12-18 11:19:26</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/lunch/2026-12-18)  
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/lunch/2026-12-18)  
 **clam**  
@@ -46,11 +46,18 @@ In name:
 In description:   
  - Burnt Ends @ *1849*  
   
+**pork**  
+In name:   
+ - Pork Chorizo Patty @ *Gordon Eggcetera*  
+  
 **chicken**  
 In name:   
  - Diced Chicken @ *Great Greens*  
  - Beef & Chicken Meatballs @ *Buona Cucina*  
  - Diced Chicken Breast @ *Buona Cucina*  
+  
+In description:   
+ - Egg, Sausage & Potato Empanada @ *Gordon Eggcetera*  
   
 ## [carsons-market](https://wisc-housingdining.nutrislice.com/menu/carsons-market/lunch/2026-12-18)  
   
