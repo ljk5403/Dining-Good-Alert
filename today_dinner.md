@@ -1,6 +1,6 @@
 # 2026-12-17 dinner  
 *THERE COULD BE MISTAKES AND LAST-MINIUTE CHANGES! CHECK THE MENU BEFORE YOU GO!*  
-<time class="menu-updated" datetime="2026-12-17T19:19:25-06:00">Updated at: 2026-12-17 19:19:25</time>  
+<time class="menu-updated" datetime="2026-12-17T20:19:26-06:00">Updated at: 2026-12-17 20:19:26</time>  
 ## [rhetas-market](https://wisc-housingdining.nutrislice.com/menu/rhetas-market/dinner/2026-12-17)  
 **portabella**  
 In name:   
@@ -45,10 +45,6 @@ In description:
  - Pepperoni Pizza Slice @ *Capital City Pizza*  
   
 ## [four-lakes-market](https://wisc-housingdining.nutrislice.com/menu/four-lakes-market/dinner/2026-12-17)  
-**drumstick**  
-In name:   
- - Jamaican Jerk Chicken Drumstick @ *1849*  
-  
 **Tuna**  
 In name:   
  - Tuna Salad @ *Delicious*  
@@ -65,7 +61,6 @@ In name:
   
 **chicken**  
 In name:   
- - Jamaican Jerk Chicken Drumstick @ *1849*  
  - Taco Chicken @ *Que Rico*  
   
 ## [lizs-market](https://wisc-housingdining.nutrislice.com/menu/lizs-market/dinner/2026-12-17)  
